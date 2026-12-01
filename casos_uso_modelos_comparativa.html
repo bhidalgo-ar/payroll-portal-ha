@@ -86,6 +86,9 @@
   .eff-rule { padding: 14px 16px; background: var(--soft); border-radius: 12px; font-size: 14px; color: var(--ink-2); }
   .eff-rule b { display: block; color: var(--slate); margin-bottom: 2px; }
   .eff-rules.eff-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .eff-rules.eff-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .eff-rule.si { background: var(--t1); }
+  .eff-rule ul { margin: 6px 0 0; padding-left: 18px; }
   .eff .cost .none { font-size: 13px; color: var(--muted); }
   .eff-list { display: flex; flex-direction: column; gap: 10px; }
   .eff { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 18px; align-items: center; padding: 16px 18px; background: var(--paper); border: 1px solid var(--line); border-radius: 14px; }
@@ -99,7 +102,7 @@
   .eff .cost .fill { height: 100%; border-radius: 6px; background: var(--clay-dark); }
   .eff .cost .val { margin-top: 4px; font-size: 13px; font-weight: 600; }
   @media (max-width: 900px) { .eff-rules.eff-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-  @media (max-width: 640px) { .eff { grid-template-columns: minmax(0, 1fr); } .eff-rules, .eff-rules.eff-4 { grid-template-columns: minmax(0, 1fr); } }
+  @media (max-width: 640px) { .eff { grid-template-columns: minmax(0, 1fr); } .eff-rules, .eff-rules.eff-4, .eff-rules.eff-2 { grid-template-columns: minmax(0, 1fr); } }
   .rules { margin-top: 16px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
   .rule { display: flex; gap: 12px; align-items: center; font-size: 14px; padding: 14px 18px; background: var(--soft); border-radius: 12px; }
   .rule svg { flex-shrink: 0; }
@@ -250,6 +253,7 @@
     <div class="tabs" role="tablist">
       <button class="tab" role="tab" data-tab="tips" aria-selected="true">Cómo pedirle las cosas</button>
       <button class="tab" role="tab" data-tab="chart" aria-selected="false">Comparativa oficial</button>
+      <button class="tab" role="tab" data-tab="proyectos" aria-selected="false">Proyectos</button>
       <button class="tab" role="tab" data-tab="links" aria-selected="false">Fuentes</button>
     </div>
   </div>
@@ -312,6 +316,44 @@
     </div>
   </section>
 
+  <section class="panel" id="panel-proyectos" role="tabpanel" hidden>
+    <div class="eff-block" style="margin-top:0;">
+      <h2>Proyectos: ¿lo paso al formato nuevo o lo dejo como está?</h2>
+      <div style="font-size:15px;color:var(--ink-2);max-width:900px;">Un proyecto de Claude es un espacio que junta conversaciones, archivos e instrucciones sobre un mismo tema. Desde el 30 de noviembre de 2026 hay un formato nuevo de proyectos para las cuentas Team y Enterprise, en beta (versión de prueba abierta). En Enterprise queda apagado hasta que lo active un Owner de la cuenta. En Pro y Max empezó a llegar de a poco el 17 de septiembre. Los proyectos que ya tenés pasan a llamarse <b>clásicos</b> y siguen funcionando igual: no hace falta migrar nada.</div>
+
+      <div class="eyebrow" style="margin-top:6px;">Cómo funciona el formato nuevo</div>
+      <div class="eff-rules">
+        <div class="eff-rule"><b>Chat del proyecto</b>Es la conversación principal, donde contás qué hay que hacer. Ahí Claude hace de coordinador: decide qué pedido se convierte en un hilo y lleva la cuenta de todos los hilos que abrió.</div>
+        <div class="eff-rule"><b>Hilos en paralelo</b>Cada hilo es una conversación aparte que hace una sola parte del trabajo y avisa cuando termina. Varios hilos pueden avanzar al mismo tiempo, cada uno con lo suyo.</div>
+        <div class="eff-rule"><b>Memoria compartida</b>Lo que Claude guarda en la memoria del proyecto lo usan los demás hilos. Los archivos, las instrucciones del proyecto y los repositorios de GitHub (donde viven las apps) también los ven todos los hilos.</div>
+      </div>
+
+      <div class="eyebrow" style="margin-top:6px;">Cómo decidir</div>
+      <div class="eff-rules eff-2">
+        <div class="eff-rule si"><b>Pasalo al formato nuevo cuando las cosas se tocan entre sí</b>Tenés varias apps o controles relacionados, y un cambio en uno obliga a revisar si toca a los demás. Por ejemplo:
+          <ul>
+            <li>Controles de embargos, novedades, contable y topes imponibles: cuando cambia un dato legal, puede aplicar a varios. Con todo en un mismo proyecto, cada control tiene su hilo, y desde el chat del proyecto le pedís a Claude que revise si hay que tocar los otros.</li>
+            <li>Controles Varios, donde todos los controles usan el mismo formato: si agregás un campo para un control, conviene revisar si corresponde en los demás.</li>
+          </ul>
+        </div>
+        <div class="eff-rule"><b>Dejalo como está cuando es una sola cosa</b>Una app HTML que resuelve una situación puntual se queda en su proyecto clásico, aunque tenga muchas funciones. Lo mismo una consulta o un documento suelto. Ahí no hacen falta hilos en paralelo, y un proyecto nuevo gasta más cupo que una conversación sola.</div>
+      </div>
+      <div class="takeaway">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B5573A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+        <span>La regla de Anthropic: un proyecto nuevo vale la pena cuando el trabajo tiene un objetivo que dura más que una sesión de trabajo y sigue generando tareas.</span>
+      </div>
+
+      <div class="eyebrow" style="margin-top:6px;">Antes de convertir uno</div>
+      <div class="eff-rules eff-4">
+        <div class="eff-rule"><b>Es personal</b>Cada proyecto nuevo es privado de quien lo crea: no se comparte con el resto del equipo.</div>
+        <div class="eff-rule"><b>Solo quien lo creó</b>Un proyecto clásico lo puede convertir únicamente la persona que lo creó, y no desde el celular.</div>
+        <div class="eff-rule"><b>No todos se pueden convertir</b>Los proyectos compartidos o archivados, y algunos con tareas programadas o carpetas de la compu, no se pueden pasar al formato nuevo.</div>
+        <div class="eff-rule"><b>El original queda archivado</b>Se puede restaurar, pero lo que hagas en el proyecto nuevo no vuelve al viejo.</div>
+      </div>
+      <div class="note" style="line-height:1.5;">Fuentes oficiales: <a href="https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise" target="_blank" rel="noopener">anuncio para Team y Enterprise ↗</a> · <a href="https://support.claude.com/en/articles/18672918-turn-on-the-new-version-of-projects-for-your-team-or-enterprise-organization" target="_blank" rel="noopener">artículo de ayuda ↗</a> · <a href="https://code.claude.com/docs/en/claude-projects" target="_blank" rel="noopener">documentación ↗</a> · <a href="https://claude.com/resources/articles/projects-redesigned" target="_blank" rel="noopener">anuncio para Pro y Max ↗</a></div>
+    </div>
+  </section>
+
   <section class="panel" id="panel-links" role="tabpanel" hidden>
     <div class="links" id="links"></div>
   </section>
@@ -324,7 +366,7 @@
       <span class="sep"></span>
       <svg class="logo-anthropic" role="img" viewBox="0 0 570 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Anthropic"><path d="M139.492 12.9945H160.265V62.9392H173.525V12.9945H194.298V1.06077H139.492V12.9945Z" fill="currentColor"></path><path d="M116.066 44.3757L88.221 1.06077H73.1934V62.9392H86.011V19.6243L113.856 62.9392H128.884V1.06077H116.066V44.3757Z" fill="currentColor"></path><path d="M247.337 25.7238H218.166V1.06077H204.906V62.9392H218.166V37.6575H247.337V62.9392H260.597V1.06077H247.337V25.7238Z" fill="currentColor"></path><path d="M24.663 1.06077L0 62.9392H13.7901L18.834 49.9447H44.6365L49.6796 62.9392H63.4696L38.8066 1.06077H24.663ZM23.2946 38.453L31.7348 16.7072L40.175 38.453H23.2946Z" fill="currentColor"></path><path d="M370.475 0C352.619 0 339.978 13.2597 339.978 32.0884C339.978 50.7403 352.619 64 370.475 64C388.243 64 400.796 50.7403 400.796 32.0884C400.796 13.2597 388.243 0 370.475 0ZM370.475 51.6243C360.044 51.6243 353.68 44.1989 353.68 32.0884C353.68 19.8011 360.044 12.3757 370.475 12.3757C380.818 12.3757 387.094 19.8011 387.094 32.0884C387.094 44.1989 380.818 51.6243 370.475 51.6243Z" fill="currentColor"></path><path d="M555.845 42.1657C553.547 48.1768 548.95 51.6243 542.674 51.6243C532.243 51.6243 525.878 44.1989 525.878 32.0884C525.878 19.8011 532.243 12.3757 542.674 12.3757C548.95 12.3757 553.547 15.8232 555.845 21.8343H569.901C566.453 8.57459 556.11 0 542.674 0C524.818 0 512.177 13.2597 512.177 32.0884C512.177 50.7403 524.818 64 542.674 64C556.199 64 566.541 55.337 569.989 42.1657H555.845Z" fill="currentColor"></path><path d="M471.337 1.06077L496 62.9392H509.525L484.862 1.06077H471.337Z" fill="currentColor"></path><path d="M443.403 1.06077H413.171V62.9392H426.431V40.4862H443.403C457.459 40.4862 466.033 33.0608 466.033 20.7735C466.033 8.48619 457.459 1.06077 443.403 1.06077ZM442.784 28.5525H426.431V12.9945H442.784C449.326 12.9945 452.773 15.6464 452.773 20.7735C452.773 25.9006 449.326 28.5525 442.784 28.5525Z" fill="currentColor"></path><path d="M329.812 19.8895C329.812 8.22099 321.238 1.06077 307.182 1.06077H276.95V62.9392H290.21V38.7182H304.971L318.232 62.9392H332.906L318.223 36.8734C325.593 34.0402 329.812 28.0743 329.812 19.8895ZM290.21 12.9945H306.564C313.105 12.9945 316.552 15.3812 316.552 19.8895C316.552 24.3978 313.105 26.7845 306.564 26.7845H290.21V12.9945Z" fill="currentColor"></path></svg>
     </div>
-    <span>Guía interna H&amp;A · v25 · Datos verificados al 20 de noviembre de 2026</span>
+    <span>Guía interna H&amp;A · v26 · Datos verificados al 20 de noviembre de 2026</span>
   </footer>
 </div>
 
@@ -414,6 +456,9 @@ const FUENTES = [
   { kind: 'Guía oficial', title: 'Prompts para Fable 5.2', desc: 'Esfuerzo, tareas completas, aprobaciones e informes.', url: DOCS + 'prompting-claude-fable-5-2' },
   { kind: 'Para todos los modelos', title: 'Mejores prácticas de prompting', desc: 'Las técnicas que sirven con cualquier modelo de Claude.', url: DOCS + 'claude-prompting-best-practices' },
   { kind: 'Referencia', title: 'Niveles de esfuerzo', desc: 'Qué hace cada nivel y cuál recomienda Anthropic por modelo.', url: 'https://platform.claude.com/docs/es/build-with-claude/effort' },
+  { kind: 'Proyectos', title: 'Proyectos en Team y Enterprise', desc: 'Anuncio del formato nuevo de proyectos, en beta (30/11/2026).', url: 'https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise' },
+  { kind: 'Proyectos', title: 'Activar y convertir proyectos', desc: 'Artículo de ayuda: quién lo activa, qué pasa con los proyectos clásicos y cuáles no se pueden convertir.', url: 'https://support.claude.com/en/articles/18672918-turn-on-the-new-version-of-projects-for-your-team-or-enterprise-organization' },
+  { kind: 'Proyectos', title: 'Cómo funcionan los proyectos', desc: 'Documentación: chat del proyecto, hilos, memoria compartida y cuándo conviene uno.', url: 'https://code.claude.com/docs/en/claude-projects' },
   { kind: 'Anuncio', title: 'Claude Fable 5.2', desc: 'Presentación oficial con gráficos y tabla comparativa (09/11/2026). Se presentó junto con Mythos 5.2.', url: 'https://www.anthropic.com/claude-fable-and-mythos-5-2' },
   { kind: 'Anuncio', title: 'Claude Opus 5.5', desc: 'Presentación oficial con gráficos y tabla comparativa (22/09/2026).', url: 'https://www.anthropic.com/claude-opus-5-5' },
   { kind: 'Anuncio', title: 'Claude Haiku 5.5', desc: 'Presentación oficial con gráficos y tabla comparativa (07/10/2026).', url: 'https://www.anthropic.com/claude-haiku-5-5' },
@@ -518,7 +563,7 @@ function renderLinks() {
 function setTab(tab) {
   state.tab = tab;
   document.querySelectorAll('.tab').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === tab)));
-  ['tips', 'chart', 'links'].forEach((t) => { document.getElementById('panel-' + t).hidden = t !== tab; });
+  ['tips', 'chart', 'proyectos', 'links'].forEach((t) => { document.getElementById('panel-' + t).hidden = t !== tab; });
   if (tab === 'chart') renderBench();
 }
 
@@ -532,9 +577,10 @@ document.getElementById('bench-btns').addEventListener('click', (e) => {
   if (btn) { state.bench = Number(btn.dataset.bench); renderBench(); }
 });
 
-// Navegación entre vistas por hash (#profundizar), así el link se puede compartir.
+// Navegación entre vistas por hash (#profundizar, #proyectos), así el link se puede compartir.
 function route() {
-  const deep = location.hash === '#profundizar';
+  const deep = location.hash === '#profundizar' || location.hash === '#proyectos';
+  if (location.hash === '#proyectos') setTab('proyectos');
   document.getElementById('view-guia').hidden = deep;
   document.getElementById('view-profundizar').hidden = !deep;
   window.scrollTo(0, 0);
