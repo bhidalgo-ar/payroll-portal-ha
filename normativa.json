@@ -1,86 +1,74 @@
 {
  "meta": {
-  "consultado": "2026-12-01",
+  "consultado": "2026-12-02",
   "fuente": "Boletín Oficial de la República Argentina, listado de la primera sección",
   "nota": "Organismo, norma y detalle copiados del sumario de cada edición. Las ediciones del 29-10-2026 (BO Nº 36.023), del 30-10-2026 (BO Nº 36.024), del 02-11-2026 (BO Nº 36.025), del 03-11-2026 (BO Nº 36.026), del 05-11-2026 (BO Nº 36.028), del 06-11-2026 (BO Nº 36.029) y del 12-11-2026 (BO Nº 36.031) se tomaron del PDF oficial de la primera sección (otslist.boletinoficial.gob.ar) porque el listado web cortó la conexión; por eso el enlace de esas normas es el PDF de la edición.",
   "filtro": "Se muestran ARCA, ANSES, salario mínimo, feriados, SRT (montos y prestaciones) y homologaciones de convenios. Se excluyen estatutos y altas de asociaciones sindicales, concursos y designaciones."
  },
  "items": [
   {
-   "organismo": "ADMINISTRACIÓN NACIONAL DE LA SEGURIDAD SOCIAL",
-   "norma": "Resolución 329/2026",
-   "detalle": "RESOL-2026-329-ANSES-ANSES",
-   "fecha": "2026-12-01",
-   "tema": "Seguridad social",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351088/20261201"
-  },
-  {
-   "organismo": "ADMINISTRACIÓN NACIONAL DE LA SEGURIDAD SOCIAL",
-   "norma": "Resolución 328/2026",
-   "detalle": "RESOL-2026-328-ANSES-ANSES",
-   "fecha": "2026-12-01",
-   "tema": "Seguridad social",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351087/20261201"
-  },
-  {
-   "organismo": "ADMINISTRACIÓN NACIONAL DE LA SEGURIDAD SOCIAL",
-   "norma": "Resolución 327/2026",
-   "detalle": "RESOL-2026-327-ANSES-ANSES",
-   "fecha": "2026-12-01",
-   "tema": "Seguridad social",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351086/20261201",
-   "resumen": "ESTABLECESE QUE EL HABER MINIMO GARANTIZADO VIGENTE A PARTIR DEL MES DE DICIEMBRE DE 2026, DISPUESTO DE CONFORMIDAD CON LAS PREVISIONES DE LOS ARTICULOS 8° DE LA LEY N° 26.417 Y 2° DEL DECRETO N° 274/24, SERA DE PESOS CUATROCIENTOS CINCUENTA Y TRES MIL SETECIENTOS NOVENTA Y SEIS CON SETENTA CENTAVOS ($ 453.796,70). ESTABLECESE QUE EL HABER MAXIMO VIGENTE A PARTIR DEL MES DE DICIEMBRE DE 2026. ESTABLECENSE LAS BASES IMPONIBLES MINIMA Y MAXIMA PREVISTAS EN EL PRIMER PARRAFO DEL ARTICULO 9° DE LA LEY N° 24.241 -TEXTO SEGUN LEY N° 26.222. ESTABLECESE EL IMPORTE DE LA PRESTACION BASICA UNIVERSAL (PBU). ESTABLECESE EL IMPORTE DE LA PENSION UNIVERSAL PARA EL ADULTO MAYOR (PUAM).",
-   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-432767"
-  },
-  {
-   "organismo": "PODER EJECUTIVO",
-   "norma": "Decreto 1432/2026",
-   "detalle": "DECTO-2026-1432-APN-PTE - Bono Extraordinario Previsional.",
-   "fecha": "2026-11-30",
-   "tema": "Seguridad social",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351018/20261130",
-   "resumen": "OTORGASE UN BONO EXTRAORDINARIO PREVISIONAL POR UN MONTO MAXIMO DE PESOS SETENTA MIL ($70.000) A LOS BENEFICIARIOS ENUNCIADOS EN EL ARTICULO 2° DEL PRESENTE DECRETO Y CUYOS HABERES PREVISIONALES SE ENCUENTREN COMPRENDIDOS DENTRO DE LOS PARAMETROS ESTABLECIDOS EN LOS ARTICULOS 3° Y 4° DE LA PRESENTE MEDIDA, QUE SE ABONARA EN EL MES DE DICIEMBRE DE 2026.",
-   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-432709"
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1022/2026",
+   "detalle": "DI-2026-1022-APN-DNRYRT#MCH",
+   "fecha": "2026-12-02",
+   "tema": "Convenciones colectivas de trabajo",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351279/20261202"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
-   "norma": "Disposición 977/2026",
-   "detalle": "DI-2026-977-APN-DNRYRT#MCH",
-   "fecha": "2026-11-30",
+   "norma": "Disposición 1020/2026",
+   "detalle": "DI-2026-1020-APN-DNRYRT#MCH",
+   "fecha": "2026-12-02",
    "tema": "Convenciones colectivas de trabajo",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351070/20261130",
-   "resumen": "DECLARESE HOMOLOGADO EL ACUERDO OBRANTE EN EL DOCUMENTO Nº RE-2025-31908448-APNDGDYD#JGM DEL EXPEDIENTE Nº EX-2025-31908821- -APN-DGDYD#JGM CELEBRADO ENTRE EL CENTRO DE JEFES Y OFICIALES MAQUINISTAS NAVALES, EL CENTRO DE PATRONES Y OFCIALES FLUVIALES DE PESCA Y DE CABOTAJE MARITIMO, LA ASOCIACION PROFESIONAL DE CAPITANES Y BAQUEANOS FLUVIALES DE LA MARINA MERCANTE, EL SINDICATO CONDUCTORES NAVALES DE LA REPUBLICA ARGENTINA (SI.CO.NA.RA.) Y EL SINDICATO DE OBREROS MARITIMOS UNIDOS, POR LA PARTE SINDICAL, Y LA CAMARA ARMADORES DE REMOLCADORES, POR LA PARTE EMPLEADORA, CONFORME A LO DISPUESTO EN LA LEY DE NEGOCIACION COLECTIVA Nº 14.250 (T.O. 2004).",
-   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-432747"
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351280/20261202"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
-   "norma": "Disposición 976/2026",
-   "detalle": "DI-2026-976-APN-DNRYRT#MCH",
-   "fecha": "2026-11-30",
+   "norma": "Disposición 1019/2026",
+   "detalle": "DI-2026-1019-APN-DNRYRT#MCH",
+   "fecha": "2026-12-02",
    "tema": "Convenciones colectivas de trabajo",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351072/20261130",
-   "resumen": "PROCEDASE AL REGISTRO DEL ACUERDO Y ANEXO OBRANTES EN EL DOCUMENTO Nº RE-2025-136073984-APN-DGDTEYSS#MCH DEL EXPEDIENTE Nº EX-2025-136074018- -APN-DGDTEYSS#MCH CELEBRADOS ENTRE LA FEDERACION OBRERA DE LA INDUSTRIA DEL VESTIDO Y AFINES Y EL SINDICATO OBRERO DE LA INDUSTRIA DEL VESTIDO Y AFINES, POR LA PARTE SINDICAL, Y LA EMPRESA YKK ARGENTINA SOCIEDAD ANONIMA, POR LA PARTE EMPLEADORA, CONFORME A LO DISPUESTO EN LA LEY DE NEGOCIACION COLECTIVA Nº 14.250 (T.O. 2004).",
-   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-432751"
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351281/20261202"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
-   "norma": "Disposición 974/2026",
-   "detalle": "DI-2026-974-APN-DNRYRT#MCH",
-   "fecha": "2026-11-30",
+   "norma": "Disposición 1018/2026",
+   "detalle": "DI-2026-1018-APN-DNRYRT#MCH",
+   "fecha": "2026-12-02",
    "tema": "Convenciones colectivas de trabajo",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351073/20261130",
-   "resumen": "PROCEDASE AL REGISTRO DEL ACUERDO Y ESCALAS SALARIALES OBRANTES EN LAS PAGINAS 2/4 DEL DOCUMENTO Nº RE-2025-26100284-APN-DGDTEYSS#MCH DEL EXPEDIENTE Nº EX-2025-26100362- -APN-DGDTEYSS#MCH CELEBRADOS ENTRE EL SINDICATO DE MECANICOS Y AFINES DEL TRANSPORTE AUTOMOTOR DE LA REPUBLICA ARGENTINA, POR LA PARTE SINDICAL, Y LA EMPRESA GAULOIS AUTOMOTORES SOCIEDAD ANONIMA, POR LA PARTE EMPLEADORA, CONFORME A LO DISPUESTO EN LA LEY DE NEGOCIACION COLECTIVA Nº 14.250 (T.O. 2004).",
-   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-432753"
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351282/20261202"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
-   "norma": "Disposición 973/2026",
-   "detalle": "DI-2026-973-APN-DNRYRT#MCH",
-   "fecha": "2026-11-30",
+   "norma": "Disposición 1016/2026",
+   "detalle": "DI-2026-1016-APN-DNRYRT#MCH",
+   "fecha": "2026-12-02",
    "tema": "Convenciones colectivas de trabajo",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351071/20261130",
-   "resumen": "DECLARASE HOMOLOGADO EL ACUERDO CELEBRADO ENTRE LA EMPRESA TEXTILANA SOCIEDAD ANONIMA, POR LA PARTE EMPLEADORA, Y LA ASOCIACION OBRERA TEXTIL DE LA REPUBLICA ARGENTINA (AOT) - DELEGACION MAR DEL PLATA, OBRANTE EN EL DOCUMENTO Nº RE-2026-07913581-APN-DGDTEYSS#MCH, RATIFICADO POR LA ENTIDAD SINDICAL CENTRAL EN EL DOCUMENTO N° RE-2026-35906239-APN-DGDTEYSS#MCH DE AUTOS, EN EL MARCO DEL ARTICULO 223 BIS DE LA LEY N° 20.744 (T.O. 1976).",
-   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-432748"
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351277/20261202"
+  },
+  {
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1015/2026",
+   "detalle": "DI-2026-1015-APN-DNRYRT#MCH",
+   "fecha": "2026-12-02",
+   "tema": "Convenciones colectivas de trabajo",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351273/20261202"
+  },
+  {
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1014/2026",
+   "detalle": "DI-2026-1014-APN-DNRYRT#MCH",
+   "fecha": "2026-12-02",
+   "tema": "Convenciones colectivas de trabajo",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351271/20261202"
+  },
+  {
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1013/2026",
+   "detalle": "DI-2026-1013-APN-DNRYRT#MCH",
+   "fecha": "2026-12-02",
+   "tema": "Convenciones colectivas de trabajo",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351270/20261202"
   }
  ]
 }
