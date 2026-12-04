@@ -1,7 +1,7 @@
 {
   "meta": {
-    "actualizado": "2026-12-02",
-    "nota": "Vencimientos de ARCA que muestra el portal en «Próximos vencimientos». Fuente: Agenda de Vencimientos oficial de ARCA (seti.afip.gob.ar), consultada el 2026-10-05 y de nuevo el 2026-10-28 (F.931 y SICORE del período octubre 2026 pasaron de 10/11/12 a 11/12/13 de noviembre: el 10/11 es feriado bancario nacional por la visita del Papa, Com. BCRA \"A\" 8487); ARCA tiene publicado hasta diciembre 2026; el 2026-12-02 se cargó enero 2027 (F.931 período dic 2026: 11/12/13 de enero; SICORE 2ª quincena dic: 11/12/13 de enero; SICORE 1ª quincena ene: 21/22/25 de enero), agenda actualizada al 2026-12-01 08:48 ART. F.931 = SIPA, empleadores, régimen general. Ganancias 4ª categoría = régimen general de retenciones SICORE (RG 2233): la agenda no la discrimina aparte. F.1359 no tiene vencimiento entre oct y dic 2026 (es anual). Se validan con `node scripts/validar-vencimientos.mjs` antes de pushear. Nunca cargar fechas de memoria ni de fuentes no oficiales."
+    "actualizado": "2026-12-04",
+    "nota": "Vencimientos de ARCA que muestra el portal en «Próximos vencimientos». Fuente: Agenda de Vencimientos oficial de ARCA (seti.afip.gob.ar), consultada el 2026-10-05 y de nuevo el 2026-10-28 (F.931 y SICORE del período octubre 2026 pasaron de 10/11/12 a 11/12/13 de noviembre: el 10/11 es feriado bancario nacional por la visita del Papa, Com. BCRA \"A\" 8487); ARCA tiene publicado hasta febrero 2027; el 2026-12-02 se cargó enero 2027 (F.931 período dic 2026: 11/12/13 de enero; SICORE 2ª quincena dic: 11/12/13 de enero; SICORE 1ª quincena ene: 21/22/25 de enero), agenda actualizada al 2026-12-01 08:48 ART; el 2026-12-04 se cargó febrero 2027 (F.931 período ene 2027: 10/11/12 de febrero; SICORE 2ª quincena ene: 10/11/12 de febrero; SICORE 1ª quincena feb: 22/23/24 de febrero), agenda actualizada al 2026-12-03 08:48 ART. F.931 = SIPA, empleadores, régimen general. Ganancias 4ª categoría = régimen general de retenciones SICORE (RG 2233): la agenda no la discrimina aparte. F.1359 no tiene vencimiento entre oct y dic 2026 (es anual). Se validan con `node scripts/validar-vencimientos.mjs` antes de pushear. Nunca cargar fechas de memoria ni de fuentes no oficiales."
   },
   "vencimientos": [
     {
@@ -240,6 +240,66 @@
         {
           "terminaciones": "7-8-9",
           "fecha": "2027-01-25"
+        }
+      ],
+      "fuente": "https://seti.afip.gob.ar/av/seleccionVencimientos.do"
+    },
+    {
+      "id": "f931-2027-01",
+      "nombre": "F.931 · Presentación y pago",
+      "periodo": "2027-01",
+      "grupos": [
+        {
+          "terminaciones": "0-1-2-3",
+          "fecha": "2027-02-10"
+        },
+        {
+          "terminaciones": "4-5-6",
+          "fecha": "2027-02-11"
+        },
+        {
+          "terminaciones": "7-8-9",
+          "fecha": "2027-02-12"
+        }
+      ],
+      "fuente": "https://seti.afip.gob.ar/av/seleccionVencimientos.do"
+    },
+    {
+      "id": "sicore-q2-2027-01",
+      "nombre": "Ganancias 4ª (SICORE) · 2ª quincena ene + DJ F.744",
+      "periodo": "2027-01",
+      "grupos": [
+        {
+          "terminaciones": "0-1-2-3",
+          "fecha": "2027-02-10"
+        },
+        {
+          "terminaciones": "4-5-6",
+          "fecha": "2027-02-11"
+        },
+        {
+          "terminaciones": "7-8-9",
+          "fecha": "2027-02-12"
+        }
+      ],
+      "fuente": "https://seti.afip.gob.ar/av/seleccionVencimientos.do"
+    },
+    {
+      "id": "sicore-q1-2027-02",
+      "nombre": "Ganancias 4ª (SICORE) · Pago 1ª quincena feb",
+      "periodo": "2027-02",
+      "grupos": [
+        {
+          "terminaciones": "0-1-2-3",
+          "fecha": "2027-02-22"
+        },
+        {
+          "terminaciones": "4-5-6",
+          "fecha": "2027-02-23"
+        },
+        {
+          "terminaciones": "7-8-9",
+          "fecha": "2027-02-24"
         }
       ],
       "fuente": "https://seti.afip.gob.ar/av/seleccionVencimientos.do"
