@@ -2,9 +2,9 @@
   "meta": {
     "titulo": "Portal Hidalgo & Asociados",
     "subtitulo": "Herramientas internas del equipo",
-    "version": "2.3",
-    "ultimaActualizacion": "2026-11-30",
-    "ultimaRevision": "2026-11-30",
+    "version": "2.4",
+    "ultimaActualizacion": "2026-12-07",
+    "ultimaRevision": "2026-12-07",
     "diasReciente": 7,
     "repoDefecto": "bhidalgo-ar/payroll-portal-ha"
   },
@@ -15,13 +15,13 @@
       "descripcion": "Valida la nómina mensual del cliente contra sus archivos de control",
       "url": "https://bhidalgo-ar.github.io/Controles-Varios/",
       "icono": "🔎",
-      "version": "7.6",
+      "version": "8.9",
       "categoria": "Nómina",
       "estado": "productivo",
       "repo": "bhidalgo-ar/Controles-Varios",
       "agregado": "2026-08-04",
-      "actualizado": "2026-11-27",
-      "cambios": 201
+      "actualizado": "2026-12-06",
+      "cambios": 214
     },
     {
       "id": 6,
@@ -33,9 +33,9 @@
       "categoria": "Herramientas",
       "estado": "productivo",
       "agregado": "2026-04-16",
-      "actualizado": "2026-11-20",
+      "actualizado": "2026-12-01",
       "versionPropia": true,
-      "cambios": 29
+      "cambios": 30
     },
     {
       "id": 7,
