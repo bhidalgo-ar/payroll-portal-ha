@@ -1,6 +1,6 @@
 {
  "meta": {
-  "consultado": "2026-12-04",
+  "consultado": "2026-12-09",
   "fuente": "Boletín Oficial de la República Argentina, listado de la primera sección",
   "nota": "Organismo, norma y detalle copiados del sumario de cada edición. Las ediciones del 29-10-2026 (BO Nº 36.023), del 30-10-2026 (BO Nº 36.024), del 02-11-2026 (BO Nº 36.025), del 03-11-2026 (BO Nº 36.026), del 05-11-2026 (BO Nº 36.028), del 06-11-2026 (BO Nº 36.029) y del 12-11-2026 (BO Nº 36.031) se tomaron del PDF oficial de la primera sección (otslist.boletinoficial.gob.ar) porque el listado web cortó la conexión; por eso el enlace de esas normas es el PDF de la edición.",
   "filtro": "Se muestran ARCA, ANSES, salario mínimo, feriados, SRT (montos y prestaciones) y homologaciones de convenios. Se excluyen estatutos y altas de asociaciones sindicales, concursos y designaciones."
@@ -12,7 +12,9 @@
    "detalle": "DISFC-2026-3-APN-GCP#SRT",
    "fecha": "2026-12-04",
    "tema": "Riesgos del trabajo",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351419/20261204"
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351419/20261204",
+   "resumen": "TENGASE POR ACREDITADAS LAS CARACTERISTICAS TECNICAS DE LA PLATAFORMA TECNOLOGICA PROPUESTA POR SERENA ASEGURADORA DE RIESGOS DEL TRABAJO S.A.U., LA CUAL SE ADJUNTA COMO ANEXO DI-2026-115125195-APN-SS#SRT, DE ACUERDO AL INGRESO DE ESTA SUPERINTENDENCIA DE RIESGOS DEL TRABAJO (S.R.T.) N° 2.435.711 DE FECHA 04 DE SEPTIEMBRE DE 2026, EN EL MARCO DE LA RESOLUCION S.R.T. N° 82 DE FECHA 16 DE DICIEMBRE DE 2020, PARA EFECTUAR NOTIFICACIONES ELECTRONICAS A LOS TRABAJADORES, EN TANTO LA MISMA CUMPLE CON LOS REQUISITOS TECNICOS DE SEGURIDAD, INTEGRIDAD DE DATOS E IDENTIFICACION DE USUARIOS EXIGIDOS POR LA NORMATIVA VIGENTE.",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433051"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
@@ -20,7 +22,9 @@
    "detalle": "DI-2026-1056-APN-DNRYRT#MCH",
    "fecha": "2026-12-04",
    "tema": "Convenciones colectivas de trabajo",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351442/20261204"
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351442/20261204",
+   "resumen": "PROCEDASE AL REGISTRO DEL ACUERDO QUE LUCE EN EL ARCHIVO EMBEBIDO EN EL DOCUMENTO N° IF2024-121351231-APN-DGD#MT DEL EXPEDIENTE N° EX-2024-105277395- -APN-DGD#MT CELEBRADO ENTRE LA ASOCIACION DEL PERSONAL JERARQUICO DEL AGUA Y LA ENERGIA (APJAE), POR LA PARTE SINDICAL, Y LA EMPRESA DISTRIBUIDORA DE ELECTRICIDAD DEL ESTE SOCIEDAD ANONIMA, POR LA PARTE EMPLEADORA, CONFORME LO DISPUESTO EN LA LEY DE NEGOCIACION COLECTIVA Nº 14.250 (T.O. 2004).",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433011"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
@@ -28,7 +32,9 @@
    "detalle": "DI-2026-1055-APN-DNRYRT#MCH",
    "fecha": "2026-12-04",
    "tema": "Convenciones colectivas de trabajo",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351441/20261204"
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351441/20261204",
+   "resumen": "PROCEDASE AL REGISTRO DEL ACUERDO Y ANEXOS OBRANTES EN EL DOCUMENTO N° RE-2024-107553622-APN-DGD#MT DEL EXPEDIENTE N° EX-2024-107554004- -APN-DGD#MT CELEBRADO ENTRE EL SINDICATO DE TRABAJADORES DE JUEGOS DE AZAR, ENTRETENIMIENTO, ESPARCIMIENTO, RECREACION Y AFINES DE LA REPUBLICA ARGENTINA (ALEARA), POR LA PARTE SINDICAL, Y LA EMPRESA CASINO MAGIC NEUQUEN SOCIEDAD ANONIMA, POR LA PARTE EMPLEADORA, CONFORME LO DISPUESTO EN LA LEY DE NEGOCIACION COLECTIVA N° 14.250 (T.O. 2004).",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433010"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
@@ -36,7 +42,9 @@
    "detalle": "DI-2026-1054-APN-DNRYRT#MCH",
    "fecha": "2026-12-04",
    "tema": "Convenciones colectivas de trabajo",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351440/20261204"
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351440/20261204",
+   "resumen": "PROCEDASE AL REGISTRO DEL ACUERDO QUE LUCE EN EL DOCUMENTO N° RE-2024-77783941-APN-DGD#MT DE EXPEDIENTE N° EX-2024-77783991- -APN-DGD#MT, CELEBRADO ENTRE LA ASOCIACION DEL PERSONAL JERARQUICO DEL AGUA Y LA ENERGIA (APJAE), POR EL SECTOR SINDICAL, Y LA FEDERACION PAMPEANA DE COOPERATIVAS ELECTRICAS Y DE SERVICIOS PUBLICOS COOPERATIVA LIMITADA, POR EL SECTOR EMPLEADOR, CONFORME A LO DISPUESTO EN LA LEY DE NEGOCIACION COLECTIVA Nº 14.250 (T.O 2004).",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433009"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
@@ -44,7 +52,9 @@
    "detalle": "DI-2026-1052-APN-DNRYRT#MCH",
    "fecha": "2026-12-04",
    "tema": "Convenciones colectivas de trabajo",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351446/20261204"
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351446/20261204",
+   "resumen": "DECLARASE HOMOLOGADO EL ACUERDO CELEBRADO ENTRE LA EMPRESA MOENA SOCIEDAD ANONIMA, POR LA PARTE EMPLEADORA Y EL SINDICATO DE MECANICOS Y AFINES DEL TRANSPORTE AUTOMOTOR DE LA REPUBLICA ARGENTINA (SMATA) POR LA PARTE SINDICAL, OBRANTE EN LAS PAGINAS 1/3 DEL DOCUMENTO N° RE-2025-106195090-APN-DGDTEYSS#MCH DE AUTOS, EN EL MARCO DEL ARTICULO 223 BIS DE LA LEY N° 20.744 (T.O.1976).",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433016"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
@@ -52,7 +62,9 @@
    "detalle": "DI-2026-1051-APN-DNRYRT#MCH",
    "fecha": "2026-12-04",
    "tema": "Convenciones colectivas de trabajo",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351444/20261204"
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351444/20261204",
+   "resumen": "DECLARANSE HOMOLOGADOS EL ACUERDO Y EL ACTA ACLARATORIA DEL MISMO CELEBRADOS ENTRE LA EMPRESA I.A.D.A. SOCIEDAD ANONIMA, POR LA PARTE EMPLEADORA, Y EL SINDICATO DE TRABAJADORES DE INDUSTRIAS DE LA ALIMENTACION, POR LA PARTE SINDICAL, OBRANTE EN LAS PAGINAS 1/4 DEL DOCUMENTO Nº RE-2026-54358704-APN-DTD#JGM Y EN EL INFORME Nº IF-2026-73031159-APN-DNC#MCH DE LOS AUTOS DE REFERENCIA, EN EL MARCO DEL ARTICULO 4° DEL DECRETO N° 633/2018, CON LOS ALCANCES Y LIMITACIONES DEL CONSIDERANDO SEPTIMO DE LA PRESENTE.",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433013"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
@@ -60,7 +72,9 @@
    "detalle": "DI-2026-1049-APN-DNRYRT#MCH",
    "fecha": "2026-12-04",
    "tema": "Convenciones colectivas de trabajo",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351443/20261204"
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351443/20261204",
+   "resumen": "DECLARASE HOMOLOGADO EL ACUERDO CELEBRADO ENTRE LA FIRMA YKK ARGENTINA SOCIEDAD ANONIMA, POR LA PARTE EMPLEADORA Y EL SINDICATO OBRERO DE LA INDUSTRIA DEL VESTIDO Y AFINES (SOIVA) Y LA FEDERACION OBRERA DE LA INDUSTRIA DEL VESTIDO Y AFINES (FONIVA) POR LA PARTE SINDICAL, OBRANTE EN LAS PAGINAS 1/6 DEL DOCUMENTO N° RE-2025-142194493-APN-DGDTEYSS#MCH DE AUTOS, CON LOS ALCANCES Y LIMITACIONES DEL CONSIDERANDO SEPTIMO DE LA PRESENTE.",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433012"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
@@ -68,7 +82,9 @@
    "detalle": "DI-2026-1048-APN-DNRYRT#MCH",
    "fecha": "2026-12-04",
    "tema": "Convenciones colectivas de trabajo",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351435/20261204"
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351435/20261204",
+   "resumen": "DECLARANSE HOMOLOGADOS EL ACUERDO Y ACTA ACLARATORIA CELEBRADOS ENTRE LA EMPRESA PIRELLI NEUMATICOS SOCIEDAD ANONIMA INDUSTRIAL Y COMERCIAL (CUIT N° 33-50223253-9), POR LA PARTE EMPLEADORA, Y EL SINDICATO OBRERO DEL CAUCHO, ANEXOS Y AFINES, POR LA PARTE SINDICAL, OBRANTES EN LOS DOCUMENTOS Nº RE-2026-40533444-APN-DGDYD#JGM Y N° IF-2026-52516213-APN-DNC#MCH DE AUTOS, EN EL MARCO DEL ARTICULO 4° DEL DECRETO N° 633/2018.",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433003"
   }
  ]
 }
