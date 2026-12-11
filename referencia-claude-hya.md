@@ -1,6 +1,6 @@
 # Claude en Hidalgo & Asociados — referencia del equipo
 
-**Verificado al 20 de noviembre de 2026.** Reemplaza al documento de investigación de abril de 2026
+**Verificado al 11 de diciembre de 2026.** Reemplaza al documento de investigación de abril de 2026
 (`compass_artifact_wf-162df681...md`), que quedó completamente desactualizado: hablaba de Opus 4.6,
 Sonnet 4.6 y "adaptive thinking", ninguno de los cuales es el estado actual.
 
@@ -262,6 +262,11 @@ casos propios, o se dejan con la nota de procedencia que ya tienen.
 - Qué cuesta una tarea en Opus 5.5 (claude.dev): <https://claude.dev/blog/what-a-task-costs-on-opus-5-5/>
 - Manejo de datos en Claude Code: <https://docs.anthropic.com/en/docs/claude-code/data-usage>
 - Centro de privacidad: <https://privacy.claude.com>
+- Claude Duet, novedad del 10/12/2026: <https://claude.com/changelog/claude-duet-out-of-research-preview>
+- Claude Duet, página del producto: <https://claude.com/product/claude-duet>
+- Claude Duet, artículo de ayuda: <https://support.claude.com/en/articles/17631495-get-started-with-claude-duet>
+- Claude Duet, seguridad y privacidad: <https://claude.com/resources/articles/claude-duet-safety-privacy-and-security>
+- Claude Duet para Mac (Compliance API y uso de la computadora): <https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac>
 
 Los cuatro anuncios oficiales y las cuatro guías de prompting de esta lista se volvieron a abrir el 30 de octubre de 2026;
 la tabla de modelos vigentes (§2) se contrastó ese día con <https://platform.claude.com/docs/en/about-claude/models/overview>.
@@ -269,3 +274,39 @@ El 11 de noviembre de 2026 se volvió a contrastar esa tabla (Fable 5.2 vigente,
 abrieron el anuncio y la guía de prompting de Fable 5.2, que reemplazan a los de Fable 5.1.
 Los links de claude.dev salieron de una búsqueda: el dominio está bloqueado en el entorno y no se abrieron.
 Claude Design se verificó por captura de pantalla del producto, no por documentación publicada.
+El 11 de diciembre de 2026 se volvió a contrastar la tabla de modelos vigentes (sin cambios), se reabrieron los
+cuatro anuncios y las cuatro guías de prompting, y se abrieron las fuentes de Claude Duet de esta lista.
+
+---
+
+## 10. Claude Duet
+
+Pestaña propia en Profundizar desde la v27 (pedido del 11/12/2026). Agente proactivo, app aparte de Claude, con la
+misma memoria, skills y conectores de la cuenta. Salió de research preview el **10/12/2026**, sin lista de espera, en
+Pro, Max, Ultra y Team, sin costo adicional; Enterprise solo por beta privada. iOS, Android, Mac (Apple silicon,
+macOS 26.5+) y web (claude.ai/duet). No está en el Espacio Económico Europeo, Reino Unido ni Suiza; Argentina está
+en la lista de 153 países (cuenta el país de facturación del plan).
+
+- **Activación en Team:** se enciende solo el **17/12/2026** si ningún Owner elige nada. Organization settings >
+  Products > Claude Duet: "Enable now" o "Keep disabled". El Owner también decide si Duet puede trabajar con los
+  chats, proyectos, sesiones de Claude Code y tareas de Cowork de cada usuario. El uso de la computadora en la app
+  de Mac está en beta, apagado por defecto, y lo habilita un Owner.
+- **Qué hace:** resumen de la mañana, revisa las apps conectadas cada pocas horas (no en tiempo real), trabajos
+  largos con la app cerrada (resultado en la pestaña Make), computadora y navegador propios en la nube (se puede
+  tomar el control), canales por tema con memoria compartida, pestaña Tasks, recordatorios y rutinas, y coordina
+  proyectos, Claude Code y Cowork. No escribe en proyectos clásicos.
+- **Aprobaciones:** lee, busca y redacta sin preguntar; hace cambios chicos solo (guardar borrador, evento sin
+  invitados). Pide aprobación antes de mandar algo sensible, pagar o borrar, mostrando destino, contenido y
+  destinatarios. Las tareas programadas no siempre preguntan; para pagar pregunta siempre. Lo de mayor riesgo lo
+  pregunta aunque haya una regla.
+- **Cupo:** comparte los límites del plan con Claude y Claude Code (5 horas y semanal). El trabajo de fondo descuenta
+  del semanal, no del de 5 horas. Al llegar al límite, el resumen y las revisiones se pausan.
+- **Datos:** las apps conectadas en Claude pasan a Duet; lo leído queda aunque se desconecte la app, hasta borrar la
+  memoria. Riesgo de instrucciones engañosas en mails y páginas de terceros. Nunca comparte credenciales, números
+  completos de tarjeta o cuenta bancaria ni números de documento. Sus chats todavía no están en la Compliance API.
+  Las reglas de `datos-y-planes-claude-hya.md` valen igual.
+
+Pendiente, sin fuente oficial abierta: si Duet funciona con Outlook o Teams (los ejemplos oficiales son Gmail,
+Google Calendar, Google Drive y Slack), una frase oficial de que los datos de Duet no se usan para entrenar en Team
+(solo está la política general de productos comerciales), y si se puede activar por usuario o grupo.
+No se escribe en la guía qué modelo corre por debajo de Duet (regla del §6).
