@@ -3,7 +3,7 @@
     "titulo": "Portal Hidalgo & Asociados",
     "subtitulo": "Herramientas internas del equipo",
     "version": "2.4",
-    "ultimaActualizacion": "2026-12-07",
+    "ultimaActualizacion": "2026-12-11",
     "ultimaRevision": "2026-12-07",
     "diasReciente": 7,
     "repoDefecto": "bhidalgo-ar/payroll-portal-ha"
@@ -29,11 +29,11 @@
       "descripcion": "Qué modelo de Claude usar, con cuánto esfuerzo y cómo pedirle las cosas",
       "url": "https://bhidalgo-ar.github.io/payroll-portal-ha/casos_uso_modelos_comparativa.html",
       "icono": "🤖",
-      "version": "26",
+      "version": "27",
       "categoria": "Herramientas",
       "estado": "productivo",
       "agregado": "2026-04-16",
-      "actualizado": "2026-12-01",
+      "actualizado": "2026-12-11",
       "versionPropia": true,
       "cambios": 30
     },

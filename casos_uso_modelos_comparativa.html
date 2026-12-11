@@ -254,6 +254,7 @@
       <button class="tab" role="tab" data-tab="tips" aria-selected="true">Cómo pedirle las cosas</button>
       <button class="tab" role="tab" data-tab="chart" aria-selected="false">Comparativa oficial</button>
       <button class="tab" role="tab" data-tab="proyectos" aria-selected="false">Proyectos</button>
+      <button class="tab" role="tab" data-tab="duet" aria-selected="false">Claude Duet</button>
       <button class="tab" role="tab" data-tab="links" aria-selected="false">Fuentes</button>
     </div>
   </div>
@@ -354,6 +355,69 @@
     </div>
   </section>
 
+  <section class="panel" id="panel-duet" role="tabpanel" hidden>
+    <div class="eff-block" style="margin-top:0;">
+      <h2>Claude Duet: el agente que se adelanta</h2>
+      <div style="font-size:15px;color:var(--ink-2);max-width:900px;">Duet es una app aparte de Claude que no espera a que le pidas las cosas: revisa las apps que le conectás (mail, calendario, chats, archivos), te avisa lo que necesita una decisión tuya y avanza con el trabajo mientras estás en reuniones o fuera de la compu. Usa la misma memoria, skills y conectores de tu cuenta de Claude. Salió de la versión de prueba el 10 de diciembre de 2026 y está incluido en el plan Team sin costo adicional. Argentina está entre los países habilitados. Se usa en el celular (iOS y Android), en la app de Mac y en la web, en <b>claude.ai/duet</b>.</div>
+
+      <div class="takeaway">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B5573A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+        <span>En las cuentas Team se enciende solo el <b>17 de diciembre de 2026</b>, salvo que un Owner de la cuenta elija "Keep disabled" (dejarlo apagado) o lo active antes con "Enable now", en Organization settings &gt; Products &gt; Claude Duet. El Owner lo puede cambiar cuando quiera. Algunas organizaciones, por ejemplo las que tienen apagada la salida a internet (network egress) o encendidos los dispositivos de confianza (trusted devices), no se encienden solas.</span>
+      </div>
+
+      <div class="eyebrow" style="margin-top:6px;">Qué hace</div>
+      <div class="eff-rules eff-4">
+        <div class="eff-rule"><b>Resumen de la mañana</b>Cada mañana te manda las prioridades del día, las decisiones rápidas y lo que necesitás para cada reunión.</div>
+        <div class="eff-rule"><b>Revisa cada pocas horas</b>Mira las apps conectadas cada pocas horas, retoma conversaciones que quedaron sin respuesta y te avisa lo urgente, aunque no te hayan etiquetado. No revisa todo el tiempo: algo urgente lo puede ver tarde.</div>
+        <div class="eff-rule"><b>Trabajos largos con la app cerrada</b>Le das un objetivo, cerrás la app y sigue. Cuando termina, el resultado (un informe, una planilla, una presentación) aparece en la pestaña Make para que lo revises.</div>
+        <div class="eff-rule"><b>Su propia computadora</b>Trabaja en una computadora en la nube con su propio navegador. Podés ver qué está haciendo, corregirle el rumbo y tomar el navegador para hacer un paso vos.</div>
+      </div>
+      <div class="eff-rules">
+        <div class="eff-rule"><b>Canales</b>Podés abrir un canal por tema para no mezclar todo en una sola conversación. Todos comparten la misma memoria.</div>
+        <div class="eff-rule"><b>Tareas y rutinas</b>La pestaña Tasks es una lista de pendientes que compartís con Duet. También le podés pedir recordatorios o algo que se repita, como "todos los viernes a las 15, listame lo que me comprometí a hacer esta semana".</div>
+        <div class="eff-rule"><b>Coordina el resto de Claude</b>Puede trabajar con tus proyectos, tus sesiones de Claude Code y tus tareas de Cowork, por ejemplo arrancar una sesión de Code o publicar una novedad en un proyecto. No puede mandarles mensajes a los proyectos clásicos.</div>
+      </div>
+
+      <div class="eyebrow" style="margin-top:6px;">Qué hace solo y qué te pregunta</div>
+      <div class="eff-rules">
+        <div class="eff-rule si"><b>Lo hace sin preguntar</b>Algunos cambios chicos, como guardar el borrador de un mail o agendar un evento sin invitados. Lo demás depende de las reglas que le dejes.</div>
+        <div class="eff-rule"><b>Te pide aprobación</b>Antes de mandar un mensaje sensible, pagar o borrar algo, está hecho para mostrarte la acción, a dónde va, el contenido y todos los destinatarios, y esperar tu OK. Podés aprobar una vez o dejarle una regla, pero lo de mayor riesgo lo sigue preguntando.</div>
+        <div class="eff-rule"><b>Ojo con las tareas programadas</b>Una tarea que vos programaste corre sola y no siempre te pregunta antes. Para pagar está hecho para preguntar siempre, aunque sea una rutina o le hayas dejado una regla.</div>
+      </div>
+      <div class="takeaway">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B5573A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+        <span>Se puede equivocar: leer mal una conversación o calcular mal qué es urgente. La recomendación de Anthropic es revisar cada borrador y cada pedido de aprobación antes de confirmarlo.</span>
+      </div>
+
+      <div class="eyebrow" style="margin-top:6px;">Cupo</div>
+      <div class="eff-rules eff-2">
+        <div class="eff-rule"><b>Usa el mismo cupo que Claude y Claude Code</b>Comparte los límites de tu plan, incluido el de cada 5 horas y el semanal. El trabajo que hace solo (el resumen de la mañana y las revisiones) descuenta del límite semanal, no del de 5 horas. Como sigue trabajando cuando no estás, el límite semanal se puede terminar antes que usando solo el chat. Los trabajos grandes, como una planilla de cálculo o una presentación, consumen más.</div>
+        <div class="eff-rule"><b>Para gastar menos</b>Apagá el resumen de la mañana o las revisiones, pedile que deje de hacer una rutina que ya no necesitás, o pausá todo el trabajo de fondo desde la configuración ("Pause all scheduled tasks"). Cuando llegás al límite, el resumen y las revisiones se pausan hasta que se renueva.</div>
+      </div>
+
+      <div class="eyebrow" style="margin-top:6px;">Datos: antes de conectar una app</div>
+      <div class="eff-rules eff-2">
+        <div class="eff-rule"><b>Lee todo lo que le conectes</b>Las apps que ya tenés conectadas en Claude pasan solas a Duet. Lo que ya leyó de una app puede quedar en sus conversaciones, tareas y memoria aunque después la desconectes. Para sacarlo, reiniciá su memoria o borrá los datos de Duet. Entre los ejemplos oficiales están Gmail, Google Calendar, Google Drive, Slack, QuickBooks, HubSpot, Docusign y Calendly. No encontramos confirmación oficial de que funcione con Outlook o Teams.</div>
+        <div class="eff-rule"><b>Lo que leen otros también le llega</b>Duet lee mails y páginas escritos por otras personas, y ese contenido puede traer instrucciones armadas para engañarlo. Anthropic dice que ninguna defensa es perfecta.</div>
+        <div class="eff-rule"><b>Lo que nunca comparte</b>Contraseñas, números completos de tarjeta y de cuenta bancaria, y números de documento: tiene instrucciones de no compartirlos con nadie, aunque se lo pidas. Otros datos privados, como los de salud o los financieros, solo los comparte con tu permiso, y tu propio pedido cuenta como permiso. Anthropic avisa que estos controles a veces fallan.</div>
+        <div class="eff-rule"><b>No queda en la Compliance API</b>Las conversaciones de Duet todavía no aparecen en la Compliance API, la herramienta de monitoreo que Anthropic ofrece en el plan Enterprise (el plan Team no la tiene). Antes de devolverle el navegador, terminá o borrá vos los formularios con datos sensibles.</div>
+      </div>
+      <div class="lockstrip">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#141413" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+        <span><b>Datos de clientes y empleados.</b> Rigen las mismas reglas que en el resto de Claude: solo desde el plan de la empresa, nunca desde una cuenta personal o gratuita. Ante cualquier duda, consultá con IT antes de conectar una casilla o una carpeta con datos de nómina.</span>
+      </div>
+
+      <div class="eyebrow" style="margin-top:6px;">Cómo empezar</div>
+      <div class="eff-rules eff-4">
+        <div class="eff-rule"><b>1. Que esté encendido</b>En el plan Team, Duet tiene que estar encendido para toda la cuenta. Si te dice que no está disponible, pedíselo a un Owner.</div>
+        <div class="eff-rule"><b>2. Entrá</b>Bajá la app para el celular o la Mac, o entrá desde la web en claude.ai/duet, con tu cuenta de Claude de la empresa.</div>
+        <div class="eff-rule"><b>3. Conectá tus apps</b>Mail, calendario y las que uses todos los días. Cada conexión la iniciás vos y la podés cortar cuando quieras.</div>
+        <div class="eff-rule"><b>4. Pedile algo</b>Escribile o mandale un audio como a una persona, o preguntale en qué te puede ayudar.</div>
+      </div>
+      <div class="note" style="line-height:1.5;">Fuentes oficiales: <a href="https://claude.com/changelog/claude-duet-out-of-research-preview" target="_blank" rel="noopener">novedad del 10/12/2026 ↗</a> · <a href="https://claude.com/product/claude-duet" target="_blank" rel="noopener">página del producto ↗</a> · <a href="https://support.claude.com/en/articles/17631495-get-started-with-claude-duet" target="_blank" rel="noopener">artículo de ayuda ↗</a> · <a href="https://claude.com/resources/articles/claude-duet-safety-privacy-and-security" target="_blank" rel="noopener">seguridad y privacidad ↗</a> · <a href="https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac" target="_blank" rel="noopener">Duet para Mac ↗</a></div>
+    </div>
+  </section>
+
   <section class="panel" id="panel-links" role="tabpanel" hidden>
     <div class="links" id="links"></div>
   </section>
@@ -366,7 +430,7 @@
       <span class="sep"></span>
       <svg class="logo-anthropic" role="img" viewBox="0 0 570 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Anthropic"><path d="M139.492 12.9945H160.265V62.9392H173.525V12.9945H194.298V1.06077H139.492V12.9945Z" fill="currentColor"></path><path d="M116.066 44.3757L88.221 1.06077H73.1934V62.9392H86.011V19.6243L113.856 62.9392H128.884V1.06077H116.066V44.3757Z" fill="currentColor"></path><path d="M247.337 25.7238H218.166V1.06077H204.906V62.9392H218.166V37.6575H247.337V62.9392H260.597V1.06077H247.337V25.7238Z" fill="currentColor"></path><path d="M24.663 1.06077L0 62.9392H13.7901L18.834 49.9447H44.6365L49.6796 62.9392H63.4696L38.8066 1.06077H24.663ZM23.2946 38.453L31.7348 16.7072L40.175 38.453H23.2946Z" fill="currentColor"></path><path d="M370.475 0C352.619 0 339.978 13.2597 339.978 32.0884C339.978 50.7403 352.619 64 370.475 64C388.243 64 400.796 50.7403 400.796 32.0884C400.796 13.2597 388.243 0 370.475 0ZM370.475 51.6243C360.044 51.6243 353.68 44.1989 353.68 32.0884C353.68 19.8011 360.044 12.3757 370.475 12.3757C380.818 12.3757 387.094 19.8011 387.094 32.0884C387.094 44.1989 380.818 51.6243 370.475 51.6243Z" fill="currentColor"></path><path d="M555.845 42.1657C553.547 48.1768 548.95 51.6243 542.674 51.6243C532.243 51.6243 525.878 44.1989 525.878 32.0884C525.878 19.8011 532.243 12.3757 542.674 12.3757C548.95 12.3757 553.547 15.8232 555.845 21.8343H569.901C566.453 8.57459 556.11 0 542.674 0C524.818 0 512.177 13.2597 512.177 32.0884C512.177 50.7403 524.818 64 542.674 64C556.199 64 566.541 55.337 569.989 42.1657H555.845Z" fill="currentColor"></path><path d="M471.337 1.06077L496 62.9392H509.525L484.862 1.06077H471.337Z" fill="currentColor"></path><path d="M443.403 1.06077H413.171V62.9392H426.431V40.4862H443.403C457.459 40.4862 466.033 33.0608 466.033 20.7735C466.033 8.48619 457.459 1.06077 443.403 1.06077ZM442.784 28.5525H426.431V12.9945H442.784C449.326 12.9945 452.773 15.6464 452.773 20.7735C452.773 25.9006 449.326 28.5525 442.784 28.5525Z" fill="currentColor"></path><path d="M329.812 19.8895C329.812 8.22099 321.238 1.06077 307.182 1.06077H276.95V62.9392H290.21V38.7182H304.971L318.232 62.9392H332.906L318.223 36.8734C325.593 34.0402 329.812 28.0743 329.812 19.8895ZM290.21 12.9945H306.564C313.105 12.9945 316.552 15.3812 316.552 19.8895C316.552 24.3978 313.105 26.7845 306.564 26.7845H290.21V12.9945Z" fill="currentColor"></path></svg>
     </div>
-    <span>Guía interna H&amp;A · v26 · Datos verificados al 20 de noviembre de 2026</span>
+    <span>Guía interna H&amp;A · v27 · Datos verificados al 11 de diciembre de 2026</span>
   </footer>
 </div>
 
@@ -459,6 +523,9 @@ const FUENTES = [
   { kind: 'Proyectos', title: 'Proyectos en Team y Enterprise', desc: 'Anuncio del formato nuevo de proyectos, en beta (30/11/2026).', url: 'https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise' },
   { kind: 'Proyectos', title: 'Activar y convertir proyectos', desc: 'Artículo de ayuda: quién lo activa, qué pasa con los proyectos clásicos y cuáles no se pueden convertir.', url: 'https://support.claude.com/en/articles/18672918-turn-on-the-new-version-of-projects-for-your-team-or-enterprise-organization' },
   { kind: 'Proyectos', title: 'Cómo funcionan los proyectos', desc: 'Documentación: chat del proyecto, hilos, memoria compartida y cuándo conviene uno.', url: 'https://code.claude.com/docs/en/claude-projects' },
+  { kind: 'Claude Duet', title: 'Claude Duet para todos', desc: 'Novedad oficial: sale de la versión de prueba y llega al plan Team (10/12/2026).', url: 'https://claude.com/changelog/claude-duet-out-of-research-preview' },
+  { kind: 'Claude Duet', title: 'Cómo empezar con Duet', desc: 'Artículo de ayuda: activación en Team, aprobaciones, cupo, apps conectadas y borrado de datos.', url: 'https://support.claude.com/en/articles/17631495-get-started-with-claude-duet' },
+  { kind: 'Claude Duet', title: 'Seguridad y privacidad en Duet', desc: 'Qué datos nunca comparte, cuándo pide aprobación y cómo maneja las credenciales.', url: 'https://claude.com/resources/articles/claude-duet-safety-privacy-and-security' },
   { kind: 'Anuncio', title: 'Claude Fable 5.2', desc: 'Presentación oficial con gráficos y tabla comparativa (09/11/2026). Se presentó junto con Mythos 5.2.', url: 'https://www.anthropic.com/claude-fable-and-mythos-5-2' },
   { kind: 'Anuncio', title: 'Claude Opus 5.5', desc: 'Presentación oficial con gráficos y tabla comparativa (22/09/2026).', url: 'https://www.anthropic.com/claude-opus-5-5' },
   { kind: 'Anuncio', title: 'Claude Haiku 5.5', desc: 'Presentación oficial con gráficos y tabla comparativa (07/10/2026).', url: 'https://www.anthropic.com/claude-haiku-5-5' },
@@ -563,7 +630,7 @@ function renderLinks() {
 function setTab(tab) {
   state.tab = tab;
   document.querySelectorAll('.tab').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === tab)));
-  ['tips', 'chart', 'proyectos', 'links'].forEach((t) => { document.getElementById('panel-' + t).hidden = t !== tab; });
+  ['tips', 'chart', 'proyectos', 'duet', 'links'].forEach((t) => { document.getElementById('panel-' + t).hidden = t !== tab; });
   if (tab === 'chart') renderBench();
 }
 
