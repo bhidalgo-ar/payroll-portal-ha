@@ -287,26 +287,28 @@ Pro, Max, Ultra y Team, sin costo adicional; Enterprise solo por beta privada. i
 macOS 26.5+) y web (claude.ai/duet). No está en el Espacio Económico Europeo, Reino Unido ni Suiza; Argentina está
 en la lista de 153 países (cuenta el país de facturación del plan).
 
-- **Activación en Team:** se enciende solo el **17/12/2026** si ningún Owner elige nada. Organization settings >
+- **Activación en Team:** se enciende solo el **17/12/2026** si ningún Owner elige nada (salvo organizaciones con
+  network egress apagado o trusted devices encendido, que no se encienden solas). Organization settings >
   Products > Claude Duet: "Enable now" o "Keep disabled". El Owner también decide si Duet puede trabajar con los
   chats, proyectos, sesiones de Claude Code y tareas de Cowork de cada usuario. El uso de la computadora en la app
   de Mac está en beta, apagado por defecto, y lo habilita un Owner.
 - **Qué hace:** resumen de la mañana, revisa las apps conectadas cada pocas horas (no en tiempo real), trabajos
   largos con la app cerrada (resultado en la pestaña Make), computadora y navegador propios en la nube (se puede
   tomar el control), canales por tema con memoria compartida, pestaña Tasks, recordatorios y rutinas, y coordina
-  proyectos, Claude Code y Cowork. No escribe en proyectos clásicos.
-- **Aprobaciones:** lee, busca y redacta sin preguntar; hace cambios chicos solo (guardar borrador, evento sin
-  invitados). Pide aprobación antes de mandar algo sensible, pagar o borrar, mostrando destino, contenido y
+  proyectos, Claude Code y Cowork. No puede mandarles mensajes a los proyectos clásicos.
+- **Aprobaciones:** hace solo algunos cambios chicos (guardar un borrador, un evento sin invitados); lo demás
+  depende de las reglas que se le dejen. Pide aprobación antes de mandar algo sensible, pagar o borrar, mostrando destino, contenido y
   destinatarios. Las tareas programadas no siempre preguntan; para pagar pregunta siempre. Lo de mayor riesgo lo
   pregunta aunque haya una regla.
 - **Cupo:** comparte los límites del plan con Claude y Claude Code (5 horas y semanal). El trabajo de fondo descuenta
   del semanal, no del de 5 horas. Al llegar al límite, el resumen y las revisiones se pausan.
-- **Datos:** las apps conectadas en Claude pasan a Duet; lo leído queda aunque se desconecte la app, hasta borrar la
-  memoria. Riesgo de instrucciones engañosas en mails y páginas de terceros. Nunca comparte credenciales, números
-  completos de tarjeta o cuenta bancaria ni números de documento. Sus chats todavía no están en la Compliance API.
+- **Datos:** las apps conectadas en Claude pasan a Duet; lo leído puede quedar aunque se desconecte la app; se saca
+  reiniciando la memoria o borrando los datos de Duet. Riesgo de instrucciones engañosas en mails y páginas de terceros. Nunca comparte credenciales, números
+  completos de tarjeta o cuenta bancaria ni números de documento. Sus chats todavía no están en la Compliance API (que es
+  de Enterprise: el plan Team no la tiene).
   Las reglas de `datos-y-planes-claude-hya.md` valen igual.
 
-Pendiente, sin fuente oficial abierta: si Duet funciona con Outlook o Teams (los ejemplos oficiales son Gmail,
-Google Calendar, Google Drive y Slack), una frase oficial de que los datos de Duet no se usan para entrenar en Team
+Pendiente, sin fuente oficial abierta: si Duet funciona con Outlook o Teams (entre los ejemplos oficiales están Gmail,
+Google Calendar, Google Drive, Slack, QuickBooks, HubSpot, Docusign y Calendly), una frase oficial de que los datos de Duet no se usan para entrenar en Team
 (solo está la política general de productos comerciales), y si se puede activar por usuario o grupo.
 No se escribe en la guía qué modelo corre por debajo de Duet (regla del §6).
