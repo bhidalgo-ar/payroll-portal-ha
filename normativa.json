@@ -1,86 +1,74 @@
 {
  "meta": {
-  "consultado": "2026-12-11",
+  "consultado": "2026-12-14",
   "fuente": "Boletín Oficial de la República Argentina, listado de la primera sección",
-  "nota": "Organismo, norma y detalle copiados del sumario de cada edición. Las ediciones del 29-10-2026 (BO Nº 36.023), del 30-10-2026 (BO Nº 36.024), del 02-11-2026 (BO Nº 36.025), del 03-11-2026 (BO Nº 36.026), del 05-11-2026 (BO Nº 36.028), del 06-11-2026 (BO Nº 36.029) y del 12-11-2026 (BO Nº 36.031) se tomaron del PDF oficial de la primera sección (otslist.boletinoficial.gob.ar) porque el listado web cortó la conexión; por eso el enlace de esas normas es el PDF de la edición.",
+  "nota": "Organismo, norma y detalle copiados del sumario de cada edición. Las ediciones del 29-10-2026 (BO Nº 36.023), del 30-10-2026 (BO Nº 36.024), del 02-11-2026 (BO Nº 36.025), del 03-11-2026 (BO Nº 36.026), del 05-11-2026 (BO Nº 36.028), del 06-11-2026 (BO Nº 36.029), del 12-11-2026 (BO Nº 36.031) y del 14-12-2026 (BO Nº 36.050) se tomaron del PDF oficial de la primera sección (otslist.boletinoficial.gob.ar) porque el listado web cortó la conexión; por eso el enlace de esas normas es el PDF de la edición.",
   "filtro": "Se muestran ARCA, ANSES, salario mínimo, feriados, SRT (montos y prestaciones) y homologaciones de convenios. Se excluyen estatutos y altas de asociaciones sindicales, concursos y designaciones."
  },
  "items": [
   {
-   "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO",
-   "norma": "Resolución General 5934/2026",
-   "detalle": "RESOG-2026-5934-E-ARCA-ARCA - Procedimiento. Presentación de declaraciones juradas e ingreso de determinadas obligaciones tributarias. Adecuación de v...",
-   "fecha": "2026-12-11",
-   "tema": "Procedimiento tributario",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351691/20261211"
-  },
-  {
-   "organismo": "SUPERINTENDENCIA DE RIESGOS DEL TRABAJO - GERENCIA DE ADMINISTRACIÓN DE COMISIONES MÉDICAS",
-   "norma": "Disposición 2/2026",
-   "detalle": "DI-2026-2-APN-GACM#SRT",
-   "fecha": "2026-12-11",
-   "tema": "Riesgos del trabajo",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351703/20261211"
-  },
-  {
-   "organismo": "MINISTERIO DE CAPITAL HUMANO - SUBSECRETARÍA DE SEGURIDAD SOCIAL",
-   "norma": "Disposición 16/2026",
-   "detalle": "DI-2026-16-APN-SSSS#MCH",
-   "fecha": "2026-12-10",
-   "tema": "Seguridad social",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351634/20261210",
-   "resumen": "APRUEBANSE LAS TARIFAS SUSTITUTIVAS DEL CONVENIO DE CORRESPONSABILIDAD GREMIAL CELEBRADO ENTRE LA UNION DE SINDICATOS DE LA INDUSTRIA MADERERA DE LA REPUBLICA ARGENTINA (USIMRA) Y LAS ENTIDADES REPRESENTATIVAS DE LA PRODUCCION FORESTO INDUSTRIAL DE LA PROVINCIA DEL CHACO, HOMOLOGADO POR LA RESOLUCION N° 42 DE FECHA 3 DE DICIEMBRE DE 2015 DE LA ENTONCES SECRETARIA DE SEGURIDAD SOCIAL.",
-   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433202"
-  },
-  {
-   "organismo": "SUPERINTENDENCIA DE RIESGOS DEL TRABAJO - GERENCIA DE ASUNTOS LEGALES",
-   "norma": "Disposición 10/2026",
-   "detalle": "DI-2026-10-APN-GAL#SRT",
-   "fecha": "2026-12-10",
-   "tema": "Riesgos del trabajo",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351639/20261210",
-   "resumen": "APRUEBASE EL “PROCEDIMIENTO PARA LA TRAMITACION Y APLICACION DEL INSTITUTO DEL ALLANAMIENTO”.",
-   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433207"
-  },
-  {
-   "organismo": "SUPERINTENDENCIA DE RIESGOS DEL TRABAJO - GERENCIA DE CONTROL PRESTACIONAL Y GERENCIA TÉCNICA",
-   "norma": "Disposición Conjunta 3/2026",
-   "detalle": "DISFC-2026-3-APN-GCP#SRT",
-   "fecha": "2026-12-04",
-   "tema": "Riesgos del trabajo",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351419/20261204",
-   "resumen": "TENGASE POR ACREDITADAS LAS CARACTERISTICAS TECNICAS DE LA PLATAFORMA TECNOLOGICA PROPUESTA POR SERENA ASEGURADORA DE RIESGOS DEL TRABAJO S.A.U., LA CUAL SE ADJUNTA COMO ANEXO DI-2026-115125195-APN-SS#SRT, DE ACUERDO AL INGRESO DE ESTA SUPERINTENDENCIA DE RIESGOS DEL TRABAJO (S.R.T.) N° 2.435.711 DE FECHA 04 DE SEPTIEMBRE DE 2026, EN EL MARCO DE LA RESOLUCION S.R.T. N° 82 DE FECHA 16 DE DICIEMBRE DE 2020, PARA EFECTUAR NOTIFICACIONES ELECTRONICAS A LOS TRABAJADORES, EN TANTO LA MISMA CUMPLE CON LOS REQUISITOS TECNICOS DE SEGURIDAD, INTEGRIDAD DE DATOS E IDENTIFICACION DE USUARIOS EXIGIDOS POR LA NORMATIVA VIGENTE.",
-   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433051"
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1088/2026",
+   "detalle": "DI-2026-1088-APN-DNRYRT#MCH",
+   "fecha": "2026-12-14",
+   "tema": "Convenciones colectivas de trabajo",
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/959c280c45d49eb2f86daf8d4a66bcffee94ce31052a6ed6bc94fb350cbfa8ab/0/"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
-   "norma": "Disposición 1056/2026",
-   "detalle": "DI-2026-1056-APN-DNRYRT#MCH",
-   "fecha": "2026-12-04",
+   "norma": "Disposición 1087/2026",
+   "detalle": "DI-2026-1087-APN-DNRYRT#MCH",
+   "fecha": "2026-12-14",
    "tema": "Convenciones colectivas de trabajo",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351442/20261204",
-   "resumen": "PROCEDASE AL REGISTRO DEL ACUERDO QUE LUCE EN EL ARCHIVO EMBEBIDO EN EL DOCUMENTO N° IF2024-121351231-APN-DGD#MT DEL EXPEDIENTE N° EX-2024-105277395- -APN-DGD#MT CELEBRADO ENTRE LA ASOCIACION DEL PERSONAL JERARQUICO DEL AGUA Y LA ENERGIA (APJAE), POR LA PARTE SINDICAL, Y LA EMPRESA DISTRIBUIDORA DE ELECTRICIDAD DEL ESTE SOCIEDAD ANONIMA, POR LA PARTE EMPLEADORA, CONFORME LO DISPUESTO EN LA LEY DE NEGOCIACION COLECTIVA Nº 14.250 (T.O. 2004).",
-   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433011"
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/959c280c45d49eb2f86daf8d4a66bcffee94ce31052a6ed6bc94fb350cbfa8ab/0/"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
-   "norma": "Disposición 1055/2026",
-   "detalle": "DI-2026-1055-APN-DNRYRT#MCH",
-   "fecha": "2026-12-04",
+   "norma": "Disposición 1085/2026",
+   "detalle": "DI-2026-1085-APN-DNRYRT#MCH",
+   "fecha": "2026-12-14",
    "tema": "Convenciones colectivas de trabajo",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351441/20261204",
-   "resumen": "PROCEDASE AL REGISTRO DEL ACUERDO Y ANEXOS OBRANTES EN EL DOCUMENTO N° RE-2024-107553622-APN-DGD#MT DEL EXPEDIENTE N° EX-2024-107554004- -APN-DGD#MT CELEBRADO ENTRE EL SINDICATO DE TRABAJADORES DE JUEGOS DE AZAR, ENTRETENIMIENTO, ESPARCIMIENTO, RECREACION Y AFINES DE LA REPUBLICA ARGENTINA (ALEARA), POR LA PARTE SINDICAL, Y LA EMPRESA CASINO MAGIC NEUQUEN SOCIEDAD ANONIMA, POR LA PARTE EMPLEADORA, CONFORME LO DISPUESTO EN LA LEY DE NEGOCIACION COLECTIVA N° 14.250 (T.O. 2004).",
-   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433010"
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/959c280c45d49eb2f86daf8d4a66bcffee94ce31052a6ed6bc94fb350cbfa8ab/0/"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
-   "norma": "Disposición 1054/2026",
-   "detalle": "DI-2026-1054-APN-DNRYRT#MCH",
-   "fecha": "2026-12-04",
+   "norma": "Disposición 1084/2026",
+   "detalle": "DI-2026-1084-APN-DNRYRT#MCH",
+   "fecha": "2026-12-14",
    "tema": "Convenciones colectivas de trabajo",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/351440/20261204",
-   "resumen": "PROCEDASE AL REGISTRO DEL ACUERDO QUE LUCE EN EL DOCUMENTO N° RE-2024-77783941-APN-DGD#MT DE EXPEDIENTE N° EX-2024-77783991- -APN-DGD#MT, CELEBRADO ENTRE LA ASOCIACION DEL PERSONAL JERARQUICO DEL AGUA Y LA ENERGIA (APJAE), POR EL SECTOR SINDICAL, Y LA FEDERACION PAMPEANA DE COOPERATIVAS ELECTRICAS Y DE SERVICIOS PUBLICOS COOPERATIVA LIMITADA, POR EL SECTOR EMPLEADOR, CONFORME A LO DISPUESTO EN LA LEY DE NEGOCIACION COLECTIVA Nº 14.250 (T.O 2004).",
-   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433009"
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/959c280c45d49eb2f86daf8d4a66bcffee94ce31052a6ed6bc94fb350cbfa8ab/0/"
+  },
+  {
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1083/2026",
+   "detalle": "DI-2026-1083-APN-DNRYRT#MCH",
+   "fecha": "2026-12-14",
+   "tema": "Convenciones colectivas de trabajo",
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/959c280c45d49eb2f86daf8d4a66bcffee94ce31052a6ed6bc94fb350cbfa8ab/0/"
+  },
+  {
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1082/2026",
+   "detalle": "DI-2026-1082-APN-DNRYRT#MCH",
+   "fecha": "2026-12-14",
+   "tema": "Convenciones colectivas de trabajo",
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/959c280c45d49eb2f86daf8d4a66bcffee94ce31052a6ed6bc94fb350cbfa8ab/0/"
+  },
+  {
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1081/2026",
+   "detalle": "DI-2026-1081-APN-DNRYRT#MCH",
+   "fecha": "2026-12-14",
+   "tema": "Convenciones colectivas de trabajo",
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/959c280c45d49eb2f86daf8d4a66bcffee94ce31052a6ed6bc94fb350cbfa8ab/0/"
+  },
+  {
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1072/2026",
+   "detalle": "DI-2026-1072-APN-DNRYRT#MCH",
+   "fecha": "2026-12-14",
+   "tema": "Convenciones colectivas de trabajo",
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/959c280c45d49eb2f86daf8d4a66bcffee94ce31052a6ed6bc94fb350cbfa8ab/0/"
   }
  ]
 }
