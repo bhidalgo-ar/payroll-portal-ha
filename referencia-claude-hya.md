@@ -289,7 +289,8 @@ en la lista de 153 países (cuenta el país de facturación del plan).
 
 - **Activación en Team:** se enciende solo el **17/12/2026** si ningún Owner elige nada (salvo organizaciones con
   network egress apagado o trusted devices encendido, que no se encienden solas). Organization settings >
-  Products > Claude Duet: "Enable now" o "Keep disabled". El Owner también decide si Duet puede trabajar con los
+  Products > Claude Duet: "Enable now" o "Keep disabled". En H&A ya está encendido (16/12/2026), así que la guía
+  no muestra el aviso de activación desde la v28. El Owner también decide si Duet puede trabajar con los
   chats, proyectos, sesiones de Claude Code y tareas de Cowork de cada usuario. El uso de la computadora en la app
   de Mac está en beta, apagado por defecto, y lo habilita un Owner.
 - **Qué hace:** resumen de la mañana, revisa las apps conectadas cada pocas horas (no en tiempo real), trabajos
