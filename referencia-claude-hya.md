@@ -308,7 +308,10 @@ en la lista de 153 países (cuenta el país de facturación del plan).
   de Enterprise: el plan Team no la tiene).
   Las reglas de `datos-y-planes-claude-hya.md` valen igual.
 
-Pendiente, sin fuente oficial abierta: si Duet funciona con Outlook o Teams (entre los ejemplos oficiales están Gmail,
-Google Calendar, Google Drive, Slack, QuickBooks, HubSpot, Docusign y Calendly), una frase oficial de que los datos de Duet no se usan para entrenar en Team
+Outlook y Teams: confirmado por uso en H&A el 16/12/2026 (la documentación oficial de Duet no los nombra; entre sus
+ejemplos están Gmail, Google Calendar, Google Drive, Slack, QuickBooks, HubSpot, Docusign y Calendly). La guía lo
+dice así, atribuido a H&A.
+
+Pendiente, sin fuente oficial abierta: una frase oficial de que los datos de Duet no se usan para entrenar en Team
 (solo está la política general de productos comerciales), y si se puede activar por usuario o grupo.
 No se escribe en la guía qué modelo corre por debajo de Duet (regla del §6).
