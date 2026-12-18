@@ -1,0 +1,169 @@
+{
+  "meta": {
+    "inicio": "2026-12-18",
+    "nota": "Mismo orden y fecha de inicio que la lista 'Consejos de ciberseguridad' de la Intranet H&A (SharePoint). Si se cambia acá, cambiar allá.",
+    "baseConocimiento": "https://bhidalgo.sharepoint.com/sites/IntranetHA/SitePages/Base-de-conocimiento.aspx"
+  },
+  "consejos": [
+    {
+      "tema": "Correo",
+      "texto": "Antes de hacer clic en un link de un mail, pasá el mouse por encima y mirá a qué dirección lleva de verdad. Si no coincide con lo que dice el texto, no entres."
+    },
+    {
+      "tema": "Correo",
+      "texto": "Desconfiá de los mails que apuran: 'tu cuenta se bloquea hoy', 'pago urgente', 'último aviso'. La urgencia es la herramienta favorita de quien quiere engañarte."
+    },
+    {
+      "tema": "Correo",
+      "texto": "Si un cliente o proveedor te pide cambiar un CBU o los datos de pago por mail, confirmalo por teléfono con un número que ya tengas, no con el que viene en el mail."
+    },
+    {
+      "tema": "Correo",
+      "texto": "Mirá la dirección completa del remitente, no solo el nombre que se muestra. 'Microsoft' puede venir de cualquier dominio."
+    },
+    {
+      "tema": "Correo",
+      "texto": "Si te llega un mail sospechoso, no lo reenvíes a tus compañeros 'para que vean'. Usá el botón Informar de Outlook y avisá a IT."
+    },
+    {
+      "tema": "Correo",
+      "texto": "Un adjunto que no esperabas, aunque venga de alguien conocido, puede ser peligroso: su cuenta pudo haber sido robada. Ante la duda, preguntale por otro medio."
+    },
+    {
+      "tema": "Correo",
+      "texto": "Microsoft nunca te va a pedir tu contraseña por mail ni por teléfono. Nadie de IT tampoco."
+    },
+    {
+      "tema": "Contraseñas",
+      "texto": "Usá una contraseña larga mejor que una complicada: una frase de cuatro o cinco palabras es más fuerte y más fácil de recordar que 'P@ssw0rd1'."
+    },
+    {
+      "tema": "Contraseñas",
+      "texto": "No reutilices la contraseña del trabajo en ningún sitio personal. Si se filtra ese sitio, prueban la misma clave en tu cuenta de H&A."
+    },
+    {
+      "tema": "Contraseñas",
+      "texto": "No anotes contraseñas en papelitos, en el escritorio de la PC ni en un Excel. Si te cuesta recordarlas, consultá a IT por un gestor de contraseñas."
+    },
+    {
+      "tema": "Contraseñas",
+      "texto": "Si sospechás que alguien vio o usó tu contraseña, cambiala ya desde myaccount.microsoft.com y avisá a IT."
+    },
+    {
+      "tema": "MFA",
+      "texto": "Si te llega una notificación de Microsoft Authenticator que no pediste, rechazala. Significa que alguien tiene tu contraseña: cambiala y avisá a IT."
+    },
+    {
+      "tema": "MFA",
+      "texto": "Nunca le pases a nadie el código de verificación que te llega al celular, aunque diga ser de soporte. Ese código es la última llave de tu cuenta."
+    },
+    {
+      "tema": "MFA",
+      "texto": "Si cambiás de celular, antes de borrar el viejo revisá tus métodos de verificación en mysignins.microsoft.com/security-info."
+    },
+    {
+      "tema": "Equipo",
+      "texto": "Bloqueá la pantalla cada vez que te levantás del escritorio: tecla Windows + L."
+    },
+    {
+      "tema": "Equipo",
+      "texto": "Cuando Windows te pida reiniciar para actualizar, hacelo ese mismo día. Las actualizaciones tapan agujeros que ya se están aprovechando."
+    },
+    {
+      "tema": "Equipo",
+      "texto": "No instales programas por tu cuenta en la notebook de trabajo, aunque sean gratuitos. Si necesitás uno, pedilo a IT."
+    },
+    {
+      "tema": "Equipo",
+      "texto": "No conectes pendrives que te encontraste o que te regalaron en un evento. Es una forma clásica de meter un virus."
+    },
+    {
+      "tema": "Equipo",
+      "texto": "Si el antivirus te muestra un aviso, no lo cierres sin leerlo: sacale una captura y mandásela a IT."
+    },
+    {
+      "tema": "Equipo",
+      "texto": "Si perdés la notebook o el celular con el correo del trabajo, avisá a IT en el momento. Cuanto antes, más fácil es bloquear el acceso."
+    },
+    {
+      "tema": "Datos",
+      "texto": "Los archivos de clientes se guardan en SharePoint o OneDrive de la empresa, nunca en el escritorio de la PC ni en un pendrive."
+    },
+    {
+      "tema": "Datos",
+      "texto": "Al compartir un archivo, compartilo con personas puntuales y no con 'cualquiera que tenga el vínculo'. Revisá con quién está compartido antes de mandar el link."
+    },
+    {
+      "tema": "Datos",
+      "texto": "No mandes recibos, legajos ni planillas de sueldos a tu correo personal ni por WhatsApp, ni siquiera para trabajar desde casa."
+    },
+    {
+      "tema": "Datos",
+      "texto": "Antes de mandar un mail con datos de empleados, revisá dos veces los destinatarios. Un autocompletado equivocado es una filtración."
+    },
+    {
+      "tema": "Datos",
+      "texto": "Si mandaste por error un archivo a quien no correspondía, avisá enseguida a tu responsable y a IT. Esconderlo siempre es peor."
+    },
+    {
+      "tema": "Datos",
+      "texto": "Los datos de sueldos, CUIL, DNI y salud son datos personales protegidos por la Ley 25.326. Tratalos como si fueran tuyos."
+    },
+    {
+      "tema": "IA",
+      "texto": "No cargues en herramientas de IA nombres, CUIL, DNI, sueldos ni legajos de personas reales. Usá datos de ejemplo o anonimizados."
+    },
+    {
+      "tema": "IA",
+      "texto": "Lo que te devuelve una IA es un borrador: revisá cifras, normas y fechas antes de usarlo o mandarlo."
+    },
+    {
+      "tema": "Navegación",
+      "texto": "Para entrar al banco, a ARCA o a cualquier sistema, escribí la dirección o usá un favorito. No entres desde links de mails ni de anuncios."
+    },
+    {
+      "tema": "Navegación",
+      "texto": "Si el navegador te avisa que un sitio no es seguro o que el certificado no es válido, no sigas."
+    },
+    {
+      "tema": "Navegación",
+      "texto": "Cuidado con los anuncios en buscadores: a veces el primer resultado es un sitio falso que imita al real."
+    },
+    {
+      "tema": "Navegación",
+      "texto": "Usá el navegador con tu cuenta de trabajo iniciada para lo laboral y otro perfil para lo personal."
+    },
+    {
+      "tema": "Teléfono",
+      "texto": "Si alguien te llama diciendo que es de soporte de Microsoft, del banco o de IT y te pide instalar algo o dictar un código, cortá y llamá vos a IT."
+    },
+    {
+      "tema": "Teléfono",
+      "texto": "Los mensajes de WhatsApp de un número desconocido con la foto de un jefe pidiendo transferencias o tarjetas de regalo son un fraude conocido. Confirmá siempre por otro medio."
+    },
+    {
+      "tema": "Trabajo remoto",
+      "texto": "En wifi públicas (bares, aeropuertos) no trabajes con datos de clientes. Si no queda otra, usá los datos del celular."
+    },
+    {
+      "tema": "Trabajo remoto",
+      "texto": "Cuando trabajás desde casa, que nadie más use la notebook de trabajo, tampoco la familia."
+    },
+    {
+      "tema": "Trabajo remoto",
+      "texto": "En videollamadas, antes de compartir pantalla cerrá lo que no corresponda mostrar y elegí compartir solo una ventana."
+    },
+    {
+      "tema": "Oficina",
+      "texto": "No dejes papeles con datos de clientes sobre el escritorio al irte. Guardalos o destruilos."
+    },
+    {
+      "tema": "Oficina",
+      "texto": "Si ves a alguien que no conocés en la oficina sin acompañante, preguntale amablemente a quién busca."
+    },
+    {
+      "tema": "Cultura",
+      "texto": "Reportar un error rápido nunca es un problema; ocultarlo sí. Si algo te parece raro, avisá a IT aunque no estés seguro."
+    }
+  ]
+}
