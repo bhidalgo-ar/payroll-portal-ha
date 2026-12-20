@@ -1,6 +1,6 @@
 {
  "meta": {
-  "consultado": "2026-12-01"
+  "consultado": "2026-12-20"
  },
  "periodos": [
   {
@@ -148,6 +148,16 @@
      "norma": "Resolución 327/2026 ANSES (BO 01-12-2026)",
      "fuente": "https://otslist.boletinoficial.gob.ar/ots/download/bad13c6117e647dd85f39e9c5e59dc678bf0a5dc531450e35963e3b4fa1d7cce/0/",
      "cita": "y PESOS CUATRO MILLONES NOVECIENTOS SESENTA Y SIETE MIL CIENTO OCHENTA Y TRES CON NOVENTA Y CINCO CENTAVOS ($ 4.967.183,95), respectivamente, a partir del período devengado diciembre de 2026 (BO Nº 36.043, primera sección, p. 6, art. 3°)"
+    },
+    {
+     "id": "ipc",
+     "nombre": "IPC (variación mensual)",
+     "valor": 1.5,
+     "unidad": "%",
+     "vigencia": "dato de noviembre 2026, el último publicado (INDEC publica el IPC a mediados del mes siguiente); publicado el 2026-12-15",
+     "norma": "INDEC, Informe técnico IPC noviembre 2026",
+     "fuente": "https://www.indec.gob.ar/uploads/informesdeprensa/ipc_12_26B18011914A.pdf",
+     "cita": "El nivel general del Índice de precios al consumidor registró un alza mensual de 1,5% en noviembre de 2026, y acumuló en el año una variación de 28,3%."
     },
     {
      "id": "movilidad",
