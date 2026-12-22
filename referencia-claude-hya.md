@@ -1,6 +1,6 @@
 # Claude en Hidalgo & Asociados — referencia del equipo
 
-**Verificado al 11 de diciembre de 2026.** Reemplaza al documento de investigación de abril de 2026
+**Verificado al 22 de diciembre de 2026.** Reemplaza al documento de investigación de abril de 2026
 (`compass_artifact_wf-162df681...md`), que quedó completamente desactualizado: hablaba de Opus 4.6,
 Sonnet 4.6 y "adaptive thinking", ninguno de los cuales es el estado actual.
 
@@ -32,7 +32,7 @@ El detalle está en `datos-y-planes-claude-hya.md`, que es el documento que hay 
 
 ## 2. Modelos vigentes
 
-Cuatro escalones. La regla de arranque no cambió: **empezá siempre por Sonnet 5.5.** Regla de bolsillo: Sonnet para escribir y armar, Opus para pensar y revisar.
+Cuatro escalones. La regla de arranque no cambió: **empezá siempre por Sonnet 5.6.** Regla de bolsillo: Sonnet para escribir y armar, Opus para pensar y revisar.
 
 **Haiku 5.5** — el más rápido, el que menos cupo consume. Es el primer Haiku con niveles de esfuerzo (por defecto, Medium). Sirve para preguntas puntuales,
 resúmenes cortos, clasificar o extraer datos de una lista. Claude Code también lo usa por
@@ -44,17 +44,24 @@ esfuerzo bajo o instrucciones largas a veces no busca); en tareas largas de agen
 (por ejemplo, en Claude Code) y esfuerzo Low a veces se frena antes de terminar, y subir a Medium lo reduce
 (a cambio de más consumo). En la guía HTML son los cuatro consejos de su tarjeta.
 
-**Sonnet 5.5** — el default para todo el día a día: entender una fórmula, cruzar dos planillas,
-redactar un mail, armar un reporte, corregir un bug puntual. En Claude Code se elige con
-`/model sonnet` (Sonnet 5.5 desde la v2.1.284).
+**Sonnet 5.6** — el default para todo el día a día: entender una fórmula, cruzar dos planillas,
+redactar un mail, armar un reporte, corregir un bug puntual. Reemplazó a Sonnet 5.5 el 21 de diciembre de 2026.
+En Claude Code se elige con `/model sonnet` (pide v2.1.354 o posterior).
+Cómo pedirle (guía oficial de prompting de Sonnet 5.6): Medium es el default, Low gasta menos pero revisa menos su
+trabajo, Max va al final; a veces pregunta de más; a veces hace cambios que nadie pidió; a veces omite detalles
+importantes en el informe final. En la guía HTML son los cuatro consejos de su tarjeta.
 
-**Opus 5.5** — el escalón de arriba. Para cálculos riesgosos (SAC, retenciones, recálculos),
-cambios que tocan varios archivos, o cualquier cosa que sale al cliente. En Claude Code con el
-plan Team Standard es el modelo por defecto (desde la v2.1.280).
+**Opus 5.6** — el escalón de arriba. Para cálculos riesgosos (SAC, retenciones, recálculos),
+cambios que tocan varios archivos, o cualquier cosa que sale al cliente. Reemplazó a Opus 5.5 el 21 de diciembre de
+2026. En Claude Code es el modelo por defecto del plan Team (pide v2.1.354 o posterior).
+Cómo pedirle (guía oficial de prompting de Opus 5.6): Medium es el default y los niveles no equivalen a los de
+Opus 5.5; si se le pide solo un número en Low o Medium, a veces saltea pasos y calcula mal; escribe más corto que
+Opus 5.5 y a veces omite detalle; el trabajo visual sale simple si no se le pide más. En la guía HTML son los cuatro
+consejos de su tarjeta.
 
 **Fable 5.2** — último recurso (reemplazó a Fable 5.1 como vigente el 9 de noviembre de 2026; Fable 5.1 pasó a modelo anterior, todavía disponible). Tareas de máxima complejidad y largo aliento: migrar un sistema
 completo, auditar todo el repositorio, trabajar en modo autónomo varios minutos. Consume mucho
-cupo. **Solo se llega después de dos fallas de Opus 5.5 en Extra high**, y avisando antes. Para el equipo solo
+cupo. **Solo se llega después de dos fallas de Opus 5.6 en Extra high**, y avisando antes. Para el equipo solo
 está disponible con Créditos de Uso (hoy no habilitados) y solo lo tienen los asientos premium.
 Cómo pedirle (guía oficial de prompting de Fable 5.2): en tareas largas a veces corta antes de terminar,
 sobre todo en Low o Medium; pedirle que responda directo no evita que piense en Medium o más, lo que lo
@@ -67,38 +74,31 @@ solo con Créditos de Uso, que no están habilitados: hay que pedirle autorizaci
 
 **Comparativa oficial: de dónde sale cada número (regla de Willy del 11/11/2026).** Siempre el valor del anuncio
 oficial MÁS NUEVO que publica ese modelo en ese benchmark; cuando sale un anuncio nuevo con un valor distinto, se
-reemplaza. Al 11/11/2026:
+reemplaza. Al 22/12/2026 los dos gráficos salen del anuncio de Opus 5.6 y Sonnet 5.6 (21/12/2026), mejor puntaje de
+cada modelo:
 
-| Benchmark | Sonnet 5 | Haiku 5.5 | Sonnet 5.5 | Opus 5.5 | Fable 5.2 |
+| Benchmark | Sonnet 5.5 | Opus 5.5 | Fable 5.2 | Sonnet 5.6 | Opus 5.6 |
 |---|---|---|---|---|---|
-| GDPval-AA v2.1 | 1449 (Sonnet 5.5, 28/09) | 1620 (Haiku 5.5, 07/10) | 1840 (Haiku 5.5) | 1846 (Sonnet 5.5) | no publicado |
-| AA-Briefcase v1.1 | 1359 (Sonnet 5.5) | 1578 (Haiku 5.5) | 1824 (Haiku 5.5) | 1800 (Fable 5.2, 09/11) | 1785 (Fable 5.2) |
+| AA Intelligence Index v5.1 | 52 | 55 | 62 | 59 | 65 |
+| AutomationBench 1.5 | 35,0 % | 27,0 % | 45,0 % | 50,0 % | 63,0 % |
 
-Son mediciones distintas (Opus 5.5 figura 1822 en el de Sonnet 5.5 y 1800 en el de Fable 5.2; los anuncios no
-explican la diferencia): la nota lo aclara. En la tabla de Fable 5.2, por rúbrica, Fable 5.2 66,1 % contra 61,2 % de
-Opus 5.5: también va en la nota.
-Efecto conocido de la regla: al mezclar anuncios, en AA-Briefcase Sonnet 5.5 (1824) queda arriba de Opus 5.5 (1800),
-pero en la única tabla con los dos juntos (Sonnet 5.5) Opus va adelante (1822 contra 1811; GDPval 1846 contra 1844).
-La nota de la guía lo dice explícitamente.
+Ese anuncio no incluye a Haiku 5.5. GDPval-AA v2.1 y AA-Briefcase v1.1 salieron de los gráficos en la v29 porque el
+anuncio no los publica para los modelos 5.6; los valores de la generación 5.5 están en el historial (v28).
 
 **"Cómo leer estos gráficos: qué modelo y cuánto esfuerzo" (pedidos de Willy del 11/11/2026).** Bloque al pie de la
-Comparativa oficial. Las barras conservan a Sonnet 5 como referencia generacional; el bloque compara solo modelos
-vigentes. Tiene tres partes:
-- Para qué se distingue cada modelo, según los anuncios y la tabla de modelos: Haiku, tareas acotadas y en cantidad
-  (Sonnet y Opus 5.5 siguen mejores en código complejo); Sonnet, tareas del día a día bien delimitadas, documentos,
-  presentaciones y planillas; Opus, trabajo complejo que exige criterio; Fable, razonamiento exigente y trabajo largo.
-- Tres reglas de esfuerzo:
-  1. Más esfuerzo cuesta más, y lo grueso de la mejora llega en High.
-  2. Max casi nunca conviene: muchos más tokens que Xhigh, Sonnet 5.5 sacó menos en Max en FrontierCode v1.1, y la
-     guía de Fable 5.2 lo deja para medir el techo.
-  3. Sonnet contra Opus: en esfuerzos bajos Sonnet rinde más por costo; en altos se parecen en puntaje y costo; en
-     trabajo complejo y abierto, Opus sigue claramente más fuerte.
-- Siete comparaciones textuales: cuatro de Fable 5.2 contra Opus 5.5, una de Sonnet 5.5 contra Opus 5.5 y dos de
-  Haiku 5.5 contra Sonnet 5.5, con números de la tabla del anuncio de Haiku: Terminal-Bench 39,2 % contra 70,6 %,
-  GDPval 1620 contra 1840 y Briefcase 1578 contra 1824.
+Comparativa oficial: para qué se distingue cada modelo, tres reglas de esfuerzo y siete comparaciones. Desde la v29,
+cinco comparaciones usan los puntajes y costos por tarea que el anuncio de Opus 5.6 y Sonnet 5.6 publica punto por
+punto; la proporción de costo es cuenta propia. Las dos de Haiku 5.5 siguen contra Sonnet 5.5: el anuncio
+de Sonnet 5.6 no lo compara con Haiku. No mezclar versiones de un mismo benchmark (FrontierCode 2.0 con v1.1, Terminal-Bench 4.0
+con 4.1).
 
-Los anuncios no publican el valor de cada punto de sus gráficos de esfuerzo: no se leen a ojo. No mezclar
-FrontierCode 2.0 (anuncio de Fable 5.2) con FrontierCode v1.1 (anuncios de Opus y Sonnet 5.5).
+| Modelo y esfuerzo | AA Index v5.1 | Costo por tarea (USD, estimado) | FrontierCode 2.0 | Costo (USD) |
+|---|---|---|---|---|
+| Sonnet 5.6 Low / Medium / High / Extra high / Max | 46 / 49 / 54 / 57 / 59 | 0,63 / 0,85 / 1,61 / 3,11 / 8,16 | 42,1 / 46,6 / 49,5 / 52,1 / 52,0 | 0,48 / 0,59 / 0,96 / 1,61 / 3,79 |
+| Opus 5.6 Low / Medium / High / Extra high / Max | 59 / 59 / 61 / 62 / 65 | 1,69 / 1,91 / 2,54 / 3,95 / 12,39 | 56,2 / 56,0 / 55,7 / 57,6 / 56,0 | 1,28 / 1,35 / 1,82 / 3,12 / 12,68 |
+| Sonnet 5.5 Low / Medium / High / Extra high / Max | 23 / 28 / 38 / 46 / 52 | 0,63 / 0,94 / 1,98 / 4,96 / 12,25 | 9,7 / 15,0 / 22,9 / 36,5 / 42,2 | 0,28 / 0,37 / 0,78 / 2,31 / 14,51 |
+| Opus 5.5 Low / Medium / High / Extra high / Max | 32 / 45 / 48 / 54 / 55 | 1,16 / 2,91 / 4,17 / 7,40 / 12,22 | 14,8 / 31,4 / 36,3 / 44,7 / 47,3 | 0,75 / 1,70 / 2,42 / 5,18 / 12,87 |
+| Fable 5.2 Low / Medium / High / Extra high / Max | 51 / 54 / 58 / 59 / 62 | 3,74 / 4,61 / 11 / 18,26 / 32,63 | 35,3 / 38,8 / 46,2 / 50,2 / 48,2 | 2,10 / 2,48 / 6,72 / 14,19 / 44,70 |
 
 ### Cómo medir el costo: cupo, no dólares
 
@@ -106,7 +106,7 @@ El equipo entra por el plan de la empresa, no por API. Nadie paga por token, as�
 **la unidad correcta es cuánto cupo consume una consulta, no cuántos dólares cuesta.**
 Ninguna referencia a `$/MTok` ni a precios de API va en la guía.
 
-Escala relativa de consumo de cupo, de menor a mayor: Haiku 5.5 → Sonnet 5.5 → Opus 5.5 → Fable 5.2. En la guía las barras van en escalones parejos
+Escala relativa de consumo de cupo, de menor a mayor: Haiku 5.5 → Sonnet 5.6 → Opus 5.6 → Fable 5.2. En la guía las barras van en escalones parejos
 (25/50/75/100): son visuales, no una medición.
 El salto grande de calidad está entre Haiku y Sonnet; de Sonnet para arriba pagás bastante
 más cupo por unos pocos puntos de mejora.
@@ -165,10 +165,10 @@ resultado determinístico. Arranca cerrado, con un botón que lo abre.
 
 | Respuesta | Modelo y configuración |
 |---|---|
-| Me doy cuenta al instante y lo rehago | Sonnet 5.5, esfuerzo Medium |
-| Hay números o pasos que dependen entre sí | Sonnet 5.5, esfuerzo Medium; si no cierra, High |
-| Toca cálculo de sueldo, retenciones, o sale al cliente | Opus 5.5, High o Extra high |
-| Es un cambio grande en muchos archivos, o una auditoría completa | Opus 5.5 en Extra high. Fable 5.2 solo tras dos fallas de Opus 5.5 en Extra high, avisando antes |
+| Me doy cuenta al instante y lo rehago | Sonnet 5.6, esfuerzo Medium |
+| Hay números o pasos que dependen entre sí | Sonnet 5.6, esfuerzo Medium; si no cierra, High |
+| Toca cálculo de sueldo, retenciones, o sale al cliente | Opus 5.6, High o Extra high |
+| Es un cambio grande en muchos archivos, o una auditoría completa | Opus 5.6 en Extra high. Fable 5.2 solo tras dos fallas de Opus 5.6 en Extra high, avisando antes |
 
 Cierre del flujo: una línea con el resultado combinado, más el recordatorio de datos si la
 respuesta involucra pegar información ("¿estás en el plan de la empresa? ver manejo de datos").
@@ -182,7 +182,7 @@ hasta dónde avanza antes de volver a preguntar. Ya no hay un interruptor de thi
 perilla es el nivel de esfuerzo, y se elige al lado del selector de modelo (en Code, con `/effort`).
 
 **Escalera:** primero subir el esfuerzo, después cambiar de modelo. Fable 5.2 solo tras dos fallas
-de Opus 5.5 en Extra high. Regla de bolsillo: Sonnet para escribir y armar, Opus para pensar y
+de Opus 5.6 en Extra high. Regla de bolsillo: Sonnet para escribir y armar, Opus para pensar y
 revisar. El criterio para empezar es **Medium**; cada caso de "Por tarea" trae cuándo subirlo
 (criterio del equipo, no medido).
 
@@ -190,7 +190,7 @@ revisar. El criterio para empezar es **Medium**; cada caso de "Por tarea" trae c
 |---|---|
 | Low | Consultas puntuales, alto volumen. Estira más el cupo. |
 | **Medium** (default en las apps) | Tareas de rutina donde no hace falta el máximo detalle. |
-| High | Razonamiento complejo, código, varios pasos. Es el default de Sonnet 5.5 en la API. |
+| High | Razonamiento complejo, código, varios pasos. |
 | Extra high (xhigh) | Tareas de código o agénticas largas. Último escalón antes de pensar en cambiar de modelo. |
 | Max | Cuando querés la máxima profundidad sin importar tiempo ni cupo. Lo más lento y lo más caro en cupo. |
 
@@ -248,12 +248,11 @@ casos propios, o se dejan con la nota de procedencia que ya tienen.
 
 ## 9. Fuentes
 
-- Opus 5.5: <https://www.anthropic.com/claude-opus-5-5>
-- Sonnet 5.5: <https://www.anthropic.com/claude-sonnet-5-5>
+- Opus 5.6 y Sonnet 5.6 (anuncio oficial del 21 de diciembre de 2026): <https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6>
 - Haiku 5.5: <https://www.anthropic.com/claude-haiku-5-5>
 - Guía de prompting de Haiku 5.5 (español): <https://platform.claude.com/docs/es/build-with-claude/prompt-engineering/prompting-claude-haiku-5-5>
-- Guía de prompting de Sonnet 5.5 (español): <https://platform.claude.com/docs/es/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-5>
-- Guía de prompting de Opus 5.5 (español): <https://platform.claude.com/docs/es/build-with-claude/prompt-engineering/prompting-claude-opus-5-5>
+- Guía de prompting de Sonnet 5.6 (español): <https://platform.claude.com/docs/es/build-with-claude/prompt-engineering/prompting-claude-sonnet-5-6>
+- Guía de prompting de Opus 5.6 (español): <https://platform.claude.com/docs/es/build-with-claude/prompt-engineering/prompting-claude-opus-5-6>
 - Guía de prompting de Fable 5.2 (español): <https://platform.claude.com/docs/es/build-with-claude/prompt-engineering/prompting-claude-fable-5-2>
 - Fable 5.2 (anuncio oficial del 9 de noviembre de 2026, presentado junto con Mythos 5.2): <https://www.anthropic.com/claude-fable-and-mythos-5-2>
 - Fable en los planes (soporte): <https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan>
@@ -276,6 +275,10 @@ Los links de claude.dev salieron de una búsqueda: el dominio está bloqueado en
 Claude Design se verificó por captura de pantalla del producto, no por documentación publicada.
 El 11 de diciembre de 2026 se volvió a contrastar la tabla de modelos vigentes (sin cambios), se reabrieron los
 cuatro anuncios y las cuatro guías de prompting, y se abrieron las fuentes de Claude Duet de esta lista.
+El 22 de diciembre de 2026 se volvió a contrastar la tabla de modelos vigentes (Sonnet 5.6 y Opus 5.6 reemplazan a los
+5.5; Haiku 5.5 y Fable 5.2 siguen), se leyó completo el anuncio de Opus 5.6 y Sonnet 5.6, y se abrieron las cuatro
+guías de prompting, la página de niveles de esfuerzo y la de modelos de Claude Code. También se reabrieron los anuncios de
+Haiku 5.5 y Fable 5.2 y las fuentes de Claude Duet y de Proyectos.
 
 ---
 
@@ -305,11 +308,11 @@ en la lista de 153 países (cuenta el país de facturación del plan).
   del semanal, no del de 5 horas. Al llegar al límite, el resumen y las revisiones se pausan.
 - **Datos:** las apps conectadas en Claude pasan a Duet; lo leído puede quedar aunque se desconecte la app; se saca
   reiniciando la memoria o borrando los datos de Duet. Riesgo de instrucciones engañosas en mails y páginas de terceros. Nunca comparte credenciales, números
-  completos de tarjeta o cuenta bancaria ni números de documento. Sus chats todavía no están en la Compliance API (que es
-  de Enterprise: el plan Team no la tiene).
+  completos de tarjeta o cuenta bancaria ni números de documento. En Enterprise sus chats ya están en la
+  Compliance API, en beta (verificado el 22/12/2026); el plan Team no la tiene.
   Las reglas de `datos-y-planes-claude-hya.md` valen igual.
 
-Outlook y Teams: confirmado por uso en H&A el 16/12/2026 (la documentación oficial de Duet no los nombra; entre sus
+Outlook y Teams: confirmado por uso en H&A el 16/12/2026 (la página del producto nombra a Microsoft / Office 365, verificado el 22/12/2026; entre sus
 ejemplos están Gmail, Google Calendar, Google Drive, Slack, QuickBooks, HubSpot, Docusign y Calendly). La guía lo
 dice así, atribuido a H&A.
 
