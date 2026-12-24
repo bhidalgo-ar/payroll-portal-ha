@@ -1,6 +1,6 @@
 {
  "meta": {
-  "consultado": "2026-12-20"
+  "consultado": "2026-12-24"
  },
  "periodos": [
   {
@@ -174,7 +174,18 @@
   {
    "periodo": "2027-01",
    "etiqueta": "Enero 2027",
-   "items": []
+   "items": [
+    {
+     "id": "smvm",
+     "nombre": "Salario mínimo, vital y móvil",
+     "valor": 414200,
+     "unidad": "ARS/mes",
+     "vigencia": "desde 2027-01-01 hasta 2027-01-31",
+     "norma": "Resolución 4/2026 CNEPYSMVYM (laudo), BO 02-09-2026",
+     "fuente": "https://otslist.boletinoficial.gob.ar/ots/download/80d92b6eae759f3d9051a3632663ccd3cf00e5e8424c15c12c711c060d7cc152/0/",
+     "cita": "e.- A partir del 1° de enero de 2027, en PESOS CUATROCIENTOS CATORCE MIL DOSCIENTOS ($ 414.200), para todos los trabajadores mensualizados que cumplen la jornada legal completa de trabajo (BO Nº 35.983, primera sección, p. 28, art. 1°, inc. e)"
+    }
+   ]
   }
  ]
 }
