@@ -242,7 +242,9 @@ Corre los lunes por una tarea programada. Checklist:
 ### Pull requests
 
 - Los PR se abren listos para mergear, **no en borrador**.
-- Claude los mergea (squash) apenas el PR está creado y no hay CI en rojo ni conflicto.
+- Claude los mergea (squash) apenas el chequeo `validar` termina en verde y no hay
+  conflicto; mientras está corriendo o en rojo, no. Lo corre GitHub en cada PR
+  (`.github/workflows/validar.yml`: `validar-catalogo.mjs` y `validar-vencimientos.mjs`).
   No espera una aprobación aparte. Excepción: la revisión semanal (§7) sigue pidiendo
   confirmación antes de publicar una app nueva o un repo de "sin decidir".
 
