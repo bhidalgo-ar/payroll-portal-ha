@@ -1,0 +1,16 @@
+# Corre los validadores del portal en cada PR (ver CLAUDE.md §8)
+name: Validar datos del portal
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/validar-catalogo.mjs
+      - run: node scripts/validar-vencimientos.mjs
