@@ -1,51 +1,166 @@
 [
   {
+    "nombre": "Susana Romano",
+    "fecha": "01-11",
+    "iniciales": "SR"
+  },
+  {
+    "nombre": "Eileen Elliff",
+    "fecha": "01-16",
+    "iniciales": "EE",
+    "area": "Payroll"
+  },
+  {
+    "nombre": "Feli Bermudez",
+    "fecha": "01-29",
+    "iniciales": "FB",
+    "area": "Administración"
+  },
+  {
+    "nombre": "Miguel Fernández",
+    "fecha": "02-09",
+    "iniciales": "MF"
+  },
+  {
+    "nombre": "Celeste Olinik",
+    "fecha": "02-22",
+    "iniciales": "CO",
+    "area": "Payroll"
+  },
+  {
+    "nombre": "Melina Piri",
+    "fecha": "02-28",
+    "iniciales": "MP",
+    "area": "Payroll"
+  },
+  {
+    "nombre": "Vero Labriola",
+    "fecha": "03-14",
+    "iniciales": "VL",
+    "area": "Payroll"
+  },
+  {
+    "nombre": "Manu Rossi",
+    "fecha": "04-02",
+    "iniciales": "MR"
+  },
+  {
     "nombre": "Matías Marcus",
     "fecha": "04-08",
     "iniciales": "MM",
-    "color": "#e46f21",
     "area": "Eventuales"
   },
   {
     "nombre": "Florencia Marchisone",
     "fecha": "04-09",
     "iniciales": "FM",
-    "color": "#2fe817",
     "area": "Payroll"
   },
   {
     "nombre": "Araceli Pedraza",
     "fecha": "05-04",
     "iniciales": "AP",
-    "color": "#2fe817",
+    "area": "Payroll"
+  },
+  {
+    "nombre": "Micaela Cancellara",
+    "fecha": "05-20",
+    "iniciales": "MC",
     "area": "Payroll"
   },
   {
     "nombre": "Veronica Piasco",
     "fecha": "05-28",
     "iniciales": "VP",
-    "color": "#323433",
     "area": "Global Finder"
   },
   {
     "nombre": "Guillermo Esposito",
     "fecha": "06-17",
     "iniciales": "GE",
-    "color": "#15d5c9",
     "area": "Operaciones"
   },
   {
     "nombre": "Juan Vitali",
     "fecha": "06-19",
     "iniciales": "JV",
-    "color": "#15d5c9",
-    "area": "Administracion"
+    "area": "Administración"
   },
   {
-    "nombre": "Natalia Guasch",
+    "nombre": "Nati Guasch",
     "fecha": "06-28",
     "iniciales": "NG",
-    "color": "#15d5c9",
     "area": "Administración"
+  },
+  {
+    "nombre": "Candela Morzán",
+    "fecha": "07-08",
+    "iniciales": "CM",
+    "area": "Payroll"
+  },
+  {
+    "nombre": "Leonardo Sauter",
+    "fecha": "07-13",
+    "iniciales": "LS",
+    "area": "Payroll"
+  },
+  {
+    "nombre": "Renata Ovando",
+    "fecha": "07-20",
+    "iniciales": "RO",
+    "area": "Selección"
+  },
+  {
+    "nombre": "Germán Valdez",
+    "fecha": "08-22",
+    "iniciales": "GV",
+    "area": "Eventuales"
+  },
+  {
+    "nombre": "Lore Librera",
+    "fecha": "09-21",
+    "iniciales": "LL",
+    "area": "Evaluaciones"
+  },
+  {
+    "nombre": "Agustin Camporeale",
+    "fecha": "09-24",
+    "iniciales": "AC",
+    "area": "Administración"
+  },
+  {
+    "nombre": "Mónica Boggio",
+    "fecha": "10-16",
+    "iniciales": "MB",
+    "area": "Payroll"
+  },
+  {
+    "nombre": "Ariel Cabrera",
+    "fecha": "10-17",
+    "iniciales": "AC",
+    "area": "Administración"
+  },
+  {
+    "nombre": "Bernardo Hidalgo",
+    "fecha": "11-13",
+    "iniciales": "BH"
+  },
+  {
+    "nombre": "Vicky Guarino",
+    "fecha": "11-30",
+    "iniciales": "VG",
+    "area": "Selección"
+  },
+  {
+    "nombre": "Sergio Ojeda",
+    "fecha": "12-05",
+    "iniciales": "SO",
+    "area": "Payroll"
+  },
+  {
+    "nombre": "Franco Hutmacher",
+    "fecha": "12-13",
+    "iniciales": "FH",
+    "area": "Payroll"
   }
 ]
