@@ -11,85 +11,89 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/babel-standalone/7.26.2/babel.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css"/>
-<link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700;900&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
 <style>
   /* H&A Brand · Tema oscuro (default) */
   :root{
-    --bg-base:#0f172a;
-    --bg-card:#1e293b;
-    --bg-input:#0f172a;
-    --bg-select:#334155;
-    --bg-header:#1E3A5F;
-    --border:#334155;
-    --border-strong:#475569;
+    --bg-base:#011B2F;
+    --bg-card:#062A40;
+    --bg-input:#011B2F;
+    --bg-select:#0A3149;
+    --bg-header:#062A40;
+    --border:#1D4258;
+    --border-strong:#3A6480;
     --text:#e2e8f0;
     --text-bright:#ffffff;
-    --text-muted:#94a3b8;
-    --text-dim:#64748b;
-    --brand-primary:#18B7E8;
-    --brand-secondary:#1E3A5F;
-    --brand-on-primary:#ffffff;
+    --text-muted:#A9BCCD;
+    --text-dim:#8FA5BA;
+    --brand-primary:#1FBEE0;
+    --brand-secondary:#5AD2EE;
+    --brand-on-primary:#06212B;
+    --accent-retro:#fb923c;
+    --accent-axton:#9DC4EE;
     --accent-warning:#fbbf24;
     --accent-error:#f87171;
     --accent-info:#60a5fa;
-    --accent-mutual:#8C837B;
-    --row-alt:rgba(30,41,59,.5);
+    --accent-mutual:#B6ABA0;
+    --row-alt:rgba(10,49,73,.5);
     --row-hover:rgba(24,183,232,.10);
     --shadow:0 1px 3px rgba(0,0,0,.3);
   }
   /* H&A Brand · Tema claro (editorial: base blanca, navy texto, celeste acento) */
   [data-theme="light"]{
-    --bg-base:#f8fafc;
+    --bg-base:#F5F7F8;
     --bg-card:#ffffff;
-    --bg-input:#f1f5f9;
-    --bg-select:#e2e8f0;
+    --bg-input:#F7F9FB;
+    --bg-select:#EEF3F8;
     --bg-header:#ffffff;
-    --border:#cbd5e1;
+    --border:#DDE5EF;
     --border-strong:#94a3b8;
     --text:#1E3A5F;
-    --text-bright:#0f172a;
-    --text-muted:#475569;
-    --text-dim:#64748b;
-    --brand-primary:#18B7E8;
+    --text-bright:#15263D;
+    --text-muted:#4A6080;
+    --text-dim:#566A80;
+    --brand-primary:#007896;
     --brand-secondary:#1E3A5F;
     --brand-on-primary:#ffffff;
-    --accent-warning:#b45309;
-    --accent-error:#b91c1c;
-    --accent-info:#1d4ed8;
-    --accent-mutual:#5C544E;
+    --accent-retro:#A84300;
+    --accent-axton:#1E3A5F;
+    --accent-warning:#9A5A0B;
+    --accent-error:#B23B0C;
+    --accent-info:#00667F;
+    --accent-mutual:#6B635C;
     --row-alt:rgba(241,245,249,.7);
-    --row-hover:rgba(24,183,232,.14);
+    --row-hover:rgba(0,172,212,.14);
     --shadow:0 1px 3px rgba(30,58,95,.08);
   }
-  body{margin:0;background:var(--bg-base);color:var(--text);font-family:'Source Sans Pro',Arial,Helvetica,sans-serif;transition:background .2s ease,color .2s ease}
-  .ha-wordmark{font-family:'Source Sans Pro',Arial,sans-serif;font-weight:300;color:#8C837B;letter-spacing:.2px}
-  .ha-iso{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#18B7E8;color:#fff;font-family:'Source Sans Pro',Arial,sans-serif;font-weight:700;letter-spacing:-.5px;flex-shrink:0}
+  body{margin:0;background:var(--bg-base);color:var(--text);font-family:'Plus Jakarta Sans',system-ui,Arial,sans-serif;transition:background .2s ease,color .2s ease}
+  .ha-wordmark{font-family:'Plus Jakarta Sans',system-ui,Arial,sans-serif;font-weight:400;color:var(--accent-mutual);}
+  .ha-iso{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#00ACD4;color:#fff;font-family:'Plus Jakarta Sans',system-ui,Arial,sans-serif;font-weight:700;letter-spacing:-.5px;flex-shrink:0}
   .vendor-chip{display:inline-flex;align-items:center;justify-content:center;background:#fff;padding:4px 8px;border-radius:6px;border:1px solid rgba(0,0,0,.06);box-shadow:0 1px 2px rgba(0,0,0,.06);transition:transform .2s,box-shadow .2s}
   .vendor-chip:hover{transform:scale(1.05);box-shadow:0 2px 6px rgba(0,0,0,.12)}
   .vendor-logo{height:18px;object-fit:contain;display:block}
   .erp-icon{height:32px;width:auto;max-width:90px;object-fit:contain;display:block;margin:0 auto}
   .erp-icon-wrap{background:#fff;padding:6px 12px;border-radius:8px;display:inline-flex;align-items:center;justify-content:center;min-height:44px}
   /* Barra de progreso archivo en proceso */
-  .file-progress{height:3px;background:rgba(24,183,232,.15);border-radius:2px;overflow:hidden;margin-top:6px}
+  .file-progress{height:3px;background:rgba(0,172,212,.15);border-radius:2px;overflow:hidden;margin-top:6px}
   .file-progress-bar{height:100%;background:var(--brand-primary);border-radius:2px;transition:width .25s ease}
   .file-progress-bar.indeterminate{width:35%;animation:slideProgress 1.1s ease-in-out infinite}
   @keyframes slideProgress{0%{margin-left:-35%}50%{margin-left:50%}100%{margin-left:100%}}
-  .privacy-notice{background:rgba(24,183,232,.08);border-left:4px solid #18B7E8;padding:12px 16px;margin:0 0 16px 0;font-size:13px;color:var(--text);border-radius:0 8px 8px 0}
-  .privacy-notice strong{color:#18B7E8}
+  .privacy-notice{background:rgba(0,172,212,.08);border-left:4px solid var(--brand-primary);padding:12px 16px;margin:0 0 16px 0;font-size:13px;color:var(--text);border-radius:0 8px 8px 0}
+  .privacy-notice strong{color:var(--text-bright)}
   ::-webkit-scrollbar{width:6px}
   ::-webkit-scrollbar-track{background:var(--bg-card)}
   ::-webkit-scrollbar-thumb{background:var(--border-strong);border-radius:3px}
-  .erp-badge-axton{background:rgba(24,183,232,.14);color:var(--brand-primary);border:1px solid var(--brand-primary)}
+  .erp-badge-axton{background:rgba(0,172,212,.14);color:var(--brand-primary);border:1px solid var(--brand-primary)}
   .erp-badge-meta4{background:rgba(30,58,95,.18);color:var(--brand-secondary);border:1px solid var(--brand-secondary)}
   select option{background:var(--bg-card);color:var(--text)}
   .fade-in{animation:fadeIn .3s ease}@keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
   .badge-loading{animation:badgePulse 1.2s ease-in-out infinite}@keyframes badgePulse{0%,100%{opacity:.35}50%{opacity:1}}
-  .preview-table{font-size:11px;border-collapse:collapse;width:100%}
+  .preview-table{font-size:12px;border-collapse:collapse;width:100%}
   .preview-table th{background:var(--bg-select);color:var(--text-muted);padding:4px 8px;text-align:left;font-weight:600;position:sticky;top:0}
   .preview-table td{padding:3px 8px;color:var(--text);border-bottom:1px solid var(--border)}
   .preview-table tr:nth-child(even) td{background:var(--row-alt)}
   .preview-table tr:hover td{background:var(--row-hover)}
-  .detected-tag{display:inline-block;font-size:10px;padding:1px 6px;border-radius:4px;background:rgba(24,183,232,.18);color:var(--brand-primary);margin-left:6px}
+  .detected-tag{display:inline-block;font-size:12px;padding:1px 6px;border-radius:4px;background:rgba(0,172,212,.18);color:var(--brand-primary);margin-left:6px}
   .ha-brand-line{height:4px;background:linear-gradient(90deg,var(--brand-primary) 0%,#1E3A5F 100%);width:100%}
   /* Cards activas — borde izquierdo celeste */
   .card-step{border-left:3px solid var(--brand-primary)!important}
@@ -100,18 +104,42 @@
   .theme-toggle{background:transparent;border:1px solid var(--border-strong);color:var(--text);border-radius:8px;padding:6px 10px;cursor:pointer;font-size:12px;font-weight:600;font-family:inherit;transition:all .2s}
   .theme-toggle:hover{background:var(--bg-input);color:var(--brand-primary);border-color:var(--brand-primary)}
   /* Tab hover */
-  .tab-btn:hover{color:var(--brand-primary)!important;background:rgba(24,183,232,.07)!important}
+  .tab-btn:hover{color:var(--brand-primary)!important;background:rgba(0,172,212,.07)!important}
   /* File list item hover */
   .file-item{transition:border-color .15s,background .15s}
   .file-item:hover{border-color:var(--border-strong)!important}
-  .file-item-sel{border-color:var(--brand-primary)!important;background:rgba(24,183,232,.08)!important}
+  .file-item-sel{border-color:var(--brand-primary)!important;background:rgba(0,172,212,.08)!important}
   /* Export buttons */
   .export-btn{transition:all .18s;font-family:inherit}
   .export-btn:not(:disabled):hover{filter:brightness(1.12);transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.28)}
   .export-btn:disabled{opacity:.4;cursor:not-allowed!important}
   /* Step indicator */
   .step-circle{transition:background .2s,box-shadow .2s}
-  .step-circle-active{box-shadow:0 0 0 4px rgba(24,183,232,.22)}
+  .step-circle-active{box-shadow:0 0 0 4px rgba(0,172,212,.22)}
+
+/* Íconos de línea (reemplazan a los emojis) */
+.ic{display:inline-block;flex:none;width:1.2em;height:1.2em;vertical-align:-.24em;background:currentColor;-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}
+.ic-aviso{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgNGw5IDE2SDN6Ii8+PHBhdGggZD0iTTEyIDEwdjRNMTIgMTd2LjUiLz48L3N2Zz4=")}
+.ic-bajar{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgNHYxMU03IDExbDUgNSA1LTVNNSAyMGgxNCIvPjwvc3ZnPg==")}
+.ic-borrar{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCA3aDE2TTkgN1Y0aDZ2M002IDdsMSAxM2gxMGwxLTEzTTEwIDExdjVNMTQgMTF2NSIvPjwvc3ZnPg==")}
+.ic-carpeta{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMyA3YTIgMiAwIDAgMSAyLTJoNGwyIDJoOGEyIDIgMCAwIDEgMiAydjhhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJ6Ii8+PC9zdmc+")}
+.ic-ciclo{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCAxMWE4IDggMCAwIDEgMTQtNC41TDIwIDlNMjAgNHY1aC01TTIwIDEzYTggOCAwIDAgMS0xNCA0LjVMNCAxNU00IDIwdi01aDUiLz48L3N2Zz4=")}
+.ic-empresa{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCAyMVY1YTEgMSAwIDAgMSAxLTFoOWExIDEgMCAwIDEgMSAxdjE2TTE1IDEwaDRhMSAxIDAgMCAxIDEgMXYxME0yLjUgMjFoMTlNOCA4aDNNOCAxMmgzTTggMTZoMyIvPjwvc3ZnPg==")}
+.ic-engranaje{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIzLjUiLz48cGF0aCBkPSJNMTIgMi41djRNMTIgMTcuNXY0TTIuNSAxMmg0TTE3LjUgMTJoNE01LjMgNS4zbDIuOCAyLjhNMTUuOSAxNS45bDIuOCAyLjhNMTguNyA1LjNsLTIuOCAyLjhNOC4xIDE1LjlsLTIuOCAyLjgiLz48L3N2Zz4=")}
+.ic-error{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI5Ii8+PHBhdGggZD0iTTkgOWw2IDZNMTUgOWwtNiA2Ii8+PC9zdmc+")}
+.ic-hoja{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTQgM0g3YTIgMiAwIDAgMC0yIDJ2MTRhMiAyIDAgMCAwIDIgMmgxMGEyIDIgMCAwIDAgMi0yVjh6Ii8+PHBhdGggZD0iTTE0IDN2NWg1TTkgMTNoNk05IDE3aDQiLz48L3N2Zz4=")}
+.ic-idea{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNOSAxOGg2TTEwIDIxaDRNOC41IDE1Yy0xLjUtMS4yLTIuNS0zLTIuNS01YTYgNiAwIDAgMSAxMiAwYzAgMi0xIDMuOC0yLjUgNXoiLz48L3N2Zz4=")}
+.ic-lapiz{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCAyMGwxLTRMMTYgNWwzIDNMOCAxOXoiLz48cGF0aCBkPSJNMTQgN2wzIDMiLz48L3N2Zz4=")}
+.ic-libro{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgNmMtMi0xLjUtNS0yLTktMnYxNGM0IDAgNyAuNSA5IDIgMi0xLjUgNS0yIDktMlY0Yy00IDAtNyAuNS05IDJ6TTEyIDZ2MTQiLz48L3N2Zz4=")}
+.ic-lista{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNOSA2aDExTTkgMTJoMTFNOSAxOGgxMU00IDZoLjVNNCAxMmguNU00IDE4aC41Ii8+PC9zdmc+")}
+.ic-luna{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjAgMTQuNUE4LjUgOC41IDAgMCAxIDkuNSA0YTguNSA4LjUgMCAxIDAgMTAuNSAxMC41eiIvPjwvc3ZnPg==")}
+.ic-lupa{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMC41IiBjeT0iMTAuNSIgcj0iNi41Ii8+PHBhdGggZD0iTTE1LjUgMTUuNUwyMSAyMSIvPjwvc3ZnPg==")}
+.ic-personas{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSI5IiBjeT0iOCIgcj0iMy41Ii8+PHBhdGggZD0iTTIuNSAyMGE2LjUgNi41IDAgMCAxIDEzIDBNMTYgNC44YTMuNSAzLjUgMCAwIDEgMCA2LjRNMTggMTQuNGE2LjUgNi41IDAgMCAxIDMuNSA1LjYiLz48L3N2Zz4=")}
+.ic-reloj{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI5Ii8+PHBhdGggZD0iTTEyIDd2NWwzLjUgMiIvPjwvc3ZnPg==")}
+.ic-revisado{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI5Ii8+PHBhdGggZD0iTTggMTIuNWwzIDMgNS02Ii8+PC9zdmc+")}
+.ic-sol{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI0Ii8+PHBhdGggZD0iTTEyIDIuNXYyTTEyIDE5LjV2Mk0yLjUgMTJoMk0xOS41IDEyaDJNNS4zIDUuM2wxLjQgMS40TTE3LjMgMTcuM2wxLjQgMS40TTE4LjcgNS4zbC0xLjQgMS40TTYuNyAxNy4zbC0xLjQgMS40Ii8+PC9zdmc+")}
+.ic-subir{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgMTZWNU03IDlsNS01IDUgNU01IDIwaDE0Ii8+PC9zdmc+")}
+.ic-tabla{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIzIiB5PSI0IiB3aWR0aD0iMTgiIGhlaWdodD0iMTYiIHJ4PSIyIi8+PHBhdGggZD0iTTMgMTBoMThNMyAxNWgxOE0xMCA0djE2Ii8+PC9zdmc+")}
 </style>
 </head>
 <body>
@@ -130,14 +158,14 @@ const HISTORY_MAX=100;
 
 /* Sistema del cliente — 2 opciones únicamente */
 const SYSTEMS={
-  axton:{label:"Axton IT",   badge:"AX",  bg:"#0f2a40",text:"#60a5fa",border:"#2563eb"},
-  meta4:{label:"Meta 4",     badge:"M4",  bg:"#083344",text:"#18B7E8",border:"#0e7490"},
+  axton:{label:"Axton IT",   badge:"AX",  bg:"var(--bg-select)",text:"var(--accent-info)",border:"var(--accent-info)"},
+  meta4:{label:"Meta 4",     badge:"M4",  bg:"var(--bg-select)",text:"var(--brand-primary)",border:"var(--brand-primary)"},
 };
 
 /* Formato de salida Meta 4 — se elige al procesar */
 const META4_FORMATS={
-  incidencias:{label:"Incidencias",   badge:"M4I",  bg:"#083344",text:"#18B7E8",border:"#0e7490"},
-  fase_alta:  {label:"Fase de Alta",  badge:"M4FA", bg:"#1e3a5f",text:"#93c5fd",border:"#2563eb"},
+  incidencias:{label:"Incidencias",   badge:"M4I",  bg:"var(--bg-select)",text:"var(--brand-primary)",border:"var(--brand-primary)"},
+  fase_alta:  {label:"Fase de Alta",  badge:"M4FA", bg:"#1e3a5f",text:"var(--accent-info)",border:"var(--accent-info)"},
 };
 
 /* Clientes pre-cargados */
@@ -162,20 +190,20 @@ const SOURCE_ERPS={
 function renderErpIcon(key){
   if(key==="axton")return(<span className="erp-icon-wrap"><img src="Axton_LOGO_ColorAzul-1-1536x293.png" alt="Axton IT" className="erp-icon"/></span>);
   if(key==="meta4")return(<span className="erp-icon-wrap"><img src="meta4_logo_orh.png" alt="Meta 4" className="erp-icon"/></span>);
-  return(<span style={{fontSize:32,display:"inline-block",lineHeight:1}}>📄</span>);
+  return(<span style={{fontSize:32,display:"inline-block",lineHeight:1}}><span className="ic ic-hoja" aria-hidden="true"/></span>);
 }
 
 /* Tipos de archivo de novedades — fuente única de verdad para claves, labels y colores.
    Paleta 100% alineada a brand H&A (skill v2.0): sin verde, sin naranja, sin lavanda.
-   Celeste oficial #18B7E8, gris cálido #8C837B, negro y rojo semántico únicamente. */
+   Celeste oficial var(--brand-primary), gris cálido #8C837B, negro y rojo semántico únicamente. */
 /* Nota: "auto" = Fase de Alta (columnas); "mutual" = Incidencia por filas (Meta4/Mutual).
    No confundir "auto" con el antiguo "fase_alta" que existía en versiones anteriores del Gestor. */
 const FILE_TYPES={
-  auto:  {key:"auto",   label:"Fase de Alta (Auto)", badge:"AUTO",   groupLabel:"FASE DE ALTA", color:"#18B7E8",bg:"rgba(24,183,232,.14)"},
-  mutual:{key:"mutual", label:"Incidencia (Mutual)", badge:"MUTUAL", groupLabel:"INCIDENCIA",   color:"#8C837B",bg:"rgba(140,131,123,.14)"},
-  axton: {key:"axton",  label:"Axton",               badge:"AXTON",  groupLabel:"AXTON",        color:"#1E3A5F",bg:"rgba(30,58,95,.14)"},
-  error:  {key:"error",  label:"Error",               badge:"ERROR",  groupLabel:"ERRORES",      color:"#dc2626",bg:"rgba(220,38,38,.14)"},
-  loading:{key:"loading",label:"Cargando…",           badge:"···",    groupLabel:"CARGANDO",     color:"#8C837B",bg:"rgba(140,131,123,.14)"},
+  auto:  {key:"auto",   label:"Fase de Alta (Auto)", badge:"AUTO",   groupLabel:"Fase de alta", color:"var(--brand-primary)",bg:"rgba(0,172,212,.14)"},
+  mutual:{key:"mutual", label:"Incidencia (Mutual)", badge:"MUTUAL", groupLabel:"Incidencia",   color:"var(--accent-mutual)",bg:"rgba(140,131,123,.14)"},
+  axton: {key:"axton",  label:"Axton",               badge:"AXTON",  groupLabel:"Axton",        color:"var(--accent-axton)",bg:"rgba(30,58,95,.14)"},
+  error:  {key:"error",  label:"Error",               badge:"ERROR",  groupLabel:"Errores",      color:"var(--accent-error)",bg:"rgba(220,38,38,.14)"},
+  loading:{key:"loading",label:"Cargando…",           badge:"···",    groupLabel:"Cargando",     color:"var(--accent-mutual)",bg:"rgba(140,131,123,.14)"},
 };
 
 const ls=k=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}};
@@ -452,7 +480,7 @@ function analyzeStructure(data,erpHint){
    ═══════════════════════════════════════════ */
 function Badge({system}){
   const s=SYSTEMS[system]||SYSTEMS.axton;
-  return <span style={{background:s.bg,color:s.text,border:`1px solid ${s.border}`,fontSize:11,fontWeight:700,padding:"2px 8px",borderRadius:4}}>{s.badge}</span>;
+  return <span style={{background:s.bg,color:s.text,border:`1px solid ${s.border}`,fontSize:12,fontWeight:700,padding:"2px 8px",borderRadius:4}}>{s.badge}</span>;
 }
 
 function DropZone({onFile,onFiles,label,accept=".xlsx,.xls,.csv",multiple=false}){
@@ -470,7 +498,7 @@ function DropZone({onFile,onFiles,label,accept=".xlsx,.xls,.csv",multiple=false}
       onDrop={e=>{e.preventDefault();setDrag(false);handleFiles(e.dataTransfer.files);}}
       style={{border:`2px dashed ${drag?"var(--brand-primary)":"var(--border-strong)"}`,borderRadius:12,padding:"2rem",textAlign:"center",cursor:"pointer",transition:"all .2s",background:drag?"rgba(34,211,238,.06)":"transparent"}}>
       <input ref={ref} type="file" accept={accept} multiple={multiple} style={{display:"none"}} onChange={e=>{handleFiles(e.target.files);e.target.value=""}}/>
-      <div style={{fontSize:36,marginBottom:8}}>📂</div>
+      <div style={{fontSize:36,marginBottom:8}}><span className="ic ic-carpeta" aria-hidden="true"/></div>
       <p style={{color:"var(--text)",fontWeight:500,fontSize:14}}>{label}</p>
       <p style={{color:"var(--text-dim)",fontSize:12,marginTop:4}}>Arrastrá o hacé click {multiple?"— uno o más archivos":""} — .xlsx / .xls / .csv</p>
     </div>
@@ -480,17 +508,17 @@ function DropZone({onFile,onFiles,label,accept=".xlsx,.xls,.csv",multiple=false}
 function Field({label,value,onChange,placeholder="",style={}}){
   return(
     <div style={style}>
-      <label style={{display:"block",fontSize:11,color:"var(--text-muted)",marginBottom:4,textTransform:"uppercase",letterSpacing:1,fontWeight:500}}>{label}</label>
+      <label style={{display:"block",fontSize:12,color:"var(--text-muted)",marginBottom:4,fontWeight:500}}>{label}</label>
       <input value={value} placeholder={placeholder} onChange={e=>onChange(e.target.value)}
         style={{width:"100%",background:"var(--bg-select)",border:"1px solid var(--border-strong)",color:"var(--text)",borderRadius:8,padding:"8px 12px",fontSize:13,outline:"none",boxSizing:"border-box"}}/>
     </div>
   );
 }
 
-function StatPill({label,value,color="#fff"}){
+function StatPill({label,value,color="var(--text-bright)"}){
   return(
-    <div style={{background:"var(--bg-card)",borderRadius:12,border:"1px solid #334155",padding:"12px 16px"}}>
-      <p style={{fontSize:11,color:"var(--text-dim)",textTransform:"uppercase",letterSpacing:1}}>{label}</p>
+    <div style={{background:"var(--bg-card)",borderRadius:12,border:"1px solid var(--border)",padding:"12px 16px"}}>
+      <p style={{fontSize:12,color:"var(--text-dim)"}}>{label}</p>
       <p style={{fontSize:24,fontWeight:700,color,marginTop:2}}>{value}</p>
     </div>
   );
@@ -507,9 +535,9 @@ function IssueBlock({label,color,bg,isErr,children,count}){
     <div style={{marginBottom:10}}>
       <button onClick={()=>setOpen(o=>!o)}
         style={{display:"flex",alignItems:"center",gap:6,background:"none",border:"none",cursor:"pointer",padding:0,marginBottom:open?6:0,width:"100%",textAlign:"left"}}>
-        <span style={{fontSize:10,color,minWidth:10}}>{open?"▾":"▸"}</span>
-        <span style={{fontSize:11,color,fontWeight:700,textTransform:"uppercase",letterSpacing:1}}>{isErr?"⛔":"⚠"} {label}</span>
-        <span style={{fontSize:11,color:"var(--text-dim)",marginLeft:4}}>({count})</span>
+        <span style={{fontSize:12,color,minWidth:10}}>{open?"▾":"▸"}</span>
+        <span style={{fontSize:12,color,fontWeight:700}}>{isErr?<span className="ic ic-error" aria-hidden="true"/>:<span className="ic ic-aviso" aria-hidden="true"/>} {label}</span>
+        <span style={{fontSize:12,color:"var(--text-dim)",marginLeft:4}}>({count})</span>
       </button>
       {open&&<div>{children}</div>}
     </div>
@@ -519,7 +547,7 @@ function FlatList({items,bg,isErr}){
   return(
     <div style={{maxHeight:110,overflowY:"auto"}}>
       {items.map((e,i)=>(
-        <div key={i} style={{fontSize:12,background:bg,borderRadius:4,padding:"4px 10px",marginBottom:2,display:"flex",gap:10,color:isErr?"#fca5a5":"#fde68a"}}>
+        <div key={i} style={{fontSize:12,background:bg,borderRadius:4,padding:"4px 10px",marginBottom:2,display:"flex",gap:10,color:isErr?"var(--accent-error)":"var(--accent-warning)"}}>
           <span style={{color:"var(--text-dim)",minWidth:44,flexShrink:0}}>Fila {e.row}</span>
           <span style={{color:"var(--text-muted)",minWidth:55,fontFamily:"monospace",flexShrink:0}}>{e.leg}</span>
           {e.nombre&&<span style={{color:"var(--text)",minWidth:110,flexShrink:0}}>{e.nombre}</span>}
@@ -538,14 +566,14 @@ function GroupedList({groups,bg,isErr,groupLabel}){
         <div key={key} style={{marginBottom:4}}>
           <button onClick={()=>toggle(key)}
             style={{display:"flex",alignItems:"center",gap:6,width:"100%",background:bg,border:"none",borderRadius:4,padding:"5px 10px",cursor:"pointer",textAlign:"left"}}>
-            <span style={{fontSize:10,color:"var(--text-muted)",minWidth:10}}>{openGroups[key]?"▾":"▸"}</span>
-            <span style={{fontSize:12,fontFamily:"monospace",color:isErr?"#fca5a5":"#fde68a",fontWeight:600}}>{groupLabel} {key}</span>
-            <span style={{fontSize:11,color:"var(--text-dim)",marginLeft:"auto"}}>{items.length} {items.length===1?"fila":"filas"}</span>
+            <span style={{fontSize:12,color:"var(--text-muted)",minWidth:10}}>{openGroups[key]?"▾":"▸"}</span>
+            <span style={{fontSize:12,fontFamily:"monospace",color:isErr?"var(--accent-error)":"var(--accent-warning)",fontWeight:600}}>{groupLabel} {key}</span>
+            <span style={{fontSize:12,color:"var(--text-dim)",marginLeft:"auto"}}>{items.length} {items.length===1?"fila":"filas"}</span>
           </button>
           {openGroups[key]&&(
             <div style={{paddingLeft:12,marginTop:2}}>
               {items.map((e,i)=>(
-                <div key={i} style={{fontSize:11,background:"rgba(0,0,0,.15)",borderRadius:3,padding:"3px 8px",marginBottom:2,display:"flex",gap:8,color:isErr?"#fca5a5":"#fde68a"}}>
+                <div key={i} style={{fontSize:12,background:"rgba(0,0,0,.15)",borderRadius:3,padding:"3px 8px",marginBottom:2,display:"flex",gap:8,color:isErr?"var(--accent-error)":"var(--accent-warning)"}}>
                   <span style={{color:"var(--text-dim)",minWidth:44,flexShrink:0}}>Fila {e.row}</span>
                   <span style={{color:"var(--text-muted)",minWidth:55,fontFamily:"monospace",flexShrink:0}}>{e.leg}</span>
                   {e.nombre&&<span style={{color:"var(--text)",flexShrink:0}}>{e.nombre}</span>}
@@ -583,23 +611,23 @@ function GlobalValidationCard({files,period,onSelectFile}){
   const mergedRetros=validFiles.flatMap(f=>(f.validation.issues.fechasFuera||[]).map(i=>({...i,file:f.name})));
   const tabs=[
     {id:"archivos",label:"Por archivo",badge:null},
-    {id:"errores",label:"Errores",badge:totalErrors,color:"#f87171"},
-    {id:"advertencias",label:"Advertencias",badge:totalWarnings,color:"#fbbf24"},
-    {id:"retroactivos",label:"Retroactivos",badge:totalRetros,color:totalRetros>0?"#fb923c":"var(--text-muted)"},
+    {id:"errores",label:"Errores",badge:totalErrors,color:"var(--accent-error)"},
+    {id:"advertencias",label:"Advertencias",badge:totalWarnings,color:"var(--accent-warning)"},
+    {id:"retroactivos",label:"Retroactivos",badge:totalRetros,color:totalRetros>0?"var(--accent-retro)":"var(--text-muted)"},
   ];
   function IssueTable({items,isErr}){
     if(!items.length)return(<p style={{color:"var(--brand-primary)",textAlign:"center",padding:"14px 0",fontWeight:500,fontSize:12}}>✓ Sin {isErr?"errores":"advertencias"} en ningún archivo</p>);
     return(
       <div style={{maxHeight:360,overflowY:"auto",borderRadius:8,border:"1px solid var(--border)"}}>
-        <table className="preview-table" style={{fontSize:11}}>
+        <table className="preview-table" style={{fontSize:12}}>
           <thead><tr><th style={{maxWidth:130}}>Archivo</th><th>Fila</th><th>Legajo</th><th>Nombre</th><th>Detalle</th></tr></thead>
           <tbody>{items.map((e,i)=>(
             <tr key={i}>
-              <td style={{color:"var(--text-dim)",maxWidth:130,overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap",fontFamily:"monospace",fontSize:10}} title={e.file}>{e.file}</td>
+              <td style={{color:"var(--text-dim)",maxWidth:130,overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap",fontFamily:"monospace",fontSize:12}} title={e.file}>{e.file}</td>
               <td style={{color:"var(--text-dim)",fontFamily:"monospace",flexShrink:0}}>{e.row}</td>
               <td style={{fontFamily:"monospace",color:"var(--brand-primary)",fontWeight:600}}>{e.leg}</td>
               <td style={{maxWidth:100,overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{e.nombre||"—"}</td>
-              <td style={{color:isErr?"#fca5a5":"#fde68a"}}>{e.msg}</td>
+              <td style={{color:isErr?"var(--accent-error)":"var(--accent-warning)"}}>{e.msg}</td>
             </tr>
           ))}</tbody>
         </table>
@@ -612,13 +640,13 @@ function GlobalValidationCard({files,period,onSelectFile}){
         <h2 style={{...S.h2,margin:0}}>⑥ Validación global — {validFiles.length} arch. · {totalRows.toLocaleString("es-AR")} filas</h2>
         <div style={{display:"flex",gap:6,flexWrap:"wrap"}}>
           <span style={{fontSize:12,padding:"4px 10px",borderRadius:6,fontWeight:700,
-            background:"rgba(248,113,113,.12)",color:totalErrors>0?"#f87171":"var(--brand-primary)",
-            border:`1px solid ${totalErrors>0?"#f87171":"var(--border)"}`}}>{totalErrors} errores</span>
+            background:"rgba(248,113,113,.12)",color:totalErrors>0?"var(--accent-error)":"var(--brand-primary)",
+            border:`1px solid ${totalErrors>0?"var(--accent-error)":"var(--border)"}`}}>{totalErrors} errores</span>
           <span style={{fontSize:12,padding:"4px 10px",borderRadius:6,fontWeight:700,
-            background:"rgba(251,191,36,.12)",color:totalWarnings>0?"#fbbf24":"var(--brand-primary)",
-            border:`1px solid ${totalWarnings>0?"#fbbf24":"var(--border)"}`}}>{totalWarnings} advert.</span>
+            background:"rgba(251,191,36,.12)",color:totalWarnings>0?"var(--accent-warning)":"var(--brand-primary)",
+            border:`1px solid ${totalWarnings>0?"var(--accent-warning)":"var(--border)"}`}}>{totalWarnings} advert.</span>
           {totalRetros>0&&<span style={{fontSize:12,padding:"4px 10px",borderRadius:6,fontWeight:700,
-            background:"rgba(251,146,60,.12)",color:"#fb923c",border:"1px solid #fb923c"}}>{totalRetros} retros</span>}
+            background:"rgba(251,146,60,.12)",color:"var(--accent-retro)",border:"1px solid var(--accent-retro)"}}>{totalRetros} retros</span>}
         </div>
       </div>
       {/* Tab bar */}
@@ -633,7 +661,7 @@ function GlobalValidationCard({files,period,onSelectFile}){
                 display:"flex",alignItems:"center",gap:5,transition:"all .15s"}}>
               {t.label}
               {t.badge!=null&&t.badge>0&&(
-                <span style={{fontSize:10,padding:"1px 5px",borderRadius:10,fontWeight:700,
+                <span style={{fontSize:12,padding:"1px 5px",borderRadius:10,fontWeight:700,
                   background:active?col+"22":"var(--border)",color:t.color||"var(--text-muted)"}}>{t.badge}</span>
               )}
             </button>
@@ -647,9 +675,9 @@ function GlobalValidationCard({files,period,onSelectFile}){
             <thead><tr>
               <th>Archivo</th><th>Tipo</th>
               <th style={{textAlign:"right"}}>Filas</th>
-              <th style={{textAlign:"right",color:"#f87171"}}>Err.</th>
-              <th style={{textAlign:"right",color:"#fbbf24"}}>Adv.</th>
-              <th style={{textAlign:"right",color:"#fb923c"}}>Retros</th>
+              <th style={{textAlign:"right",color:"var(--accent-error)"}}>Err.</th>
+              <th style={{textAlign:"right",color:"var(--accent-warning)"}}>Adv.</th>
+              <th style={{textAlign:"right",color:"var(--accent-retro)"}}>Retros</th>
               <th>Estado</th>
             </tr></thead>
             <tbody>
@@ -662,19 +690,19 @@ function GlobalValidationCard({files,period,onSelectFile}){
                   <tr key={f.id} onClick={()=>onSelectFile(f.id)}
                     style={{cursor:"pointer"}}>
                     <td style={{maxWidth:220,overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap",color:"var(--text-bright)",fontWeight:500}} title={f.name}>{f.name}</td>
-                    <td><span style={{fontSize:10,padding:"1px 7px",borderRadius:4,background:ft?.bg,color:ft?.color,fontWeight:700,border:`1px solid ${ft?.color}`,whiteSpace:"nowrap"}}>{ft?.badge}</span></td>
+                    <td><span style={{fontSize:12,padding:"1px 7px",borderRadius:4,background:ft?.bg,color:ft?.color,fontWeight:700,border:`1px solid ${ft?.color}`,whiteSpace:"nowrap"}}>{ft?.badge}</span></td>
                     <td style={{textAlign:"right",color:"var(--text-muted)"}}>{filas}</td>
-                    <td style={{textAlign:"right",fontWeight:700,color:v&&v.errors.length>0?"#f87171":v?"var(--brand-primary)":"var(--text-dim)"}}>{v?v.errors.length:"—"}</td>
-                    <td style={{textAlign:"right",fontWeight:600,color:v&&v.warnings.length>0?"#fbbf24":v?"var(--brand-primary)":"var(--text-dim)"}}>{v?v.warnings.length:"—"}</td>
-                    <td style={{textAlign:"right",fontWeight:600,color:retros>0?"#fb923c":"var(--text-dim)"}}>{v?retros:"—"}</td>
+                    <td style={{textAlign:"right",fontWeight:700,color:v&&v.errors.length>0?"var(--accent-error)":v?"var(--brand-primary)":"var(--text-dim)"}}>{v?v.errors.length:"—"}</td>
+                    <td style={{textAlign:"right",fontWeight:600,color:v&&v.warnings.length>0?"var(--accent-warning)":v?"var(--brand-primary)":"var(--text-dim)"}}>{v?v.warnings.length:"—"}</td>
+                    <td style={{textAlign:"right",fontWeight:600,color:retros>0?"var(--accent-retro)":"var(--text-dim)"}}>{v?retros:"—"}</td>
                     <td>{f.type===FILE_TYPES.error.key?(
-                      <span style={{fontSize:11,color:"#f87171"}}>Error lectura</span>
+                      <span style={{fontSize:12,color:"var(--accent-error)"}}>Error lectura</span>
                     ):!v?(
-                      <span style={{fontSize:11,color:"var(--text-dim)"}}>Sin validar</span>
+                      <span style={{fontSize:12,color:"var(--text-dim)"}}>Sin validar</span>
                     ):v.errors.length>0?(
-                      <span style={{fontSize:11,color:"#f87171",fontWeight:600}}>✕ Crítico</span>
+                      <span style={{fontSize:12,color:"var(--accent-error)",fontWeight:600}}>✕ Crítico</span>
                     ):(
-                      <span style={{fontSize:11,color:"var(--brand-primary)",fontWeight:600}}>✓ OK</span>
+                      <span style={{fontSize:12,color:"var(--brand-primary)",fontWeight:600}}>✓ OK</span>
                     )}</td>
                   </tr>
                 );
@@ -690,21 +718,21 @@ function GlobalValidationCard({files,period,onSelectFile}){
           <p style={{color:"var(--brand-primary)",textAlign:"center",padding:"14px 0",fontWeight:500,fontSize:12}}>✓ Sin retroactivos</p>
         ):(
           <div>
-            <div style={{background:"rgba(251,146,60,.10)",border:"1px solid #fb923c",borderRadius:8,padding:"9px 14px",marginBottom:10}}>
-              <p style={{margin:0,fontSize:12,color:"#fb923c",fontWeight:700}}>⚠ {mergedRetros.length} {mergedRetros.length===1?"novedad":"novedades"} de períodos anteriores en todos los archivos</p>
+            <div style={{background:"rgba(251,146,60,.10)",border:"1px solid var(--accent-retro)",borderRadius:8,padding:"9px 14px",marginBottom:10}}>
+              <p style={{margin:0,fontSize:12,color:"var(--accent-retro)",fontWeight:700}}><span className="ic ic-aviso" aria-hidden="true"/> {mergedRetros.length} {mergedRetros.length===1?"novedad":"novedades"} de períodos anteriores en todos los archivos</p>
             </div>
             <div style={{maxHeight:320,overflowY:"auto",borderRadius:8,border:"1px solid var(--border)"}}>
-              <table className="preview-table" style={{fontSize:11}}>
+              <table className="preview-table" style={{fontSize:12}}>
                 <thead><tr><th>Archivo</th><th>Fila</th><th>Legajo</th><th>Nombre</th><th>Fecha detectada</th></tr></thead>
                 <tbody>{mergedRetros.map((e,i)=>{
                   const m=e.msg.match(/"([^"]+)"/);
                   return(
                     <tr key={i}>
-                      <td style={{color:"var(--text-dim)",maxWidth:130,overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap",fontFamily:"monospace",fontSize:10}} title={e.file}>{e.file}</td>
+                      <td style={{color:"var(--text-dim)",maxWidth:130,overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap",fontFamily:"monospace",fontSize:12}} title={e.file}>{e.file}</td>
                       <td style={{color:"var(--text-dim)",fontFamily:"monospace"}}>{e.row}</td>
                       <td style={{fontFamily:"monospace",color:"var(--brand-primary)",fontWeight:600}}>{e.leg}</td>
                       <td>{e.nombre||"—"}</td>
-                      <td style={{color:"#fb923c",fontFamily:"monospace",fontWeight:600}}>{m?m[1]:"—"}</td>
+                      <td style={{color:"var(--accent-retro)",fontFamily:"monospace",fontWeight:600}}>{m?m[1]:"—"}</td>
                     </tr>
                   );
                 })}</tbody>
@@ -742,17 +770,17 @@ function ValidationPanel({validation,onDownload,period}){
   },[valid.conceptStats,conceptSearch,conceptSort]);
   const tabs=[
     {id:"resumen",label:"Resumen",badge:null},
-    {id:"errores",label:"Errores",badge:errorCount,color:"#f87171"},
-    {id:"advertencias",label:"Advertencias",badge:warnCount,color:"#fbbf24"},
+    {id:"errores",label:"Errores",badge:errorCount,color:"var(--accent-error)"},
+    {id:"advertencias",label:"Advertencias",badge:warnCount,color:"var(--accent-warning)"},
     {id:"conceptos",label:"Por concepto",badge:valid.conceptStats.length,color:"var(--brand-primary)"},
-    {id:"retroactivos",label:"Retroactivos",badge:retroCount,color:retroCount>0?"#fb923c":"var(--text-muted)"},
+    {id:"retroactivos",label:"Retroactivos",badge:retroCount,color:retroCount>0?"var(--accent-retro)":"var(--text-muted)"},
   ];
   return(
     <div className="card-step fade-in" style={{...S.card,marginBottom:12}}>
       {/* Header */}
       <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:12}}>
         <h2 style={{...S.h2,margin:0}}>⑥ Validación</h2>
-        <button onClick={onDownload} style={{...S.btn,background:"#0f2a40",color:"#60a5fa",border:"1px solid #2563eb",padding:"6px 14px",fontSize:12}}>📥 Descargar .xlsx</button>
+        <button onClick={onDownload} style={{...S.btn,background:"var(--bg-select)",color:"var(--accent-info)",border:"1px solid var(--accent-info)",padding:"6px 14px",fontSize:12}}><span className="ic ic-bajar" aria-hidden="true"/> Descargar .xlsx</button>
       </div>
       {/* Stat pills */}
       <div style={{display:"flex",gap:8,marginBottom:12,flexWrap:"wrap"}}>
@@ -761,8 +789,8 @@ function ValidationPanel({validation,onDownload,period}){
         <StatPill label="Conceptos" value={valid.conceptStats.length}/>
         {valid.importeTotal>0&&<StatPill label="Importe total" value={"$"+valid.importeTotal.toLocaleString("es-AR",{maximumFractionDigits:0})}/>}
         <div style={{display:"flex",alignItems:"center",gap:8,padding:"0 14px",borderRadius:12,
-          background:valid.ok?"rgba(24,183,232,.18)":"rgba(220,38,38,.18)",
-          color:valid.ok?"var(--brand-primary)":"#dc2626",border:`1px solid ${valid.ok?"var(--brand-primary)":"#dc2626"}`}}>
+          background:valid.ok?"rgba(0,172,212,.18)":"rgba(220,38,38,.18)",
+          color:valid.ok?"var(--brand-primary)":"var(--accent-error)",border:`1px solid ${valid.ok?"var(--brand-primary)":"var(--accent-error)"}`}}>
           <span style={{fontWeight:700}}>{valid.ok?"✓":"✕"}</span>
           <span style={{fontSize:12,fontWeight:600}}>{valid.ok?"Listo para exportar":"Errores críticos"}</span>
         </div>
@@ -781,7 +809,7 @@ function ValidationPanel({validation,onDownload,period}){
                 display:"flex",alignItems:"center",gap:5,transition:"all .15s"}}>
               {t.label}
               {t.badge!=null&&t.badge>0&&(
-                <span style={{fontSize:10,padding:"1px 5px",borderRadius:10,fontWeight:700,
+                <span style={{fontSize:12,padding:"1px 5px",borderRadius:10,fontWeight:700,
                   background:active?col+"22":"var(--border)",color:t.color||"var(--text-muted)"}}>
                   {t.badge}
                 </span>
@@ -794,15 +822,15 @@ function ValidationPanel({validation,onDownload,period}){
       {activeTab==="resumen"&&(
         <div>
           <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:8,marginBottom:14}}>
-            <div style={{background:"var(--bg-base)",borderRadius:8,padding:"12px 16px",border:`1px solid ${errorCount>0?"#dc2626":"var(--border)"}`}}>
-              <p style={{fontSize:10,color:"var(--text-dim)",textTransform:"uppercase",letterSpacing:1,margin:"0 0 4px"}}>Errores críticos</p>
-              <p style={{fontSize:26,fontWeight:700,margin:0,color:errorCount>0?"#f87171":"var(--brand-primary)"}}>{errorCount}</p>
-              {vaciosCount>0&&<p style={{fontSize:11,color:"var(--text-muted)",margin:"3px 0 0"}}>Incluye {vaciosCount} legajos vacíos</p>}
+            <div style={{background:"var(--bg-base)",borderRadius:8,padding:"12px 16px",border:`1px solid ${errorCount>0?"var(--accent-error)":"var(--border)"}`}}>
+              <p style={{fontSize:12,color:"var(--text-dim)",margin:"0 0 4px"}}>Errores críticos</p>
+              <p style={{fontSize:26,fontWeight:700,margin:0,color:errorCount>0?"var(--accent-error)":"var(--brand-primary)"}}>{errorCount}</p>
+              {vaciosCount>0&&<p style={{fontSize:12,color:"var(--text-muted)",margin:"3px 0 0"}}>Incluye {vaciosCount} legajos vacíos</p>}
             </div>
-            <div style={{background:"var(--bg-base)",borderRadius:8,padding:"12px 16px",border:`1px solid ${warnCount>0?"#ca8a04":"var(--border)"}`}}>
-              <p style={{fontSize:10,color:"var(--text-dim)",textTransform:"uppercase",letterSpacing:1,margin:"0 0 4px"}}>Advertencias</p>
-              <p style={{fontSize:26,fontWeight:700,margin:0,color:warnCount>0?"#fbbf24":"var(--brand-primary)"}}>{warnCount}</p>
-              {retroCount>0&&<p style={{fontSize:11,color:"#fb923c",margin:"3px 0 0"}}>Incluye {retroCount} retroactivo{retroCount!==1?"s":""}</p>}
+            <div style={{background:"var(--bg-base)",borderRadius:8,padding:"12px 16px",border:`1px solid ${warnCount>0?"var(--accent-warning)":"var(--border)"}`}}>
+              <p style={{fontSize:12,color:"var(--text-dim)",margin:"0 0 4px"}}>Advertencias</p>
+              <p style={{fontSize:26,fontWeight:700,margin:0,color:warnCount>0?"var(--accent-warning)":"var(--brand-primary)"}}>{warnCount}</p>
+              {retroCount>0&&<p style={{fontSize:12,color:"var(--accent-retro)",margin:"3px 0 0"}}>Incluye {retroCount} retroactivo{retroCount!==1?"s":""}</p>}
             </div>
           </div>
           {valid.ok&&!warnCount?(
@@ -812,20 +840,20 @@ function ValidationPanel({validation,onDownload,period}){
             </div>
           ):(
             <div>
-              <IssueBlock label="Legajo no figura en nómina" color="#f87171" bg={errBg} isErr={true} count={(issues.noEnNomina||[]).length}>
+              <IssueBlock label="Legajo no figura en nómina" color="var(--accent-error)" bg={errBg} isErr={true} count={(issues.noEnNomina||[]).length}>
                 <FlatList items={issues.noEnNomina||[]} bg={errBg} isErr={true}/>
               </IssueBlock>
-              <IssueBlock label="Legajo + Concepto duplicado" color="#f87171" bg={errBg} isErr={true} count={(issues.duplicados||[]).length}>
+              <IssueBlock label="Legajo + Concepto duplicado" color="var(--accent-error)" bg={errBg} isErr={true} count={(issues.duplicados||[]).length}>
                 <GroupedList groups={duplicadosGroups} bg={errBg} isErr={true} groupLabel="Concepto"/>
               </IssueBlock>
-              <IssueBlock label="Legajos vacíos" color="#f87171" bg={errBg} isErr={true} count={vaciosCount}>
+              <IssueBlock label="Legajos vacíos" color="var(--accent-error)" bg={errBg} isErr={true} count={vaciosCount}>
                 <FlatList items={issues.vacios||[]} bg={errBg} isErr={true}/>
               </IssueBlock>
               {retroCount>0&&(
-                <div style={{background:"rgba(251,146,60,.10)",border:"1px solid #fb923c",borderRadius:8,padding:"10px 14px",marginTop:8}}>
-                  <p style={{margin:0,fontSize:12,color:"#fb923c",fontWeight:600,cursor:"pointer"}}
+                <div style={{background:"rgba(251,146,60,.10)",border:"1px solid var(--accent-retro)",borderRadius:8,padding:"10px 14px",marginTop:8}}>
+                  <p style={{margin:0,fontSize:12,color:"var(--accent-retro)",fontWeight:600,cursor:"pointer"}}
                     onClick={()=>setActiveTab("retroactivos")}>
-                    ⚠ {retroCount} retroactivo{retroCount!==1?"s":""} detectados — ver pestaña Retroactivos →
+                    <span className="ic ic-aviso" aria-hidden="true"/> {retroCount} retroactivo{retroCount!==1?"s":""} detectados — ver pestaña Retroactivos →
                   </p>
                 </div>
               )}
@@ -837,22 +865,22 @@ function ValidationPanel({validation,onDownload,period}){
       {activeTab==="errores"&&(
         <div>
           {!errorCount&&<p style={{color:"var(--brand-primary)",textAlign:"center",padding:"20px 0",fontWeight:500}}>✓ Sin errores críticos</p>}
-          <IssueBlock label="Legajo no figura en nómina" color="#f87171" bg={errBg} isErr={true} count={(issues.noEnNomina||[]).length}>
+          <IssueBlock label="Legajo no figura en nómina" color="var(--accent-error)" bg={errBg} isErr={true} count={(issues.noEnNomina||[]).length}>
             <FlatList items={issues.noEnNomina||[]} bg={errBg} isErr={true}/>
           </IssueBlock>
-          <IssueBlock label="Legajo + Concepto duplicado" color="#f87171" bg={errBg} isErr={true} count={(issues.duplicados||[]).length}>
+          <IssueBlock label="Legajo + Concepto duplicado" color="var(--accent-error)" bg={errBg} isErr={true} count={(issues.duplicados||[]).length}>
             <GroupedList groups={duplicadosGroups} bg={errBg} isErr={true} groupLabel="Concepto"/>
           </IssueBlock>
-          <IssueBlock label="Legajo alfanumérico (no numérico puro)" color="#f87171" bg={errBg} isErr={true} count={(issues.legajoAlfanumerico||[]).length}>
+          <IssueBlock label="Legajo alfanumérico (no numérico puro)" color="var(--accent-error)" bg={errBg} isErr={true} count={(issues.legajoAlfanumerico||[]).length}>
             <FlatList items={issues.legajoAlfanumerico||[]} bg={errBg} isErr={true}/>
           </IssueBlock>
-          <IssueBlock label="Valor no numérico" color="#f87171" bg={errBg} isErr={true} count={(issues.valorNoNumerico||[]).length}>
+          <IssueBlock label="Valor no numérico" color="var(--accent-error)" bg={errBg} isErr={true} count={(issues.valorNoNumerico||[]).length}>
             <FlatList items={issues.valorNoNumerico||[]} bg={errBg} isErr={true}/>
           </IssueBlock>
-          <IssueBlock label="Legajos vacíos" color="#f87171" bg={errBg} isErr={true} count={vaciosCount}>
+          <IssueBlock label="Legajos vacíos" color="var(--accent-error)" bg={errBg} isErr={true} count={vaciosCount}>
             <FlatList items={issues.vacios||[]} bg={errBg} isErr={true}/>
           </IssueBlock>
-          <IssueBlock label="Legajo dado de baja" color="#f87171" bg={errBg} isErr={true} count={(issues.legajoDadoDeBaja||[]).length}>
+          <IssueBlock label="Legajo dado de baja" color="var(--accent-error)" bg={errBg} isErr={true} count={(issues.legajoDadoDeBaja||[]).length}>
             <FlatList items={issues.legajoDadoDeBaja||[]} bg={errBg} isErr={true}/>
           </IssueBlock>
         </div>
@@ -861,13 +889,13 @@ function ValidationPanel({validation,onDownload,period}){
       {activeTab==="advertencias"&&(
         <div>
           {!warnCount&&<p style={{color:"var(--brand-primary)",textAlign:"center",padding:"20px 0",fontWeight:500}}>✓ Sin advertencias</p>}
-          <IssueBlock label="Concepto no está en el mapa del cliente" color="#fbbf24" bg={warnBg} isErr={false} count={(issues.conceptoNoEnMapa||[]).length}>
+          <IssueBlock label="Concepto no está en el mapa del cliente" color="var(--accent-warning)" bg={warnBg} isErr={false} count={(issues.conceptoNoEnMapa||[]).length}>
             <GroupedList groups={conMapaGroups} bg={warnBg} isErr={false} groupLabel="Concepto"/>
           </IssueBlock>
-          <IssueBlock label="Tipo de valor inconsistente (cantidad/monto)" color="#fbbf24" bg={warnBg} isErr={false} count={(issues.tipoValorInvalido||[]).length}>
+          <IssueBlock label="Tipo de valor inconsistente (cantidad/monto)" color="var(--accent-warning)" bg={warnBg} isErr={false} count={(issues.tipoValorInvalido||[]).length}>
             <FlatList items={issues.tipoValorInvalido||[]} bg={warnBg} isErr={false}/>
           </IssueBlock>
-          <IssueBlock label="Valores > $1.000.000" color="#fbbf24" bg={warnBg} isErr={false} count={(issues.valoresAltos||[]).length}>
+          <IssueBlock label="Valores > $1.000.000" color="var(--accent-warning)" bg={warnBg} isErr={false} count={(issues.valoresAltos||[]).length}>
             <FlatList items={issues.valoresAltos||[]} bg={warnBg} isErr={false}/>
           </IssueBlock>
         </div>
@@ -902,7 +930,7 @@ function ValidationPanel({validation,onDownload,period}){
                     value={conceptSearch} onChange={e=>setConceptSearch(e.target.value)}
                     style={{flex:1,background:"var(--bg-select)",border:"1px solid var(--border-strong)",
                       color:"var(--text)",borderRadius:8,padding:"7px 12px",fontSize:12,outline:"none",fontFamily:"inherit"}}/>
-                  <span style={{fontSize:11,color:"var(--text-dim)",flexShrink:0,whiteSpace:"nowrap"}}>
+                  <span style={{fontSize:12,color:"var(--text-dim)",flexShrink:0,whiteSpace:"nowrap"}}>
                     {filteredConcepts.length} de {valid.conceptStats.length}
                   </span>
                 </div>
@@ -932,7 +960,7 @@ function ValidationPanel({validation,onDownload,period}){
                     </tbody>
                   </table>
                 </div>
-                <p style={{fontSize:10,color:"var(--text-dim)",marginTop:5}}>Hacé click en los encabezados para ordenar</p>
+                <p style={{fontSize:12,color:"var(--text-dim)",marginTop:5}}>Hacé click en los encabezados para ordenar</p>
               </div>
             )
           )}
@@ -961,11 +989,11 @@ function ValidationPanel({validation,onDownload,period}){
                         return(
                           <React.Fragment key={ms.key}>
                             <tr onClick={()=>setExpandedMonth(isOpen?null:ms.key)}
-                              style={{cursor:"pointer",background:isOpen?"rgba(24,183,232,.06)":"undefined"}}>
-                              <td style={{color:"var(--text-dim)",fontSize:10,textAlign:"center"}}>{isOpen?"▾":"▸"}</td>
+                              style={{cursor:"pointer",background:isOpen?"rgba(0,172,212,.06)":"undefined"}}>
+                              <td style={{color:"var(--text-dim)",fontSize:12,textAlign:"center"}}>{isOpen?"▾":"▸"}</td>
                               <td style={{fontWeight:600,color:isCurrent?"var(--brand-primary)":"var(--text-bright)"}}>
                                 {ms.label}
-                                {isCurrent&&<span style={{fontSize:10,marginLeft:6,color:"var(--brand-primary)",opacity:.7}}>← período</span>}
+                                {isCurrent&&<span style={{fontSize:12,marginLeft:6,color:"var(--brand-primary)",opacity:.7}}>← período</span>}
                               </td>
                               <td style={{textAlign:"right",fontWeight:700,color:"var(--text-bright)"}}>{ms.count}</td>
                               <td style={{textAlign:"right",color:"var(--text-muted)"}}>{ms.days.length}</td>
@@ -974,12 +1002,12 @@ function ValidationPanel({validation,onDownload,period}){
                             {isOpen&&ms.days.map(day=>(
                               <tr key={day.key} style={{background:"rgba(0,0,0,.12)"}}>
                                 <td></td>
-                                <td style={{paddingLeft:22,fontSize:11,color:"var(--text-muted)",fontFamily:"monospace"}}>
+                                <td style={{paddingLeft:22,fontSize:12,color:"var(--text-muted)",fontFamily:"monospace"}}>
                                   {String(day.d).padStart(2,"0")}/{String(day.m).padStart(2,"0")}/{day.y}
                                 </td>
-                                <td style={{textAlign:"right",fontSize:11,color:"var(--text-muted)"}}>{day.count}</td>
-                                <td style={{textAlign:"right",fontSize:11,color:"var(--text-dim)"}}>{day.concepts.length} conc.</td>
-                                <td style={{textAlign:"right",fontSize:11,fontFamily:"monospace",color:"var(--text-muted)"}}>{day.sum>0?"$"+day.sum.toLocaleString("es-AR",{maximumFractionDigits:0}):"—"}</td>
+                                <td style={{textAlign:"right",fontSize:12,color:"var(--text-muted)"}}>{day.count}</td>
+                                <td style={{textAlign:"right",fontSize:12,color:"var(--text-dim)"}}>{day.concepts.length} conc.</td>
+                                <td style={{textAlign:"right",fontSize:12,fontFamily:"monospace",color:"var(--text-muted)"}}>{day.sum>0?"$"+day.sum.toLocaleString("es-AR",{maximumFractionDigits:0}):"—"}</td>
                               </tr>
                             ))}
                           </React.Fragment>
@@ -987,7 +1015,7 @@ function ValidationPanel({validation,onDownload,period}){
                       })}
                       <tr style={{background:"var(--bg-select)",borderTop:"2px solid var(--border-strong)"}}>
                         <td></td>
-                        <td style={{fontWeight:700,color:"var(--text-bright)",textTransform:"uppercase",fontSize:11,letterSpacing:1}}>Total</td>
+                        <td style={{fontWeight:700,color:"var(--text-bright)",fontSize:12}}>Total</td>
                         <td style={{textAlign:"right",fontWeight:700,color:"var(--brand-primary)"}}>{valid.monthStats.reduce((s,m)=>s+m.count,0)}</td>
                         <td></td>
                         <td style={{textAlign:"right",fontFamily:"monospace",fontWeight:700,color:"var(--brand-primary)"}}>{"$"+valid.monthStats.reduce((s,m)=>s+m.sum,0).toLocaleString("es-AR",{maximumFractionDigits:0})}</td>
@@ -995,7 +1023,7 @@ function ValidationPanel({validation,onDownload,period}){
                     </tbody>
                   </table>
                 </div>
-                <p style={{fontSize:10,color:"var(--text-dim)",marginTop:5}}>Hacé click en una fila de mes para ver el desglose por día</p>
+                <p style={{fontSize:12,color:"var(--text-dim)",marginTop:5}}>Hacé click en una fila de mes para ver el desglose por día</p>
               </div>
             )
           )}
@@ -1013,15 +1041,15 @@ function ValidationPanel({validation,onDownload,period}){
                   <div style={{display:"flex",gap:6,marginBottom:10,flexWrap:"wrap"}}>
                     <button onClick={()=>setExpandedMonth(null)}
                       style={{padding:"4px 12px",borderRadius:6,border:`1px solid ${!expandedMonth?"var(--brand-primary)":"var(--border)"}`,
-                        background:!expandedMonth?"rgba(24,183,232,.10)":"transparent",cursor:"pointer",fontFamily:"inherit",
-                        fontSize:11,color:!expandedMonth?"var(--brand-primary)":"var(--text-muted)"}}>
+                        background:!expandedMonth?"rgba(0,172,212,.10)":"transparent",cursor:"pointer",fontFamily:"inherit",
+                        fontSize:12,color:!expandedMonth?"var(--brand-primary)":"var(--text-muted)"}}>
                       Todos
                     </button>
                     {valid.monthStats.map(ms=>(
                       <button key={ms.key} onClick={()=>setExpandedMonth(ms.key===expandedMonth?null:ms.key)}
                         style={{padding:"4px 12px",borderRadius:6,border:`1px solid ${expandedMonth===ms.key?"var(--brand-primary)":"var(--border)"}`,
-                          background:expandedMonth===ms.key?"rgba(24,183,232,.10)":"transparent",cursor:"pointer",fontFamily:"inherit",
-                          fontSize:11,color:expandedMonth===ms.key?"var(--brand-primary)":"var(--text-muted)"}}>
+                          background:expandedMonth===ms.key?"rgba(0,172,212,.10)":"transparent",cursor:"pointer",fontFamily:"inherit",
+                          fontSize:12,color:expandedMonth===ms.key?"var(--brand-primary)":"var(--text-muted)"}}>
                         {ms.label} <span style={{opacity:.7}}>({ms.count})</span>
                       </button>
                     ))}
@@ -1045,8 +1073,8 @@ function ValidationPanel({validation,onDownload,period}){
                         return(
                           <React.Fragment key={day.key}>
                             <tr onClick={()=>setExpandedDay(isOpen?null:day.key)}
-                              style={{cursor:"pointer",background:isOpen?"rgba(24,183,232,.06)":undefined}}>
-                              <td style={{color:"var(--text-dim)",fontSize:10,textAlign:"center"}}>{isOpen?"▾":"▸"}</td>
+                              style={{cursor:"pointer",background:isOpen?"rgba(0,172,212,.06)":undefined}}>
+                              <td style={{color:"var(--text-dim)",fontSize:12,textAlign:"center"}}>{isOpen?"▾":"▸"}</td>
                               <td style={{fontFamily:"monospace",fontWeight:600,color:"var(--text-bright)"}}>
                                 {String(day.d).padStart(2,"0")}/{String(day.m).padStart(2,"0")}/{day.y}
                               </td>
@@ -1058,12 +1086,12 @@ function ValidationPanel({validation,onDownload,period}){
                               <tr key={ci} style={{background:"rgba(0,0,0,.12)"}}>
                                 <td></td>
                                 <td style={{paddingLeft:22}}>
-                                  <span style={{fontFamily:"monospace",fontSize:11,color:"var(--brand-primary)",fontWeight:700,marginRight:6}}>{c.code}</span>
-                                  <span style={{fontSize:11,color:"var(--text-muted)"}}>{c.nombre}</span>
+                                  <span style={{fontFamily:"monospace",fontSize:12,color:"var(--brand-primary)",fontWeight:700,marginRight:6}}>{c.code}</span>
+                                  <span style={{fontSize:12,color:"var(--text-muted)"}}>{c.nombre}</span>
                                 </td>
-                                <td style={{textAlign:"right",fontSize:11,color:"var(--text-muted)"}}>{c.count}</td>
+                                <td style={{textAlign:"right",fontSize:12,color:"var(--text-muted)"}}>{c.count}</td>
                                 <td></td>
-                                <td style={{textAlign:"right",fontSize:11,fontFamily:"monospace",color:"var(--text-muted)"}}>{c.sum>0?"$"+c.sum.toLocaleString("es-AR",{maximumFractionDigits:0}):"—"}</td>
+                                <td style={{textAlign:"right",fontSize:12,fontFamily:"monospace",color:"var(--text-muted)"}}>{c.sum>0?"$"+c.sum.toLocaleString("es-AR",{maximumFractionDigits:0}):"—"}</td>
                               </tr>
                             ))}
                           </React.Fragment>
@@ -1072,7 +1100,7 @@ function ValidationPanel({validation,onDownload,period}){
                     </tbody>
                   </table>
                 </div>
-                <p style={{fontSize:10,color:"var(--text-dim)",marginTop:5}}>Hacé click en una fecha para ver los conceptos de ese día</p>
+                <p style={{fontSize:12,color:"var(--text-dim)",marginTop:5}}>Hacé click en una fecha para ver los conceptos de ese día</p>
               </div>
             )
           )}
@@ -1088,11 +1116,11 @@ function ValidationPanel({validation,onDownload,period}){
             </div>
           ):(
             <div>
-              <div style={{background:"rgba(251,146,60,.10)",border:"1px solid #fb923c",borderRadius:8,padding:"12px 16px",marginBottom:12}}>
-                <p style={{margin:0,fontSize:13,color:"#fb923c",fontWeight:700}}>
-                  ⚠ {retroCount} {retroCount===1?"novedad corresponde":"novedades corresponden"} a un período distinto de {MONTHS_ES[period.month-1]} {period.year}
+              <div style={{background:"rgba(251,146,60,.10)",border:"1px solid var(--accent-retro)",borderRadius:8,padding:"12px 16px",marginBottom:12}}>
+                <p style={{margin:0,fontSize:13,color:"var(--accent-retro)",fontWeight:700}}>
+                  <span className="ic ic-aviso" aria-hidden="true"/> {retroCount} {retroCount===1?"novedad corresponde":"novedades corresponden"} a un período distinto de {MONTHS_ES[period.month-1]} {period.year}
                 </p>
-                <p style={{margin:"4px 0 0",fontSize:11,color:"var(--text-muted)"}}>Estas novedades requieren tratamiento especial como retroactivos antes de importar.</p>
+                <p style={{margin:"4px 0 0",fontSize:12,color:"var(--text-muted)"}}>Estas novedades requieren tratamiento especial como retroactivos antes de importar.</p>
               </div>
               <div style={{maxHeight:320,overflowY:"auto",borderRadius:8,border:"1px solid var(--border)"}}>
                 <table className="preview-table" style={{fontSize:12}}>
@@ -1105,7 +1133,7 @@ function ValidationPanel({validation,onDownload,period}){
                           <td style={{color:"var(--text-dim)",fontFamily:"monospace"}}>{e.row}</td>
                           <td style={{fontFamily:"monospace",color:"var(--brand-primary)",fontWeight:600}}>{e.leg}</td>
                           <td>{e.nombre||"—"}</td>
-                          <td style={{color:"#fb923c",fontFamily:"monospace",fontWeight:600}}>{m?m[1]:"—"}</td>
+                          <td style={{color:"var(--accent-retro)",fontFamily:"monospace",fontWeight:600}}>{m?m[1]:"—"}</td>
                         </tr>
                       );
                     })}
@@ -1126,11 +1154,11 @@ function ErpSelector({value,onChange}){
       {Object.entries(SOURCE_ERPS).map(([k,erp])=>(
         <button key={k} onClick={()=>onChange(k)}
           style={{padding:"16px 12px",borderRadius:10,border:`2px solid ${value===k?"var(--brand-primary)":"var(--border)"}`,
-            background:value===k?"rgba(24,183,232,.12)":"var(--bg-base)",cursor:"pointer",textAlign:"center",
-            transition:"all .2s",boxShadow:value===k?"0 0 0 3px rgba(24,183,232,.18)":"none"}}>
+            background:value===k?"rgba(0,172,212,.12)":"var(--bg-base)",cursor:"pointer",textAlign:"center",
+            transition:"all .2s",boxShadow:value===k?"0 0 0 3px rgba(0,172,212,.18)":"none"}}>
           <div style={{minHeight:44,display:"flex",alignItems:"center",justifyContent:"center"}}>{renderErpIcon(k)}</div>
           <div style={{color:value===k?"var(--brand-primary)":"var(--text)",fontWeight:700,fontSize:13,marginTop:8}}>{erp.label}</div>
-          <div style={{color:"var(--text-dim)",fontSize:11,marginTop:2}}>{erp.desc}</div>
+          <div style={{color:"var(--text-dim)",fontSize:12,marginTop:2}}>{erp.desc}</div>
         </button>
       ))}
     </div>
@@ -1144,11 +1172,11 @@ function DataPreview({data,headerRow,maxRows=8,detected={}}){
   const rows=data.slice(headerRow+1,headerRow+1+maxRows);
   const detectedIdxs=new Set(Object.values(detected).map(d=>d.idx));
   return(
-    <div style={{maxHeight:280,overflow:"auto",borderRadius:8,border:"1px solid #334155"}}>
+    <div style={{maxHeight:280,overflow:"auto",borderRadius:8,border:"1px solid var(--border)"}}>
       <table className="preview-table">
         <thead>
           <tr>{headers.map((h,i)=>(
-            <th key={i} style={detectedIdxs.has(i)?{background:"rgba(24,183,232,.18)",color:"var(--brand-primary)"}:{}}>
+            <th key={i} style={detectedIdxs.has(i)?{background:"rgba(0,172,212,.18)",color:"var(--brand-primary)"}:{}}>
               {String(h||`Col ${i+1}`).trim()}
               {detectedIdxs.has(i)&&<span className="detected-tag">✓</span>}
             </th>
@@ -1167,13 +1195,13 @@ function DataPreview({data,headerRow,maxRows=8,detected={}}){
 /* Analysis panel showing what was detected */
 function AnalysisPanel({analysis,detected}){
   if(!analysis)return null;
-  const confColor={high:"var(--brand-primary)",medium:"#eab308",low:"#ef4444"};
+  const confColor={high:"var(--brand-primary)",medium:"var(--accent-warning)",low:"var(--accent-error)"};
   const confLabel={high:"Alta",medium:"Media",low:"Baja"};
   return(
-    <div className="fade-in" style={{background:"var(--bg-card)",borderRadius:12,border:"1px solid #334155",padding:16,marginTop:12}}>
+    <div className="fade-in" style={{background:"var(--bg-card)",borderRadius:12,border:"1px solid var(--border)",padding:16,marginTop:12}}>
       <div style={{display:"flex",alignItems:"center",gap:12,marginBottom:12,flexWrap:"wrap"}}>
-        <span style={{fontSize:11,color:"var(--text-muted)",textTransform:"uppercase",letterSpacing:1,fontWeight:600}}>Análisis del archivo</span>
-        <span style={{fontSize:11,padding:"2px 8px",borderRadius:4,background:confColor[analysis.confidence]+"22",color:confColor[analysis.confidence],fontWeight:600}}>
+        <span style={{fontSize:12,color:"var(--text-muted)",fontWeight:600}}>Análisis del archivo</span>
+        <span style={{fontSize:12,padding:"2px 8px",borderRadius:4,background:confColor[analysis.confidence]+"22",color:confColor[analysis.confidence],fontWeight:600}}>
           Confianza: {confLabel[analysis.confidence]}
         </span>
         <span style={{fontSize:12,color:"var(--text-muted)"}}>{analysis.rowCount} filas · {analysis.columnCount} columnas</span>
@@ -1181,16 +1209,16 @@ function AnalysisPanel({analysis,detected}){
       {analysis.notes.length>0&&(
         <div style={{marginBottom:12}}>
           {analysis.notes.map((n,i)=>(
-            <div key={i} style={{fontSize:12,color:"var(--text-muted)",padding:"2px 0"}}>💡 {n}</div>
+            <div key={i} style={{fontSize:12,color:"var(--text-muted)",padding:"2px 0"}}><span className="ic ic-idea" aria-hidden="true"/> {n}</div>
           ))}
         </div>
       )}
       {Object.keys(detected).length>0&&(
         <div>
-          <div style={{fontSize:11,color:"var(--text-dim)",textTransform:"uppercase",letterSpacing:1,fontWeight:600,marginBottom:8}}>Columnas detectadas</div>
+          <div style={{fontSize:12,color:"var(--text-dim)",fontWeight:600,marginBottom:8}}>Columnas detectadas</div>
           <div style={{display:"flex",gap:8,flexWrap:"wrap"}}>
             {Object.entries(detected).map(([field,d])=>(
-              <span key={field} style={{fontSize:11,padding:"4px 10px",borderRadius:6,background:"rgba(24,183,232,.18)",color:"var(--brand-primary)",fontWeight:500}}>
+              <span key={field} style={{fontSize:12,padding:"4px 10px",borderRadius:6,background:"rgba(0,172,212,.18)",color:"var(--brand-primary)",fontWeight:500}}>
                 {field}: "{d.label}"
               </span>
             ))}
@@ -1209,15 +1237,15 @@ function AnalysisPanel({analysis,detected}){
 /* ─── Styles — nivel de módulo (item #9) ─── */
 const S={
   card:{background:"var(--bg-card)",borderRadius:14,border:"1px solid var(--border)",padding:22,boxShadow:"0 2px 8px rgba(0,0,0,.18)"},
-  h2:{fontSize:10,fontWeight:700,color:"var(--text-muted)",textTransform:"uppercase",letterSpacing:2.5,marginBottom:18,display:"flex",alignItems:"center",gap:8},
+  h2:{fontSize:12,fontWeight:700,color:"var(--text-muted)",marginBottom:18,display:"flex",alignItems:"center",gap:8},
   select:{width:"100%",background:"var(--bg-select)",border:"1px solid var(--border-strong)",color:"var(--text)",borderRadius:8,padding:"9px 12px",fontSize:13,outline:"none",fontFamily:"inherit"},
   btn:{padding:"10px 20px",borderRadius:8,border:"none",cursor:"pointer",fontWeight:600,fontSize:13,transition:"all .18s",fontFamily:"inherit"},
   btnPrimary:{background:"var(--brand-primary)",color:"var(--brand-on-primary)"},
-  btnSuccess:{background:"var(--brand-secondary)",color:"#fff"},
+  btnSuccess:{background:"var(--brand-secondary)",color:"var(--brand-on-primary)"},
   btnSecondary:{background:"var(--bg-select)",color:"var(--text)"},
-  tabActive:{padding:"13px 22px",fontSize:13,fontWeight:700,color:"var(--brand-primary)",background:"rgba(24,183,232,.07)",border:"none",borderBottom:"3px solid var(--brand-primary)",cursor:"pointer",fontFamily:"inherit",letterSpacing:.2},
+  tabActive:{padding:"13px 22px",fontSize:13,fontWeight:700,color:"var(--brand-primary)",background:"rgba(0,172,212,.07)",border:"none",borderBottom:"3px solid var(--brand-primary)",cursor:"pointer",fontFamily:"inherit",},
   tabInactive:{padding:"13px 22px",fontSize:13,fontWeight:500,color:"var(--text-muted)",background:"none",border:"none",borderBottom:"3px solid transparent",cursor:"pointer",fontFamily:"inherit"},
-  pill:(color,bg,border)=>({display:"inline-flex",alignItems:"center",gap:4,fontSize:11,padding:"3px 9px",borderRadius:5,background:bg,color,border:`1px solid ${border}`,fontWeight:700}),
+  pill:(color,bg,border)=>({display:"inline-flex",alignItems:"center",gap:4,fontSize:12,padding:"3px 9px",borderRadius:5,background:bg,color,border:`1px solid ${border}`,fontWeight:700}),
 };
 
 function App(){
@@ -1908,7 +1936,7 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
       {/* Header */}
       <div style={{background:"var(--bg-card)",borderBottom:"1px solid var(--border)",padding:"14px 24px",display:"flex",alignItems:"center",gap:16,position:"sticky",top:0,zIndex:10}}>
         {/* Isotipo + wordmark H&A oficial */}
-        <img src="Logo Solo - CONSULTORA.png" alt="Hidalgo & Asociados"
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgLTggMjQ1NSAyNDU1Ij48cGF0aCBkPSJNMTIyNyAtOCBMMTIyNyAtOCBDNTQ5IC04IDAgNTQxIDAgMTIxOSBDMCAxODk3IDU0OSAyNDQ3IDEyMjcgMjQ0NyBDMTkwNSAyNDQ3IDI0NTUgMTg5NyAyNDU1IDEyMTkgQzI0NTUgNTQxIDE5MDUgLTggMTIyNyAtOCBaIiBmaWxsPSIjMDBBQ0Q0Ii8+PHBhdGggZD0iTTg3MCAxNTg0IEw4NzAgMTU4NCBMNzA0IDE1ODQgTDczNyAxMjU4IEw1NDUgMTI1OCBMNTExIDE1ODQgTDM0NiAxNTg0IEw0MjUgODI1IEw1OTAgODI1IEw1NTkgMTEyMSBMNzUyIDExMjEgTDc4MyA4MjUgTDk0OSA4MjUgTDg3MCAxNTg0IFoiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNMTIxMiAxMDA3IEwxMjEyIDEwMDcgQzEyMTggOTU2IDEyNDcgOTI5IDEzMDIgOTI5IEMxMzQ3IDkyOSAxMzY4IDk0NCAxMzY4IDk3NiBDMTM2OCA5ODAgMTM2OCA5OTUgMTM2NyAxMDAyIEMxMzU5IDEwNDUgMTMzNCAxMDUzIDEyNzAgMTA3OCBMMTIwMCAxMTAzIEwxMjEyIDEwMDcgWiBNMTk3NiA4MTUgTDE5NzYgODE1IEwxNzkzIDgxNSBMMTY3MiAxMTQyIEwxMzQ4IDEyMzMgQzEyNDEgMTI2NSAxMjMxIDEyODggMTIyNSAxMzUzIEwxMjI0IDEzOTIgTDEzNDIgMTM1OCBMMTM0MCAxMzc3IEMxMzMzIDE0NDYgMTI5OCAxNDY2IDEyMjcgMTQ2NiBDMTE1NCAxNDY2IDExMjggMTQ0MCAxMTMxIDEzNzMgTDExMzIgMTM1MyBDMTE0MCAxMjYwIDExNTggMTIzNSAxMjc5IDExOTYgQzE0NDEgMTE0MiAxNTI2IDExMzAgMTUyNiA5NjggQzE1MjYgODQ4IDE0MTggODE1IDEzMDYgODE1IEMxMTcxIDgxNSAxMDY3IDg2NCAxMDU0IDEwMDMgTDEwMzUgMTE3MyBDOTc2IDEyMTkgOTU4IDEyOTkgOTU4IDE0MDQgQzk1OCAxNTQwIDEwNDggMTU5NCAxMjI0IDE1OTQgQzEzNzEgMTU5NCAxNDg0IDE1MzUgMTQ5OCAxMzk5IEwxNTA3IDEzMTggQzE1NTcgMTMwMiAxNTk4IDEyODcgMTYyNiAxMjY3IEwxNTEyIDE1NzQgTDE2ODMgMTU3NCBMMTg2MyAxMDI3IEwxODY4IDEwMjcgTDE5MzMgMTU3NCBMMjA5OSAxNTc0IEwxOTc2IDgxNSBaIiBmaWxsPSIjZmZmIi8+PC9zdmc+Cg==" alt="Hidalgo & Asociados"
           style={{width:44,height:44,objectFit:"contain",flexShrink:0}}
           onError={e=>{
             const f=document.createElement("div");
@@ -1917,18 +1945,18 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
           }}/>
         <div style={{display:"flex",flexDirection:"column",lineHeight:1.15}}>
           <span className="ha-wordmark" style={{fontSize:18}}>Hidalgo & Asociados</span>
-          <h1 style={{fontWeight:700,fontSize:14,color:"var(--text-bright)",margin:0,letterSpacing:.3}}>Gestor de Novedades · Payroll</h1>
+          <h1 style={{fontWeight:700,fontSize:14,color:"var(--text-bright)",margin:0}}>Gestor de Novedades · Payroll</h1>
         </div>
         <div style={{marginLeft:"auto",display:"flex",alignItems:"center",gap:14,flexWrap:"wrap"}}>
           {/* Integra con: logos Axton + Meta4 (sobre chip blanco para legibilidad en ambos temas) */}
           <div style={{display:"flex",alignItems:"center",gap:8,paddingRight:14,borderRight:"1px solid var(--border)"}}>
-            <span style={{fontSize:10,color:"var(--text-dim)",textTransform:"uppercase",letterSpacing:1,fontWeight:600}}>Integra con</span>
+            <span style={{fontSize:12,color:"var(--text-dim)",fontWeight:600}}>Integra con</span>
             <span className="vendor-chip" title="Axton IT"><img src="Axton_LOGO_ColorAzul-1-1536x293.png" alt="Axton IT" className="vendor-logo" style={{height:16}}/></span>
             <span className="vendor-chip" title="Meta 4"><img src="meta4_logo_orh.png" alt="Meta 4" className="vendor-logo" style={{height:16}}/></span>
           </div>
           <div style={{fontSize:12,padding:"6px 12px",borderRadius:8,border:`1px solid ${nomina.length>0?"var(--brand-primary)":"var(--accent-warning)"}`,
-            background:nomina.length>0?"rgba(24,183,232,.14)":"rgba(251,191,36,.14)",color:nomina.length>0?"var(--brand-primary)":"var(--accent-warning)"}}>
-            {nomina.length>0?`✓ Nómina: ${nomina.length} emp.`:"⚠ Sin nómina activa"}
+            background:nomina.length>0?"rgba(0,172,212,.14)":"rgba(251,191,36,.14)",color:nomina.length>0?"var(--brand-primary)":"var(--accent-warning)"}}>
+            {nomina.length>0?`✓ Nómina: ${nomina.length} emp.`:<><span className="ic ic-aviso" aria-hidden="true"/> Sin nómina activa</>}
           </div>
           <div style={{fontSize:12,padding:"6px 12px",borderRadius:8,border:`1px solid ${axtonMap?"var(--brand-secondary)":"var(--border)"}`,
             background:axtonMap?"rgba(30,58,95,.14)":"transparent",color:axtonMap?"var(--brand-secondary)":"var(--text-dim)"}}>
@@ -1936,15 +1964,15 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
           </div>
           <button className="theme-toggle" onClick={()=>setTheme(t=>t==="dark"?"light":"dark")}
             title={theme==="dark"?"Cambiar a modo claro":"Cambiar a modo oscuro"}>
-            {theme==="dark"?"☀ Claro":"🌙 Oscuro"}
+            {theme==="dark"?<><span className="ic ic-sol" aria-hidden="true"/> Claro</>:<><span className="ic ic-luna" aria-hidden="true"/> Oscuro</>}
           </button>
         </div>
       </div>
 
       {/* Tab Bar */}
       <div style={{display:"flex",background:"var(--bg-card)",borderBottom:"1px solid var(--border)",paddingLeft:24}}>
-        {[["procesar","📋 Procesar"],["clientes","🏢 Clientes"],["nomina","👥 Nómina"],["historial","📜 Historial"]].map(([id,label])=>(
-          <button key={id} className="tab-btn" onClick={()=>setTab(id)} style={tab===id?S.tabActive:S.tabInactive}>{label}</button>
+        {[["procesar","Procesar","lista"],["clientes","Clientes","empresa"],["nomina","Nómina","personas"],["historial","Historial","reloj"]].map(([id,label,ico])=>(
+          <button key={id} className="tab-btn" onClick={()=>setTab(id)} style={tab===id?S.tabActive:S.tabInactive}><span className={"ic ic-"+ico} aria-hidden="true"/> {label}</button>
         ))}
       </div>
 
@@ -1969,7 +1997,7 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                       display:"flex",alignItems:"center",gap:6}}>
                     {lbl}
                     {id==="revisar"&&files.length>0&&(
-                      <span style={{fontSize:10,background:"rgba(24,183,232,.15)",color:"var(--brand-primary)",borderRadius:10,padding:"1px 7px"}}>{files.length}</span>
+                      <span style={{fontSize:12,background:"var(--brand-primary)",color:"var(--brand-on-primary)",borderRadius:10,padding:"1px 7px"}}>{files.length}</span>
                     )}
                   </button>
                 );
@@ -1982,7 +2010,7 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
 
             {/* Aviso de privacidad obligatorio (H&A brand skill v2.0 — §5.7) */}
             <div className="privacy-notice">
-              <strong>⚠ Aviso de privacidad:</strong> Por seguridad, no subas información personal real de empleados o clientes a esta herramienta. Usá datos de prueba o anonimizados.
+              <strong><span className="ic ic-aviso" aria-hidden="true"/> Aviso de privacidad:</strong> Por seguridad, no subas información personal real de empleados o clientes a esta herramienta. Usá datos de prueba o anonimizados.
             </div>
 
             {/* Step indicators */}
@@ -1994,9 +2022,9 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                     <span style={{display:"flex",alignItems:"center",gap:7,flexShrink:0}}>
                       <span className={"step-circle"+(active?" step-circle-active":"")}
                         style={{width:28,height:28,borderRadius:"50%",display:"flex",alignItems:"center",justifyContent:"center",
-                          fontWeight:700,fontSize:11,flexShrink:0,
+                          fontWeight:700,fontSize:12,flexShrink:0,
                           background:done?"var(--brand-secondary)":active?"var(--brand-primary)":"var(--border)",
-                          color:done||active?"#fff":"var(--text-dim)"}}>
+                          color:done||active?"var(--brand-on-primary)":"var(--text-muted)"}}>
                         {done?"✓":i+1}
                       </span>
                       <span style={{fontSize:12,fontWeight:active?700:500,whiteSpace:"nowrap",
@@ -2014,7 +2042,7 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
               <h2 style={S.h2}>① Cliente · Sistema · Período a procesar</h2>
               <div style={{display:"flex",gap:12,flexWrap:"wrap",alignItems:"flex-end"}}>
                 <div style={{flex:1,minWidth:180}}>
-                  <label style={{display:"block",fontSize:11,color:"var(--text-muted)",marginBottom:4}}>Cliente *</label>
+                  <label style={{display:"block",fontSize:12,color:"var(--text-muted)",marginBottom:4}}>Cliente *</label>
                   <select value={selId} onChange={e=>{setSelId(e.target.value);setStep(2);resetProcessing();}}
                     style={S.select}>
                     <option value="">— Seleccioná un cliente —</option>
@@ -2024,12 +2052,12 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                 {selCli&&(
                   <div style={{display:"flex",alignItems:"center",gap:8,padding:"8px 14px",borderRadius:8,
                     border:`1px solid ${SYSTEMS[selCli.system]?.border}`,background:SYSTEMS[selCli.system]?.bg}}>
-                    <span style={{fontSize:11,fontWeight:700,color:SYSTEMS[selCli.system]?.text}}>{SYSTEMS[selCli.system]?.badge}</span>
+                    <span style={{fontSize:12,fontWeight:700,color:SYSTEMS[selCli.system]?.text}}>{SYSTEMS[selCli.system]?.badge}</span>
                     <span style={{fontSize:12,fontWeight:500,color:SYSTEMS[selCli.system]?.text}}>{SYSTEMS[selCli.system]?.label}</span>
                   </div>
                 )}
                 <div style={{display:"flex",alignItems:"center",gap:8,background:"var(--bg-select)",padding:"8px 12px",borderRadius:8,border:"1px solid var(--border-strong)"}}>
-                  <span style={{fontSize:11,color:"var(--text-muted)",fontWeight:600,textTransform:"uppercase",letterSpacing:1}}>Período:</span>
+                  <span style={{fontSize:12,color:"var(--text-muted)",fontWeight:600}}>Período:</span>
                   <select value={period.month} onChange={e=>setPeriod(p=>({...p,month:parseInt(e.target.value)}))}
                     style={{background:"transparent",color:"var(--text)",fontSize:13,border:"none",outline:"none",cursor:"pointer",fontFamily:"inherit"}}>
                     {MONTHS_ES.map((m,i)=><option key={i} value={i+1}>{m}</option>)}
@@ -2042,8 +2070,8 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
               </div>
               {/* Meta4 format selector */}
               {selCli?.system==="meta4"&&(
-                <div style={{marginTop:14,paddingTop:14,borderTop:"1px solid #334155"}}>
-                  <label style={{display:"block",fontSize:11,color:"var(--text-muted)",marginBottom:8,textTransform:"uppercase",letterSpacing:1,fontWeight:600}}>Formato de salida Meta 4</label>
+                <div style={{marginTop:14,paddingTop:14,borderTop:"1px solid var(--border)"}}>
+                  <label style={{display:"block",fontSize:12,color:"var(--text-muted)",marginBottom:8,fontWeight:600}}>Formato de salida Meta 4</label>
                   <div style={{display:"flex",gap:8}}>
                     {Object.entries(META4_FORMATS).map(([k,f])=>(
                       <button key={k} onClick={()=>setMeta4Format(k)}
@@ -2066,11 +2094,11 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                   {Object.entries(SOURCE_ERPS).map(([k,erp])=>(
                     <button key={k} onClick={()=>{setSourceErp(k);if(step<3)setStep(2);}}
                       style={{padding:"16px 12px",borderRadius:10,border:`2px solid ${sourceErp===k?"var(--brand-primary)":"var(--border)"}`,
-                        background:sourceErp===k?"rgba(24,183,232,.12)":"var(--bg-base)",cursor:"pointer",textAlign:"center",
-                        transition:"all .2s",boxShadow:sourceErp===k?"0 0 0 3px rgba(24,183,232,.18)":"none"}}>
+                        background:sourceErp===k?"rgba(0,172,212,.12)":"var(--bg-base)",cursor:"pointer",textAlign:"center",
+                        transition:"all .2s",boxShadow:sourceErp===k?"0 0 0 3px rgba(0,172,212,.18)":"none"}}>
                       <div style={{minHeight:44,display:"flex",alignItems:"center",justifyContent:"center"}}>{renderErpIcon(k)}</div>
                       <div style={{color:sourceErp===k?"var(--brand-primary)":"var(--text)",fontWeight:700,fontSize:13,marginTop:8}}>{erp.label}</div>
-                      <div style={{color:"var(--text-dim)",fontSize:11,marginTop:3}}>{erp.desc}</div>
+                      <div style={{color:"var(--text-dim)",fontSize:12,marginTop:3}}>{erp.desc}</div>
                     </button>
                   ))}
                 </div>
@@ -2083,37 +2111,37 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                 <h2 style={S.h2}>③ Mapa de conceptos del cliente</h2>
                 {selCli?.system==="axton"?(
                   axtonMap?(
-                    <div style={{display:"flex",alignItems:"center",gap:12,background:"rgba(24,183,232,.10)",border:"1px solid var(--brand-primary)",borderRadius:8,padding:"10px 14px"}}>
-                      <span style={{fontSize:18}}>✅</span>
+                    <div style={{display:"flex",alignItems:"center",gap:12,background:"rgba(0,172,212,.10)",border:"1px solid var(--brand-primary)",borderRadius:8,padding:"10px 14px"}}>
+                      <span style={{fontSize:18}}><span className="ic ic-revisado" aria-hidden="true"/></span>
                       <div style={{flex:1}}>
                         <p style={{margin:0,fontSize:12,color:"var(--brand-primary)",fontWeight:500}}>{axtonMap.name}</p>
-                        <p style={{margin:0,fontSize:11,color:"var(--text-muted)"}}>{axtonMap.concepts.length} conceptos cargados globalmente</p>
+                        <p style={{margin:0,fontSize:12,color:"var(--text-muted)"}}>{axtonMap.concepts.length} conceptos cargados globalmente</p>
                       </div>
-                      <button onClick={()=>setTab("nomina")} style={{fontSize:11,color:"#60a5fa",background:"none",border:"1px solid #2563eb",borderRadius:6,padding:"4px 10px",cursor:"pointer"}}>Ver / cambiar →</button>
+                      <button onClick={()=>setTab("nomina")} style={{fontSize:12,color:"var(--accent-info)",background:"none",border:"1px solid var(--accent-info)",borderRadius:6,padding:"4px 10px",cursor:"pointer"}}>Ver / cambiar →</button>
                     </div>
                   ):(
-                    <div style={{background:"rgba(146,64,14,.12)",border:"1px solid #92400e",borderRadius:8,padding:"10px 14px",fontSize:12,color:"#fbbf24"}}>
-                      ⚠ No hay mapa Axton cargado. Subilo en la pestaña <strong>Nómina</strong> → Conceptos Axton.
+                    <div style={{background:"rgba(146,64,14,.12)",border:"1px solid var(--accent-warning)",borderRadius:8,padding:"10px 14px",fontSize:12,color:"var(--accent-warning)"}}>
+                      <span className="ic ic-aviso" aria-hidden="true"/> No hay mapa Axton cargado. Subilo en la pestaña <strong>Nómina</strong> → Conceptos Axton.
                     </div>
                   )
                 ):(
                   clientMap?(
-                    <div style={{display:"flex",alignItems:"center",gap:12,background:"rgba(24,183,232,.10)",border:"1px solid var(--brand-primary)",borderRadius:8,padding:"10px 14px"}}>
-                      <span style={{fontSize:18}}>✅</span>
+                    <div style={{display:"flex",alignItems:"center",gap:12,background:"rgba(0,172,212,.10)",border:"1px solid var(--brand-primary)",borderRadius:8,padding:"10px 14px"}}>
+                      <span style={{fontSize:18}}><span className="ic ic-revisado" aria-hidden="true"/></span>
                       <div style={{flex:1}}>
                         <p style={{margin:0,fontSize:12,color:"var(--brand-primary)",fontWeight:500}}>{clientMap.name}</p>
-                        <p style={{margin:0,fontSize:11,color:"var(--text-muted)"}}>{clientMap.concepts.length} conceptos</p>
+                        <p style={{margin:0,fontSize:12,color:"var(--text-muted)"}}>{clientMap.concepts.length} conceptos</p>
                       </div>
                       <button onClick={()=>setClientMap(null)} style={{color:"var(--text-dim)",background:"none",border:"none",cursor:"pointer",fontSize:12}}>✕</button>
                     </div>
                   ):(
-                    <label style={{display:"flex",alignItems:"center",gap:10,border:"1px dashed #0e7490",borderRadius:8,padding:"12px 14px",cursor:"pointer",background:"rgba(14,116,144,.06)"}}>
+                    <label style={{display:"flex",alignItems:"center",gap:10,border:"1px dashed var(--brand-primary)",borderRadius:8,padding:"12px 14px",cursor:"pointer",background:"rgba(14,116,144,.06)"}}>
                       <input type="file" accept=".xlsx,.xls,.csv" style={{display:"none"}}
                         onChange={e=>{const f=e.target.files?.[0];if(f)handleMeta4MapFile(f);e.target.value="";}}/>
-                      <span style={{fontSize:24}}>📁</span>
+                      <span style={{fontSize:24}}><span className="ic ic-carpeta" aria-hidden="true"/></span>
                       <div>
                         <p style={{margin:0,fontSize:12,color:"var(--brand-primary)",fontWeight:500}}>Subir mapa de conceptos Meta 4</p>
-                        <p style={{margin:0,fontSize:11,color:"var(--text-dim)"}}>Excel con hoja CONCEPTO_UNIDAD — auto-parseo + inferencia de tipo</p>
+                        <p style={{margin:0,fontSize:12,color:"var(--text-dim)"}}>Excel con hoja CONCEPTO_UNIDAD — auto-parseo + inferencia de tipo</p>
                       </div>
                     </label>
                   )
@@ -2122,30 +2150,30 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                 {activeMap&&activeMap.concepts.length>0&&(
                   <div style={{marginTop:12}}>
                     <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:6}}>
-                      <span style={{fontSize:11,color:"var(--text-dim)",textTransform:"uppercase",letterSpacing:1}}>Vista previa ({Math.min(8,activeMap.concepts.length)} de {activeMap.concepts.length})</span>
+                      <span style={{fontSize:12,color:"var(--text-dim)"}}>Vista previa ({Math.min(8,activeMap.concepts.length)} de {activeMap.concepts.length})</span>
                     </div>
-                    <div style={{maxHeight:200,overflow:"auto",borderRadius:8,border:"1px solid #334155"}}>
+                    <div style={{maxHeight:200,overflow:"auto",borderRadius:8,border:"1px solid var(--border)"}}>
                       <table className="preview-table">
                         <thead><tr><th>ID</th><th>Nombre</th><th>{selCli?.system==="axton"?"Grupo":"Unidad"}</th><th>Tipo valor</th></tr></thead>
                         <tbody>{activeMap.concepts.slice(0,50).map((c,i)=>(
                           <tr key={i}>
                             <td style={{fontFamily:"monospace",color:"var(--brand-primary)"}}>{c.id}</td>
                             <td>{c.nombre}</td>
-                            <td style={{color:"var(--text-muted)",fontSize:10}}>{c.grupo||c.unidadNombre||""}</td>
+                            <td style={{color:"var(--text-muted)",fontSize:12}}>{c.grupo||c.unidadNombre||""}</td>
                             <td>
                               <button onClick={()=>toggleTipoManual(activeMap,selCli?.system==="axton"?setAxtonMap:setClientMap,i)}
-                                style={{fontSize:10,padding:"2px 8px",borderRadius:4,cursor:"pointer",border:"none",fontWeight:600,
+                                style={{fontSize:12,padding:"2px 8px",borderRadius:4,cursor:"pointer",border:"none",fontWeight:600,
                                   background:c.tipoValor==="cantidad"?"rgba(34,211,238,.15)":"rgba(30,58,95,.22)",
-                                  color:c.tipoValor==="cantidad"?"var(--brand-primary)":"#93c5fd"}}>
+                                  color:c.tipoValor==="cantidad"?"var(--brand-primary)":"var(--accent-info)"}}>
                                 {c.tipoValor==="cantidad"?"# Cantidad":"$ Monto"}{c.tipoManual?"*":""}
                               </button>
                             </td>
                           </tr>
                         ))}</tbody>
                       </table>
-                      {activeMap.concepts.length>50&&<p style={{fontSize:11,color:"var(--text-dim)",textAlign:"center",padding:6}}>... y {activeMap.concepts.length-50} más</p>}
+                      {activeMap.concepts.length>50&&<p style={{fontSize:12,color:"var(--text-dim)",textAlign:"center",padding:6}}>... y {activeMap.concepts.length-50} más</p>}
                     </div>
-                    <p style={{fontSize:10,color:"var(--border-strong)",marginTop:4}}>* = modificado manualmente · Click en el tipo para cambiarlo</p>
+                    <p style={{fontSize:12,color:"var(--border-strong)",marginTop:4}}>* = modificado manualmente · Click en el tipo para cambiarlo</p>
                   </div>
                 )}
               </div>
@@ -2156,7 +2184,7 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
               <div className="card-step" style={{...S.card,marginBottom:12}}>
                 <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:12,flexWrap:"wrap",gap:8}}>
                   <h2 style={{...S.h2,margin:0}}>④ Archivos de novedades (múltiples)</h2>
-                  <label style={{display:"flex",alignItems:"center",gap:6,fontSize:11,color:"var(--text-muted)",cursor:"pointer"}}>
+                  <label style={{display:"flex",alignItems:"center",gap:6,fontSize:12,color:"var(--text-muted)",cursor:"pointer"}}>
                     <input type="checkbox" checked={validateOnLoad} onChange={e=>setValidateOnLoad(e.target.checked)}/>
                     Validar contra nómina y mapa de conceptos
                   </label>
@@ -2165,12 +2193,12 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                   label={`Arrastrá uno o más archivos de novedades${selCli?` de ${selCli.name}`:""}`}/>
                 {/* Panel de progreso durante carga */}
                 {procStatus.active&&(
-                  <div style={{marginTop:14,padding:14,borderRadius:10,background:"rgba(24,183,232,.06)",border:"1px solid var(--brand-primary)"}}>
+                  <div style={{marginTop:14,padding:14,borderRadius:10,background:"rgba(0,172,212,.06)",border:"1px solid var(--brand-primary)"}}>
                     <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:10}}>
-                      <span style={{fontSize:12,fontWeight:700,color:"var(--brand-primary)",textTransform:"uppercase",letterSpacing:1}}>
-                        ⚙ Procesando {procStatus.current+1} de {procStatus.total}
+                      <span style={{fontSize:12,fontWeight:700,color:"var(--brand-primary)"}}>
+                        <span className="ic ic-engranaje" aria-hidden="true"/> Procesando {procStatus.current+1} de {procStatus.total}
                       </span>
-                      <span style={{fontSize:11,color:"var(--text-muted)"}}>{Math.round(procStatus.items.reduce((s,it)=>s+it.progress,0)/procStatus.total)}%</span>
+                      <span style={{fontSize:12,color:"var(--text-muted)"}}>{Math.round(procStatus.items.reduce((s,it)=>s+it.progress,0)/procStatus.total)}%</span>
                     </div>
                     {/* Barra global */}
                     <div className="file-progress" style={{height:6,marginBottom:12}}>
@@ -2180,17 +2208,17 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                     <div style={{display:"flex",flexDirection:"column",gap:8,maxHeight:200,overflowY:"auto"}}>
                       {procStatus.items.map((it,idx)=>{
                         const phaseLbl={queued:"En cola",reading:"Leyendo…",analyzing:"Analizando…",validating:"Validando…",done:"Listo",error:"Error"}[it.phase]||it.phase;
-                        const phaseIcon={queued:"⏳",reading:"📖",analyzing:"🔍",validating:"✓",done:"✅",error:"⚠"}[it.phase]||"•";
+                        const phaseIcon={queued:<span className="ic ic-reloj" aria-hidden="true"/>,reading:<span className="ic ic-libro" aria-hidden="true"/>,analyzing:<span className="ic ic-lupa" aria-hidden="true"/>,validating:"✓",done:<span className="ic ic-revisado" aria-hidden="true"/>,error:<span className="ic ic-aviso" aria-hidden="true"/>}[it.phase]||"•";
                         return(
                           <div key={idx}>
-                            <div style={{display:"flex",alignItems:"center",gap:8,fontSize:11}}>
+                            <div style={{display:"flex",alignItems:"center",gap:8,fontSize:12}}>
                               <span style={{flexShrink:0}}>{phaseIcon}</span>
                               <span style={{flex:1,color:"var(--text-bright)",fontWeight:500,whiteSpace:"nowrap",overflow:"hidden",textOverflow:"ellipsis"}}>{it.name}</span>
-                              <span style={{color:it.phase==="error"?"#dc2626":it.phase==="done"?"var(--brand-primary)":"var(--text-muted)",fontWeight:600,flexShrink:0}}>{phaseLbl}</span>
+                              <span style={{color:it.phase==="error"?"var(--accent-error)":it.phase==="done"?"var(--brand-primary)":"var(--text-muted)",fontWeight:600,flexShrink:0}}>{phaseLbl}</span>
                             </div>
                             <div className="file-progress">
                               <div className={it.phase==="reading"||it.phase==="analyzing"?"file-progress-bar indeterminate":"file-progress-bar"}
-                                   style={it.phase==="reading"||it.phase==="analyzing"?{}:{width:`${it.progress}%`,background:it.phase==="error"?"#dc2626":"var(--brand-primary)"}}></div>
+                                   style={it.phase==="reading"||it.phase==="analyzing"?{}:{width:`${it.progress}%`,background:it.phase==="error"?"var(--accent-error)":"var(--brand-primary)"}}></div>
                             </div>
                           </div>
                         );
@@ -2206,7 +2234,7 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                         const n=fileGroups[t.key].length,r=totalRows(fileGroups[t.key]);
                         if(!n)return null;
                         return(
-                          <div key={t.key} style={{padding:"6px 12px",background:t.bg,border:`1px solid ${t.color}`,borderRadius:6,fontSize:11,color:t.color,fontWeight:600}}>
+                          <div key={t.key} style={{padding:"6px 12px",background:t.bg,border:`1px solid ${t.color}`,borderRadius:6,fontSize:12,color:t.color,fontWeight:600}}>
                             {t.groupLabel} · {n} {n===1?"archivo":"archivos"}{r>0?` · ${r} filas`:""}
                           </div>
                         );
@@ -2225,21 +2253,21 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                             className={"file-item"+(isSel?" file-item-sel":"")}
                             style={{display:"flex",alignItems:"center",gap:10,padding:"10px 14px",
                               borderRadius:8,cursor:"pointer",
-                              background:isSel?"rgba(24,183,232,.08)":"var(--bg-base)",
+                              background:isSel?"rgba(0,172,212,.08)":"var(--bg-base)",
                               border:`1px solid ${isSel?"var(--brand-primary)":"var(--border)"}`}}>
                             <span className={f.type===FILE_TYPES.loading.key?"badge-loading":""}
-                              style={{fontSize:10,fontWeight:700,padding:"3px 8px",borderRadius:4,
+                              style={{fontSize:12,fontWeight:700,padding:"3px 8px",borderRadius:4,
                               background:c+"22",color:c,border:`1px solid ${c}`,minWidth:60,textAlign:"center"}}>
                               {ft?.badge||"?"}{f.typeOverridden?"*":""}
                             </span>
                             <div style={{flex:1,minWidth:0}}>
                               <div style={{fontSize:12,color:"var(--text-bright)",fontWeight:500,whiteSpace:"nowrap",overflow:"hidden",textOverflow:"ellipsis"}}>{f.name}</div>
-                              <div style={{fontSize:11,color:"var(--text-muted)"}}>
-                                {f.type===FILE_TYPES.error.key?(<span style={{color:"#f87171"}}>{f.errorMsg}</span>):
+                              <div style={{fontSize:12,color:"var(--text-muted)"}}>
+                                {f.type===FILE_TYPES.error.key?(<span style={{color:"var(--accent-error)"}}>{f.errorMsg}</span>):
                                   <>{filas} filas · {f.headers.length} cols
-                                    {f.hadFilter&&<span style={{marginLeft:6,color:"#fbbf24"}}>🔍 filtros desactivados</span>}
-                                    {f.isRowFormat&&<span style={{marginLeft:6,color:"var(--brand-primary)"}}>🔁 formato fila</span>}
-                                    {v&&<span style={{marginLeft:8,color:v.errors.length>0?"#f87171":"var(--brand-primary)"}}>
+                                    {f.hadFilter&&<span style={{marginLeft:6,color:"var(--accent-warning)"}}><span className="ic ic-lupa" aria-hidden="true"/> filtros desactivados</span>}
+                                    {f.isRowFormat&&<span style={{marginLeft:6,color:"var(--brand-primary)"}}><span className="ic ic-ciclo" aria-hidden="true"/> formato fila</span>}
+                                    {v&&<span style={{marginLeft:8,color:v.errors.length>0?"var(--accent-error)":"var(--brand-primary)"}}>
                                       ✓ {v.errors.length} err · {v.warnings.length} adv
                                     </span>}
                                   </>}
@@ -2248,7 +2276,7 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                             <select value={f.type} onClick={e=>e.stopPropagation()}
                               onChange={e=>patchFile(f.id,{type:e.target.value,typeOverridden:e.target.value!==f.typeAuto})}
                               disabled={f.type===FILE_TYPES.loading.key}
-                              style={{...S.select,width:120,fontSize:11,padding:"4px 6px",opacity:f.type===FILE_TYPES.loading.key?.5:1}}>
+                              style={{...S.select,width:120,fontSize:12,padding:"4px 6px",opacity:f.type===FILE_TYPES.loading.key?.5:1}}>
                               {f.type===FILE_TYPES.loading.key&&<option value={FILE_TYPES.loading.key}>Cargando…</option>}
                               <option value={FILE_TYPES.auto.key}>Auto (Fase Alta)</option>
                               <option value={FILE_TYPES.mutual.key}>Mutual (Incidencia)</option>
@@ -2263,7 +2291,7 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                     </div>
                     <div style={{marginTop:10,display:"flex",gap:8,flexWrap:"wrap"}}>
                       <button onClick={()=>{setFiles([]);setSelFileId(null);}}
-                        style={{...S.btn,...S.btnSecondary,fontSize:12,padding:"6px 12px"}}>🗑 Vaciar lista</button>
+                        style={{...S.btn,...S.btnSecondary,fontSize:12,padding:"6px 12px"}}><span className="ic ic-borrar" aria-hidden="true"/> Vaciar lista</button>
                       <button onClick={runValidationAll} disabled={!files.some(f=>f.type!==FILE_TYPES.error.key)}
                         style={{...S.btn,...S.btnPrimary,fontSize:12,padding:"6px 12px",opacity:files.some(f=>f.type!==FILE_TYPES.error.key)?1:.4}}>
                         ✓ Validar todos
@@ -2305,19 +2333,19 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                   return(
                     <button key={f.id} onClick={()=>setSelFileId(f.id)}
                       style={{padding:"4px 10px",borderRadius:6,border:`1px solid ${isSel?"var(--brand-primary)":"var(--border)"}`,
-                        background:isSel?"rgba(24,183,232,.10)":"transparent",cursor:"pointer",fontSize:11,fontFamily:"inherit",
+                        background:isSel?"rgba(0,172,212,.10)":"transparent",cursor:"pointer",fontSize:12,fontFamily:"inherit",
                         color:isSel?"var(--brand-primary)":"var(--text-muted)",flexShrink:0,transition:"all .15s",
                         display:"flex",alignItems:"center",gap:4}}>
                       <span style={{color:ft?.color,fontWeight:700}}>{ft?.badge}</span>
                       {n}
-                      {f.validation&&<span style={{fontSize:10,color:f.validation.errors.length>0?"#f87171":"var(--brand-primary)",marginLeft:2}}>
+                      {f.validation&&<span style={{fontSize:12,color:f.validation.errors.length>0?"var(--accent-error)":"var(--brand-primary)",marginLeft:2}}>
                         {f.validation.errors.length>0?"✕":"✓"}
                       </span>}
                     </button>
                   );
                 })}
               </div>
-              <span style={{fontSize:11,color:"var(--text-muted)",flexShrink:0}}>{files.filter(f=>f.type!==FILE_TYPES.loading.key).length} arch.</span>
+              <span style={{fontSize:12,color:"var(--text-muted)",flexShrink:0}}>{files.filter(f=>f.type!==FILE_TYPES.loading.key).length} arch.</span>
             </div>
 
             {/* Step 4: Column mapping (selected file) */}
@@ -2330,8 +2358,8 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                 </div>
                 {selFile.isRowFormat?(
                   <div>
-                    <div style={{display:"inline-flex",alignItems:"center",gap:6,background:"rgba(34,211,238,.08)",border:"1px solid #0e7490",borderRadius:6,padding:"5px 12px",marginBottom:12,fontSize:12,color:"var(--brand-primary)"}}>
-                      🔁 Pass-through — confirmá las columnas clave
+                    <div style={{display:"inline-flex",alignItems:"center",gap:6,background:"rgba(34,211,238,.08)",border:"1px solid var(--brand-primary)",borderRadius:6,padding:"5px 12px",marginBottom:12,fontSize:12,color:"var(--brand-primary)"}}>
+                      <span className="ic ic-ciclo" aria-hidden="true"/> Pass-through — confirmá las columnas clave
                     </div>
                     <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:10}}>
                       {[["Legajo *","colLeg"],["Nombre","colNom"],
@@ -2339,7 +2367,7 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                         ["Fecha Imputación","colFecha"]
                       ].map(([lbl,key],i)=>(
                         <div key={i}>
-                          <label style={{display:"block",fontSize:11,color:"var(--text-muted)",marginBottom:4,textTransform:"uppercase",letterSpacing:1}}>{lbl}</label>
+                          <label style={{display:"block",fontSize:12,color:"var(--text-muted)",marginBottom:4}}>{lbl}</label>
                           <select value={selFile[key]} onChange={e=>patchFile(selFile.id,{[key]:e.target.value})} style={S.select}>
                             <option value="">— no mapeada —</option>
                             {selFile.headers.map((h,k)=><option key={k} value={String(h.idx)}>{h.label}</option>)}
@@ -2352,28 +2380,28 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                   <div>
                     <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:12,marginBottom:16}}>
                       <div>
-                        <label style={{display:"block",fontSize:11,color:"var(--text-muted)",marginBottom:4,textTransform:"uppercase",letterSpacing:1}}>Columna LEGAJO *</label>
+                        <label style={{display:"block",fontSize:12,color:"var(--text-muted)",marginBottom:4}}>Columna LEGAJO *</label>
                         <select value={selFile.colLeg} onChange={e=>patchFile(selFile.id,{colLeg:e.target.value})} style={S.select}>
                           <option value="">— no mapeada —</option>
                           {selFile.headers.map((h,i)=><option key={i} value={String(h.idx)}>{h.label}{selFile.detected.legajo?.idx===h.idx?" ✓":""}</option>)}
                         </select>
                       </div>
                       <div>
-                        <label style={{display:"block",fontSize:11,color:"var(--text-muted)",marginBottom:4,textTransform:"uppercase",letterSpacing:1}}>Columna NOMBRE</label>
+                        <label style={{display:"block",fontSize:12,color:"var(--text-muted)",marginBottom:4}}>Columna NOMBRE</label>
                         <select value={selFile.colNom} onChange={e=>patchFile(selFile.id,{colNom:e.target.value})} style={S.select}>
                           <option value="">— no mapeada —</option>
                           {selFile.headers.map((h,i)=><option key={i} value={String(h.idx)}>{h.label}{selFile.detected.nombre?.idx===h.idx?" ✓":""}</option>)}
                         </select>
                       </div>
                     </div>
-                    <div style={{borderTop:"1px solid #334155",paddingTop:14}}>
+                    <div style={{borderTop:"1px solid var(--border)",paddingTop:14}}>
                       <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:conceptsOpen?10:0}}>
                         <button onClick={()=>setConceptsOpen(o=>!o)}
                           style={{display:"flex",alignItems:"center",gap:6,background:"none",border:"none",cursor:"pointer",padding:0}}>
-                          <span style={{fontSize:11,fontWeight:700,color:"var(--text-muted)",textTransform:"uppercase",letterSpacing:2}}>
+                          <span style={{fontSize:12,fontWeight:700,color:"var(--text-muted)"}}>
                             {conceptsOpen?"▾":"▸"} Conceptos a exportar
                           </span>
-                          <span style={{fontSize:10,color:"var(--border-strong)"}}>({selFile.cMaps.length})</span>
+                          <span style={{fontSize:12,color:"var(--border-strong)"}}>({selFile.cMaps.length})</span>
                         </button>
                         {conceptsOpen&&(
                           <button onClick={()=>patchFile(selFile.id,f=>({cMaps:[...f.cMaps,{code:"",name:"",col:"",tipoValor:"monto"}]}))}
@@ -2394,9 +2422,9 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                                 {selFile.headers.map((h,k)=><option key={k} value={String(h.idx)}>{h.label}</option>)}
                               </select>
                               <button onClick={()=>patchFile(selFile.id,f=>({cMaps:f.cMaps.map((x,j)=>j===i?{...x,tipoValor:x.tipoValor==="monto"?"cantidad":"monto"}:x)}))}
-                                style={{fontSize:10,padding:"4px 8px",borderRadius:4,cursor:"pointer",border:"none",fontWeight:600,flexShrink:0,
+                                style={{fontSize:12,padding:"4px 8px",borderRadius:4,cursor:"pointer",border:"none",fontWeight:600,flexShrink:0,
                                   background:m.tipoValor==="cantidad"?"rgba(34,211,238,.15)":"rgba(30,58,95,.22)",
-                                  color:m.tipoValor==="cantidad"?"var(--brand-primary)":"#93c5fd"}}>
+                                  color:m.tipoValor==="cantidad"?"var(--brand-primary)":"var(--accent-info)"}}>
                                 {m.tipoValor==="cantidad"?"#":"$"}
                               </button>
                               <button onClick={()=>patchFile(selFile.id,f=>({cMaps:f.cMaps.filter((_,j)=>j!==i)}))}
@@ -2423,7 +2451,7 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
             {selFile&&selFile.validation&&(
               <div>
                 <div style={{display:"flex",alignItems:"center",gap:8,marginBottom:6,marginTop:4,paddingLeft:2}}>
-                  <span style={{fontSize:10,color:"var(--text-dim)",textTransform:"uppercase",letterSpacing:1.5,fontWeight:600}}>Detalle</span>
+                  <span style={{fontSize:12,color:"var(--text-dim)",fontWeight:600}}>Detalle</span>
                   <span style={{fontSize:12,color:"var(--text-muted)"}}>{selFile.name}</span>
                 </div>
                 <ValidationPanel validation={selFile.validation} fileName={selFile.name} onDownload={downloadValidationXls} period={period}/>
@@ -2435,42 +2463,42 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
               <div className="card-step" style={{...S.card,marginBottom:12}}>
                 <h2 style={S.h2}>⑦ Exportar agrupado por tipo</h2>
                 {aggValidation.validated>0&&(
-                  <div style={{display:"flex",gap:8,marginBottom:12,flexWrap:"wrap",fontSize:11,color:"var(--text-muted)"}}>
+                  <div style={{display:"flex",gap:8,marginBottom:12,flexWrap:"wrap",fontSize:12,color:"var(--text-muted)"}}>
                     <span>Validados: <strong style={{color:"var(--text-bright)"}}>{aggValidation.validated}</strong></span>
-                    <span style={{color:aggValidation.errors>0?"#f87171":"var(--brand-primary)"}}>Errores: <strong>{aggValidation.errors}</strong></span>
-                    <span style={{color:aggValidation.warnings>0?"#fbbf24":"var(--brand-primary)"}}>Advertencias: <strong>{aggValidation.warnings}</strong></span>
+                    <span style={{color:aggValidation.errors>0?"var(--accent-error)":"var(--brand-primary)"}}>Errores: <strong>{aggValidation.errors}</strong></span>
+                    <span style={{color:aggValidation.warnings>0?"var(--accent-warning)":"var(--brand-primary)"}}>Advertencias: <strong>{aggValidation.warnings}</strong></span>
                   </div>
                 )}
                 <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:10,marginBottom:10}}>
                   <button className="export-btn" onClick={()=>doExportGrouped(FILE_TYPES.auto.key)} disabled={!fileGroups.auto.length}
-                    style={{padding:"14px 18px",borderRadius:10,border:"none",fontWeight:700,fontSize:14,color:"#fff",
+                    style={{padding:"14px 18px",borderRadius:10,border:"none",fontWeight:700,fontSize:14,color:"var(--brand-on-primary)",
                       background:FILE_TYPES.auto.color,cursor:fileGroups.auto.length?"pointer":"not-allowed",
                       display:"flex",alignItems:"center",justifyContent:"center",gap:8}}>
-                    ⬇ {FILE_TYPES.auto.label}
+                    <span className="ic ic-bajar" aria-hidden="true"/> {FILE_TYPES.auto.label}
                     <span style={{fontSize:12,fontWeight:400,opacity:.85}}>({fileGroups.auto.length} {fileGroups.auto.length===1?"archivo":"archivos"})</span>
                   </button>
                   <button className="export-btn" onClick={()=>doExportGrouped(FILE_TYPES.mutual.key)} disabled={!fileGroups.mutual.length}
-                    style={{padding:"14px 18px",borderRadius:10,border:"none",fontWeight:700,fontSize:14,color:"#fff",
+                    style={{padding:"14px 18px",borderRadius:10,border:"none",fontWeight:700,fontSize:14,color:"var(--brand-on-primary)",
                       background:FILE_TYPES.mutual.color,cursor:fileGroups.mutual.length?"pointer":"not-allowed",
                       display:"flex",alignItems:"center",justifyContent:"center",gap:8}}>
-                    ⬇ {FILE_TYPES.mutual.label}
+                    <span className="ic ic-bajar" aria-hidden="true"/> {FILE_TYPES.mutual.label}
                     <span style={{fontSize:12,fontWeight:400,opacity:.85}}>({fileGroups.mutual.length} {fileGroups.mutual.length===1?"archivo":"archivos"})</span>
                   </button>
                   <button className="export-btn" onClick={()=>doExportGrouped(FILE_TYPES.axton.key)} disabled={!fileGroups.axton.length}
-                    style={{padding:"14px 18px",borderRadius:10,border:"none",fontWeight:700,fontSize:14,color:"#fff",
+                    style={{padding:"14px 18px",borderRadius:10,border:"none",fontWeight:700,fontSize:14,color:"var(--brand-on-primary)",
                       background:FILE_TYPES.axton.color,cursor:fileGroups.axton.length?"pointer":"not-allowed",
                       display:"flex",alignItems:"center",justifyContent:"center",gap:8}}>
-                    ⬇ {FILE_TYPES.axton.label}
+                    <span className="ic ic-bajar" aria-hidden="true"/> {FILE_TYPES.axton.label}
                     <span style={{fontSize:12,fontWeight:400,opacity:.85}}>({fileGroups.axton.length} {fileGroups.axton.length===1?"archivo":"archivos"})</span>
                   </button>
                   <button className="export-btn" onClick={doDownloadReport}
-                    style={{padding:"14px 18px",borderRadius:10,border:"none",fontWeight:700,fontSize:14,color:"#fff",
+                    style={{padding:"14px 18px",borderRadius:10,border:"none",fontWeight:700,fontSize:14,color:"var(--brand-on-primary)",
                       background:"var(--brand-secondary)",cursor:"pointer",
                       display:"flex",alignItems:"center",justifyContent:"center",gap:8}}>
-                    📊 Reporte de validación
+                    <span className="ic ic-tabla" aria-hidden="true"/> Reporte de validación
                   </button>
                 </div>
-                <p style={{fontSize:11,color:"var(--text-dim)",marginTop:6}}>
+                <p style={{fontSize:12,color:"var(--text-dim)",marginTop:6}}>
                   Cada grupo se exporta a un único xlsx unificando los archivos del mismo tipo. Nombres: AUTO_{getMMAAAA()}_OTROS.xlsx, MUTUAL_{getMMAAAA()}_OTROS.xlsx.
                 </p>
               </div>
@@ -2478,8 +2506,8 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
 
             {/* Done */}
             {step===5&&(
-              <div className="fade-in" style={{background:"rgba(24,183,232,.14)",border:"1px solid var(--brand-primary)",borderRadius:12,padding:24,textAlign:"center"}}>
-                <div style={{fontSize:44,marginBottom:10}}>🎉</div>
+              <div className="fade-in" style={{background:"rgba(0,172,212,.14)",border:"1px solid var(--brand-primary)",borderRadius:12,padding:24,textAlign:"center"}}>
+                <div style={{fontSize:44,marginBottom:10}}><span className="ic ic-revisado" aria-hidden="true"/></div>
                 <p style={{color:"var(--brand-primary)",fontWeight:700,fontSize:18}}>¡Archivo(s) generado(s)!</p>
                 <p style={{color:"var(--text-muted)",fontSize:13,marginTop:4}}>La descarga debería iniciarse automáticamente.</p>
                 <button onClick={()=>{setStep(1);setSelId("");resetProcessing();setSourceErp("otro");}}
@@ -2499,8 +2527,8 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
             <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:20}}>
               <h2 style={{fontSize:20,fontWeight:700,color:"var(--text-bright)",margin:0}}>Clientes <span style={{fontSize:13,fontWeight:400,color:"var(--text-dim)"}}>({clients.length})</span></h2>
               <div style={{display:"flex",gap:10}}>
-                <label style={{cursor:"pointer",fontSize:12,color:"var(--brand-primary)",display:"flex",alignItems:"center",gap:4,padding:"7px 12px",background:"var(--bg-card)",border:"1px solid #334155",borderRadius:8}}>
-                  📥 Importar JSON
+                <label style={{cursor:"pointer",fontSize:12,color:"var(--brand-primary)",display:"flex",alignItems:"center",gap:4,padding:"7px 12px",background:"var(--bg-card)",border:"1px solid var(--border)",borderRadius:8}}>
+                  <span className="ic ic-bajar" aria-hidden="true"/> Importar JSON
                   <input type="file" accept=".json" style={{display:"none"}} onChange={e=>{
                     const f=e.target.files?.[0];if(!f)return;
                     const r=new FileReader();
@@ -2518,22 +2546,22 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                   <div style={{display:"flex",justifyContent:"space-between",alignItems:"flex-start",marginBottom:10}}>
                     <div>
                       <h3 style={{fontWeight:700,color:"var(--text-bright)",margin:0,fontSize:14}}>{c.name}</h3>
-                      {c.shortName&&<p style={{fontSize:11,color:"var(--text-dim)",margin:0}}>{c.shortName}</p>}
+                      {c.shortName&&<p style={{fontSize:12,color:"var(--text-dim)",margin:0}}>{c.shortName}</p>}
                     </div>
                     <span style={{...S.pill(SYSTEMS[c.system]?.text,SYSTEMS[c.system]?.bg,SYSTEMS[c.system]?.border)}}>{SYSTEMS[c.system]?.badge}</span>
                   </div>
-                  <div style={{fontSize:11,color:"var(--text-dim)",marginBottom:12,lineHeight:1.7}}>
+                  <div style={{fontSize:12,color:"var(--text-dim)",marginBottom:12,lineHeight:1.7}}>
                     <span>{SYSTEMS[c.system]?.label}</span>
                     {c.orgId&&<span> · Org {c.orgId}</span>}
                     {c.convenio&&<span> · {c.convenio}</span>}
                   </div>
                   <div style={{display:"flex",gap:6}}>
                     <button onClick={()=>{setEditCli({...c,concepts:[...(c.concepts||[])]});setModal(true);}}
-                      style={{...S.btn,...S.btnSecondary,flex:1,fontSize:11,padding:"5px 0"}}>✏️ Editar</button>
+                      style={{...S.btn,...S.btnSecondary,flex:1,fontSize:12,padding:"5px 0"}}><span className="ic ic-lapiz" aria-hidden="true"/> Editar</button>
                     <button onClick={()=>{const b=new Blob([JSON.stringify(c,null,2)],{type:"application/json"});const u=URL.createObjectURL(b);const a=document.createElement("a");a.href=u;a.download=`${c.shortName||c.name}.json`;a.click();URL.revokeObjectURL(u);}}
-                      style={{...S.btn,...S.btnSecondary,flex:1,fontSize:11,padding:"5px 0"}}>📤 Exportar</button>
+                      style={{...S.btn,...S.btnSecondary,flex:1,fontSize:12,padding:"5px 0"}}><span className="ic ic-subir" aria-hidden="true"/> Exportar</button>
                     <button onClick={()=>{if(confirm(`¿Eliminar ${c.name}?`))setClients(p=>p.filter(x=>x.id!==c.id));}}
-                      style={{...S.btn,background:"var(--border)",color:"var(--text-dim)",fontSize:11,padding:"5px 10px"}}>🗑</button>
+                      style={{...S.btn,background:"var(--border)",color:"var(--text-dim)",fontSize:12,padding:"5px 10px"}}><span className="ic ic-borrar" aria-hidden="true"/></button>
                   </div>
                 </div>
               ))}
@@ -2548,8 +2576,8 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
             <p style={{color:"var(--text-muted)",fontSize:13,marginBottom:20}}>F2 Axton o cualquier Excel con Legajo + Nombre.</p>
             <div style={{display:"grid",gridTemplateColumns:"1fr 2fr",gap:14,marginBottom:20}}>
               <StatPill label="Empleados" value={nomina.length} color="var(--brand-primary)"/>
-              <div style={{background:"var(--bg-card)",borderRadius:12,border:"1px solid #334155",padding:"12px 14px"}}>
-                <p style={{fontSize:11,color:"var(--text-dim)",margin:0}}>Última actualización</p>
+              <div style={{background:"var(--bg-card)",borderRadius:12,border:"1px solid var(--border)",padding:"12px 14px"}}>
+                <p style={{fontSize:12,color:"var(--text-dim)",margin:0}}>Última actualización</p>
                 <p style={{fontSize:12,color:"var(--text)",marginTop:2}}>{nomUpdated||"—"}</p>
               </div>
             </div>
@@ -2558,9 +2586,9 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
               <div style={{marginTop:20}}>
                 <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:10}}>
                   <h3 style={{fontSize:12,fontWeight:700,color:"var(--text-muted)",margin:0}}>Vista previa (primeros 20)</h3>
-                  <button onClick={()=>{if(confirm("¿Limpiar nómina?"))setNomina([]);}} style={{fontSize:11,color:"#f87171",background:"none",border:"none",cursor:"pointer"}}>🗑 Limpiar</button>
+                  <button onClick={()=>{if(confirm("¿Limpiar nómina?"))setNomina([]);}} style={{fontSize:12,color:"var(--accent-error)",background:"none",border:"none",cursor:"pointer"}}><span className="ic ic-borrar" aria-hidden="true"/> Limpiar</button>
                 </div>
-                <div style={{borderRadius:10,border:"1px solid #334155",overflow:"hidden"}}>
+                <div style={{borderRadius:10,border:"1px solid var(--border)",overflow:"hidden"}}>
                   <table className="preview-table">
                     <thead><tr>{["Legajo","Nombre","U.O.","Sueldo"].map(h=><th key={h}>{h}</th>)}</tr></thead>
                     <tbody>{nomina.slice(0,20).map((e,i)=>(
@@ -2570,60 +2598,60 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                       </tr>
                     ))}</tbody>
                   </table>
-                  {nomina.length>20&&<p style={{fontSize:11,color:"var(--text-dim)",textAlign:"center",padding:6}}>... y {nomina.length-20} más</p>}
+                  {nomina.length>20&&<p style={{fontSize:12,color:"var(--text-dim)",textAlign:"center",padding:6}}>... y {nomina.length-20} más</p>}
                 </div>
               </div>
             )}
 
             {/* Axton concept map — global */}
-            <div style={{marginTop:32,paddingTop:24,borderTop:"1px solid #334155"}}>
+            <div style={{marginTop:32,paddingTop:24,borderTop:"1px solid var(--border)"}}>
               <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:4}}>
-                <h3 style={{fontSize:14,fontWeight:700,color:"#60a5fa",margin:0}}>📋 Mapa de Conceptos — Axton IT</h3>
-                <span style={{fontSize:11,color:"var(--text-dim)"}}>Global · persiste entre sesiones</span>
+                <h3 style={{fontSize:14,fontWeight:700,color:"var(--accent-info)",margin:0}}><span className="ic ic-lista" aria-hidden="true"/> Mapa de Conceptos — Axton IT</h3>
+                <span style={{fontSize:12,color:"var(--text-dim)"}}>Global · persiste entre sesiones</span>
               </div>
               <p style={{color:"var(--text-dim)",fontSize:12,marginBottom:14}}>Subí el ReporteConceptos.xlsx de Axton. Se usa para todos los clientes Axton y se guarda permanentemente.</p>
               {axtonMap?(
                 <div style={{background:"var(--bg-card)",borderRadius:10,border:"1px solid var(--brand-primary)",padding:14}}>
                   <div style={{display:"flex",alignItems:"center",gap:10,marginBottom:12}}>
-                    <span style={{fontSize:18}}>✅</span>
+                    <span style={{fontSize:18}}><span className="ic ic-revisado" aria-hidden="true"/></span>
                     <div style={{flex:1}}>
                       <p style={{margin:0,color:"var(--brand-primary)",fontWeight:600,fontSize:12}}>{axtonMap.name}</p>
-                      <p style={{margin:0,color:"var(--text-muted)",fontSize:11}}>{axtonMap.concepts.length} conceptos · Actualizado: {axtonMap.updated}</p>
+                      <p style={{margin:0,color:"var(--text-muted)",fontSize:12}}>{axtonMap.concepts.length} conceptos · Actualizado: {axtonMap.updated}</p>
                     </div>
-                    <button onClick={()=>{if(confirm("¿Limpiar mapa Axton?"))setAxtonMap(null);}} style={{fontSize:11,color:"#f87171",background:"none",border:"none",cursor:"pointer"}}>🗑 Limpiar</button>
+                    <button onClick={()=>{if(confirm("¿Limpiar mapa Axton?"))setAxtonMap(null);}} style={{fontSize:12,color:"var(--accent-error)",background:"none",border:"none",cursor:"pointer"}}><span className="ic ic-borrar" aria-hidden="true"/> Limpiar</button>
                   </div>
-                  <div style={{maxHeight:200,overflow:"auto",borderRadius:6,border:"1px solid #334155"}}>
+                  <div style={{maxHeight:200,overflow:"auto",borderRadius:6,border:"1px solid var(--border)"}}>
                     <table className="preview-table">
                       <thead><tr><th>ID</th><th>Nombre</th><th>Grupo</th><th>Tipo Axton</th><th>Tipo Valor</th></tr></thead>
                       <tbody>{axtonMap.concepts.slice(0,100).map((c,i)=>(
                         <tr key={i}>
-                          <td style={{fontFamily:"monospace",color:"#60a5fa"}}>{c.id}</td>
+                          <td style={{fontFamily:"monospace",color:"var(--accent-info)"}}>{c.id}</td>
                           <td>{c.nombre}</td>
-                          <td style={{fontSize:10,color:"var(--text-muted)"}}>{c.grupo}</td>
-                          <td style={{fontSize:10,color:"var(--text-dim)"}}>{c.tipoAxton}</td>
+                          <td style={{fontSize:12,color:"var(--text-muted)"}}>{c.grupo}</td>
+                          <td style={{fontSize:12,color:"var(--text-dim)"}}>{c.tipoAxton}</td>
                           <td>
                             <button onClick={()=>toggleTipoManual(axtonMap,setAxtonMap,i)}
-                              style={{fontSize:10,padding:"1px 6px",borderRadius:4,cursor:"pointer",border:"none",fontWeight:600,
+                              style={{fontSize:12,padding:"1px 6px",borderRadius:4,cursor:"pointer",border:"none",fontWeight:600,
                                 background:c.tipoValor==="cantidad"?"rgba(34,211,238,.15)":"rgba(30,58,95,.22)",
-                                color:c.tipoValor==="cantidad"?"var(--brand-primary)":"#93c5fd"}}>
+                                color:c.tipoValor==="cantidad"?"var(--brand-primary)":"var(--accent-info)"}}>
                               {c.tipoValor==="cantidad"?"# Cantidad":"$ Monto"}{c.tipoManual?"*":""}
                             </button>
                           </td>
                         </tr>
                       ))}</tbody>
                     </table>
-                    {axtonMap.concepts.length>100&&<p style={{fontSize:11,color:"var(--text-dim)",textAlign:"center",padding:6}}>... y {axtonMap.concepts.length-100} más</p>}
+                    {axtonMap.concepts.length>100&&<p style={{fontSize:12,color:"var(--text-dim)",textAlign:"center",padding:6}}>... y {axtonMap.concepts.length-100} más</p>}
                   </div>
-                  <p style={{fontSize:10,color:"var(--border-strong)",marginTop:6}}>* = modificado manualmente · Click en el tipo para cambiarlo</p>
+                  <p style={{fontSize:12,color:"var(--border-strong)",marginTop:6}}>* = modificado manualmente · Click en el tipo para cambiarlo</p>
                 </div>
               ):(
-                <label style={{display:"flex",alignItems:"center",gap:12,border:"1px dashed #2563eb",borderRadius:10,padding:14,cursor:"pointer",background:"rgba(37,99,235,.05)"}}>
+                <label style={{display:"flex",alignItems:"center",gap:12,border:"1px dashed var(--accent-info)",borderRadius:10,padding:14,cursor:"pointer",background:"rgba(37,99,235,.05)"}}>
                   <input type="file" accept=".xlsx,.xls,.csv" style={{display:"none"}}
                     onChange={e=>{const f=e.target.files?.[0];if(f)handleAxtonMapFile(f);e.target.value="";}}/>
-                  <span style={{fontSize:26}}>📁</span>
+                  <span style={{fontSize:26}}><span className="ic ic-carpeta" aria-hidden="true"/></span>
                   <div>
-                    <p style={{margin:0,fontSize:12,color:"#93c5fd",fontWeight:500}}>Subir ReporteConceptos.xlsx (Axton)</p>
-                    <p style={{margin:0,fontSize:11,color:"var(--text-dim)"}}>Auto-detecta columnas Numero/Concepto/Tipo/Grupo · Infiere tipo de valor por nombre</p>
+                    <p style={{margin:0,fontSize:12,color:"var(--accent-info)",fontWeight:500}}>Subir ReporteConceptos.xlsx (Axton)</p>
+                    <p style={{margin:0,fontSize:12,color:"var(--text-dim)"}}>Auto-detecta columnas Numero/Concepto/Tipo/Grupo · Infiere tipo de valor por nombre</p>
                   </div>
                 </label>
               )}
@@ -2636,28 +2664,28 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
           <div style={{maxWidth:1100,margin:"0 auto"}}>
             <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:20}}>
               <h2 style={{fontSize:20,fontWeight:700,color:"var(--text-bright)",margin:0}}>Historial</h2>
-              {history.length>0&&<button onClick={()=>{if(confirm("¿Borrar todo?"))setHistory([]);}} style={{fontSize:12,color:"#f87171",background:"none",border:"none",cursor:"pointer"}}>🗑 Borrar todo</button>}
+              {history.length>0&&<button onClick={()=>{if(confirm("¿Borrar todo?"))setHistory([]);}} style={{fontSize:12,color:"var(--accent-error)",background:"none",border:"none",cursor:"pointer"}}><span className="ic ic-borrar" aria-hidden="true"/> Borrar todo</button>}
             </div>
             {!history.length?(
               <div style={{textAlign:"center",padding:"80px 0",color:"var(--text-dim)"}}>
-                <div style={{fontSize:48,marginBottom:14}}>📜</div>
+                <div style={{fontSize:48,marginBottom:14}}><span className="ic ic-reloj" aria-hidden="true"/></div>
                 <p>Los archivos generados aparecerán acá</p>
               </div>
             ):(
-              <div style={{borderRadius:12,border:"1px solid #334155",overflow:"hidden"}}>
+              <div style={{borderRadius:12,border:"1px solid var(--border)",overflow:"hidden"}}>
                 <table className="preview-table" style={{fontSize:13}}>
                   <thead><tr>{["Fecha","Cliente","Sistema","ERP Origen","Período","Filas","Err.","Adv.","Archivo"].map(h=><th key={h}>{h}</th>)}</tr></thead>
                   <tbody>
                     {history.map(h=>(
                       <tr key={h.id}>
-                        <td style={{fontSize:11,color:"var(--text-muted)"}}>{h.date}</td>
+                        <td style={{fontSize:12,color:"var(--text-muted)"}}>{h.date}</td>
                         <td style={{color:"var(--text-bright)",fontWeight:500}}>{h.client}</td>
                         <td><span style={{...S.pill(SYSTEMS[h.system]?.text||"var(--text-muted)",SYSTEMS[h.system]?.bg||"var(--border)",SYSTEMS[h.system]?.border||"var(--border)")}}>{SYSTEMS[h.system]?.badge||h.system?.toUpperCase()||"—"}</span></td>
-                        <td style={{fontSize:11,color:"var(--text-muted)"}}>{SOURCE_ERPS[h.sourceErp]?.label||"—"}</td>
+                        <td style={{fontSize:12,color:"var(--text-muted)"}}>{SOURCE_ERPS[h.sourceErp]?.label||"—"}</td>
                         <td>{h.period}</td><td>{h.rows}</td>
-                        <td style={{color:h.errors>0?"#f87171":"var(--brand-primary)"}}>{h.errors}</td>
-                        <td style={{color:h.warnings>0?"#fbbf24":"var(--text-muted)"}}>{h.warnings}</td>
-                        <td style={{fontSize:11,color:"var(--brand-primary)",fontFamily:"monospace"}}>{h.file}</td>
+                        <td style={{color:h.errors>0?"var(--accent-error)":"var(--brand-primary)"}}>{h.errors}</td>
+                        <td style={{color:h.warnings>0?"var(--accent-warning)":"var(--text-muted)"}}>{h.warnings}</td>
+                        <td style={{fontSize:12,color:"var(--brand-primary)",fontFamily:"monospace"}}>{h.file}</td>
                       </tr>
                     ))}
                   </tbody>
@@ -2672,8 +2700,8 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
       {modal&&editCli&&(
         <div style={{position:"fixed",inset:0,background:"rgba(0,0,0,.75)",display:"flex",alignItems:"center",justifyContent:"center",zIndex:50,padding:16}}
           onClick={e=>{if(e.target===e.currentTarget){setModal(false);setEditCli(null);}}}>
-          <div style={{background:"var(--bg-card)",borderRadius:16,border:"1px solid #475569",width:"100%",maxWidth:560,maxHeight:"90vh",overflow:"auto"}}>
-            <div style={{padding:20,borderBottom:"1px solid #334155",display:"flex",justifyContent:"space-between",alignItems:"center",position:"sticky",top:0,background:"var(--bg-card)",zIndex:10}}>
+          <div style={{background:"var(--bg-card)",borderRadius:16,border:"1px solid var(--border-strong)",width:"100%",maxWidth:560,maxHeight:"90vh",overflow:"auto"}}>
+            <div style={{padding:20,borderBottom:"1px solid var(--border)",display:"flex",justifyContent:"space-between",alignItems:"center",position:"sticky",top:0,background:"var(--bg-card)",zIndex:10}}>
               <h3 style={{fontSize:17,fontWeight:700,color:"var(--text-bright)",margin:0}}>{editCli.id&&clients.find(x=>x.id===editCli.id)?"Editar cliente":"Nuevo cliente"}</h3>
               <button onClick={()=>{setModal(false);setEditCli(null);}} style={{color:"var(--text-muted)",background:"none",border:"none",fontSize:20,cursor:"pointer",lineHeight:1}}>✕</button>
             </div>
@@ -2683,7 +2711,7 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                 <Field label="Nombre corto (archivos)" value={editCli.shortName} onChange={v=>setEditCli(p=>({...p,shortName:v}))} placeholder="ej: COELSA"/>
               </div>
               <div style={{marginBottom:14}}>
-                <label style={{display:"block",fontSize:11,color:"var(--text-muted)",marginBottom:8,textTransform:"uppercase",letterSpacing:1,fontWeight:700}}>Sistema de liquidación *</label>
+                <label style={{display:"block",fontSize:12,color:"var(--text-muted)",marginBottom:8,fontWeight:700}}>Sistema de liquidación *</label>
                 <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:8}}>
                   {Object.entries(SYSTEMS).map(([k,s])=>(
                     <button key={k} onClick={()=>setEditCli(p=>({...p,system:k}))}
@@ -2701,9 +2729,9 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                   <Field label="Convenio / U.O." value={editCli.convenio||""} onChange={v=>setEditCli(p=>({...p,convenio:v}))} placeholder="ej: FUERA DE CONVENIO"/>
                 </div>
               )}
-              <p style={{fontSize:11,color:"var(--border-strong)",fontStyle:"italic",marginTop:8}}>Los conceptos se cargan desde el mapa de conceptos al procesar.</p>
+              <p style={{fontSize:12,color:"var(--border-strong)",fontStyle:"italic",marginTop:8}}>Los conceptos se cargan desde el mapa de conceptos al procesar.</p>
             </div>
-            <div style={{padding:20,borderTop:"1px solid #334155",display:"flex",gap:10,justifyContent:"flex-end"}}>
+            <div style={{padding:20,borderTop:"1px solid var(--border)",display:"flex",gap:10,justifyContent:"flex-end"}}>
               <button onClick={()=>{setModal(false);setEditCli(null);}} style={{...S.btn,...S.btnSecondary}}>Cancelar</button>
               <button onClick={()=>saveClient(editCli)} disabled={!editCli.name.trim()}
                 style={{...S.btn,...S.btnPrimary,opacity:editCli.name.trim()?1:.4,fontWeight:700}}>Guardar cliente</button>
@@ -2715,8 +2743,8 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
       {/* ═══ NÓMINA MAP MODAL ═══ */}
       {nominaMapModal&&(
         <div style={{position:"fixed",inset:0,background:"rgba(0,0,0,0.7)",display:"flex",alignItems:"center",justifyContent:"center",zIndex:50,padding:16}}>
-          <div style={{background:"var(--bg-card)",borderRadius:16,border:"1px solid #475569",width:"100%",maxWidth:520,overflow:"hidden"}}>
-            <div style={{padding:"18px 20px",borderBottom:"1px solid #334155",display:"flex",justifyContent:"space-between",alignItems:"center"}}>
+          <div style={{background:"var(--bg-card)",borderRadius:16,border:"1px solid var(--border-strong)",width:"100%",maxWidth:520,overflow:"hidden"}}>
+            <div style={{padding:"18px 20px",borderBottom:"1px solid var(--border)",display:"flex",justifyContent:"space-between",alignItems:"center"}}>
               <div>
                 <h3 style={{margin:0,fontSize:15,fontWeight:700,color:"var(--text-bright)"}}>Confirmar mapeo de columnas</h3>
                 <p style={{margin:"3px 0 0",fontSize:12,color:"var(--text-dim)"}}>Verificá que cada campo apunte a la columna correcta</p>
@@ -2731,27 +2759,27 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                 {key:"fechaIngreso",label:"Fecha de ingreso"},
               ].map(({key,label,required})=>(
                 <div key={key}>
-                  <label style={{display:"block",fontSize:11,color:"var(--text-muted)",marginBottom:5,textTransform:"uppercase",letterSpacing:"0.06em",fontWeight:600}}>{label}</label>
+                  <label style={{display:"block",fontSize:12,color:"var(--text-muted)",marginBottom:5,letterSpacing:"0.06em",fontWeight:600}}>{label}</label>
                   <select
                     value={nominaMapModal[key]}
                     onChange={e=>setNominaMapModal(p=>({...p,[key]:parseInt(e.target.value)}))}
-                    style={{width:"100%",background:"var(--bg-base)",border:`1px solid ${required&&nominaMapModal[key]<0?"#ef4444":"var(--border)"}`,color:"var(--text)",borderRadius:8,padding:"8px 10px",fontSize:13,outline:"none"}}>
+                    style={{width:"100%",background:"var(--bg-base)",border:`1px solid ${required&&nominaMapModal[key]<0?"var(--accent-error)":"var(--border)"}`,color:"var(--text)",borderRadius:8,padding:"8px 10px",fontSize:13,outline:"none"}}>
                     <option value={-1}>— sin mapear —</option>
                     {nominaMapModal.hdrs.map((h,i)=>(
                       <option key={i} value={h.idx}>{h.label}</option>
                     ))}
                   </select>
                   {required&&nominaMapModal[key]<0&&(
-                    <p style={{fontSize:11,color:"#ef4444",margin:"3px 0 0"}}>Campo requerido</p>
+                    <p style={{fontSize:12,color:"var(--accent-error)",margin:"3px 0 0"}}>Campo requerido</p>
                   )}
                 </div>
               ))}
               <div style={{background:"var(--bg-base)",borderRadius:8,padding:"10px 12px",marginTop:4}}>
-                <p style={{fontSize:11,color:"var(--text-dim)",margin:"0 0 6px",fontWeight:600,textTransform:"uppercase",letterSpacing:"0.05em"}}>Vista previa (3 filas)</p>
+                <p style={{fontSize:12,color:"var(--text-dim)",margin:"0 0 6px",fontWeight:600,letterSpacing:"0.05em"}}>Vista previa (3 filas)</p>
                 <div style={{overflowX:"auto"}}>
-                  <table style={{width:"100%",fontSize:11,borderCollapse:"collapse"}}>
+                  <table style={{width:"100%",fontSize:12,borderCollapse:"collapse"}}>
                     <thead>
-                      <tr style={{borderBottom:"1px solid #1e293b"}}>
+                      <tr style={{borderBottom:"1px solid var(--border)"}}>
                         {["Legajo","Nombre","U.O.","Fecha Ingreso"].map(h=>(
                           <th key={h} style={{padding:"3px 8px",textAlign:"left",color:"var(--border-strong)",fontWeight:600}}>{h}</th>
                         ))}
@@ -2771,12 +2799,12 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                 </div>
               </div>
             </div>
-            <div style={{padding:"14px 20px",borderTop:"1px solid #334155",display:"flex",gap:10,justifyContent:"flex-end"}}>
+            <div style={{padding:"14px 20px",borderTop:"1px solid var(--border)",display:"flex",gap:10,justifyContent:"flex-end"}}>
               <button onClick={()=>setNominaMapModal(null)} style={{padding:"8px 18px",background:"var(--border)",border:"none",color:"var(--text)",borderRadius:8,fontSize:13,cursor:"pointer"}}>Cancelar</button>
               <button
                 onClick={()=>confirmNominaMap(nominaMapModal)}
                 disabled={nominaMapModal.legajo<0}
-                style={{padding:"8px 18px",background:nominaMapModal.legajo>=0?"var(--brand-primary)":"var(--border)",border:"none",color:nominaMapModal.legajo>=0?"#fff":"var(--text-dim)",borderRadius:8,fontSize:13,fontWeight:700,cursor:nominaMapModal.legajo>=0?"pointer":"not-allowed"}}>
+                style={{padding:"8px 18px",background:nominaMapModal.legajo>=0?"var(--brand-primary)":"var(--border)",border:"none",color:nominaMapModal.legajo>=0?"var(--brand-on-primary)":"var(--text-dim)",borderRadius:8,fontSize:13,fontWeight:700,cursor:nominaMapModal.legajo>=0?"pointer":"not-allowed"}}>
                 Importar nómina →
               </button>
             </div>
@@ -2787,8 +2815,8 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
       {/* ═══ CONCEPT MAP MODAL ═══ */}
       {conceptMapModal&&(
         <div style={{position:"fixed",inset:0,background:"rgba(0,0,0,0.75)",display:"flex",alignItems:"center",justifyContent:"center",zIndex:50,padding:16}}>
-          <div style={{background:"var(--bg-card)",borderRadius:16,border:"1px solid #475569",width:"100%",maxWidth:520,overflow:"hidden"}}>
-            <div style={{padding:"18px 20px",borderBottom:"1px solid #334155",display:"flex",justifyContent:"space-between",alignItems:"center"}}>
+          <div style={{background:"var(--bg-card)",borderRadius:16,border:"1px solid var(--border-strong)",width:"100%",maxWidth:520,overflow:"hidden"}}>
+            <div style={{padding:"18px 20px",borderBottom:"1px solid var(--border)",display:"flex",justifyContent:"space-between",alignItems:"center"}}>
               <div>
                 <h3 style={{margin:0,fontSize:15,fontWeight:700,color:"var(--text-bright)"}}>Mapeo de columnas — Conceptos</h3>
                 <p style={{margin:"3px 0 0",fontSize:12,color:"var(--text-dim)"}}>Hoja: <span style={{color:"var(--brand-primary)"}}>{conceptMapModal.sheetName}</span></p>
@@ -2803,27 +2831,27 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                 {key:"tipo",   label:"Tipo / Grupo (Remunerativo, etc.)"},
               ].map(({key,label,required})=>(
                 <div key={key}>
-                  <label style={{display:"block",fontSize:11,color:"var(--text-muted)",marginBottom:5,textTransform:"uppercase",letterSpacing:"0.06em",fontWeight:600}}>{label}</label>
+                  <label style={{display:"block",fontSize:12,color:"var(--text-muted)",marginBottom:5,letterSpacing:"0.06em",fontWeight:600}}>{label}</label>
                   <select
                     value={conceptMapModal[key]}
                     onChange={e=>setConceptMapModal(p=>({...p,[key]:parseInt(e.target.value)}))}
-                    style={{width:"100%",background:"var(--bg-base)",border:`1px solid ${required&&conceptMapModal[key]<0?"#ef4444":"var(--border)"}`,color:"var(--text)",borderRadius:8,padding:"8px 10px",fontSize:13,outline:"none"}}>
+                    style={{width:"100%",background:"var(--bg-base)",border:`1px solid ${required&&conceptMapModal[key]<0?"var(--accent-error)":"var(--border)"}`,color:"var(--text)",borderRadius:8,padding:"8px 10px",fontSize:13,outline:"none"}}>
                     <option value={-1}>— sin mapear —</option>
                     {conceptMapModal.hdrs.map((h,i)=>(
                       <option key={i} value={h.idx}>{h.label}</option>
                     ))}
                   </select>
                   {required&&conceptMapModal[key]<0&&(
-                    <p style={{fontSize:11,color:"#ef4444",margin:"3px 0 0"}}>Campo requerido</p>
+                    <p style={{fontSize:12,color:"var(--accent-error)",margin:"3px 0 0"}}>Campo requerido</p>
                   )}
                 </div>
               ))}
               <div style={{background:"var(--bg-base)",borderRadius:8,padding:"10px 12px",marginTop:4}}>
-                <p style={{fontSize:11,color:"var(--text-dim)",margin:"0 0 6px",fontWeight:600,textTransform:"uppercase",letterSpacing:"0.05em"}}>Vista previa (3 filas)</p>
+                <p style={{fontSize:12,color:"var(--text-dim)",margin:"0 0 6px",fontWeight:600,letterSpacing:"0.05em"}}>Vista previa (3 filas)</p>
                 <div style={{overflowX:"auto"}}>
-                  <table style={{width:"100%",fontSize:11,borderCollapse:"collapse"}}>
+                  <table style={{width:"100%",fontSize:12,borderCollapse:"collapse"}}>
                     <thead>
-                      <tr style={{borderBottom:"1px solid #1e293b"}}>
+                      <tr style={{borderBottom:"1px solid var(--border)"}}>
                         {["ID","Nombre","Unidad","Tipo"].map(h=>(
                           <th key={h} style={{padding:"3px 8px",textAlign:"left",color:"var(--border-strong)",fontWeight:600}}>{h}</th>
                         ))}
@@ -2843,13 +2871,13 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                 </div>
               </div>
             </div>
-            <div style={{padding:"14px 20px",borderTop:"1px solid #334155",display:"flex",gap:10,justifyContent:"flex-end"}}>
+            <div style={{padding:"14px 20px",borderTop:"1px solid var(--border)",display:"flex",gap:10,justifyContent:"flex-end"}}>
               <button onClick={()=>setConceptMapModal(null)} style={{padding:"8px 18px",background:"var(--border)",border:"none",color:"var(--text)",borderRadius:8,fontSize:13,cursor:"pointer"}}>Cancelar</button>
               <button
                 onClick={()=>confirmConceptMap(conceptMapModal)}
                 disabled={conceptMapModal.id<0||conceptMapModal.nombre<0}
                 style={{padding:"8px 18px",background:conceptMapModal.id>=0&&conceptMapModal.nombre>=0?"var(--brand-primary)":"var(--border)",border:"none",
-                  color:conceptMapModal.id>=0&&conceptMapModal.nombre>=0?"#fff":"var(--text-dim)",borderRadius:8,fontSize:13,fontWeight:700,
+                  color:conceptMapModal.id>=0&&conceptMapModal.nombre>=0?"var(--brand-on-primary)":"var(--text-dim)",borderRadius:8,fontSize:13,fontWeight:700,
                   cursor:conceptMapModal.id>=0&&conceptMapModal.nombre>=0?"pointer":"not-allowed"}}>
                 Importar conceptos →
               </button>
