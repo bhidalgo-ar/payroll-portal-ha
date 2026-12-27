@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "actualizado": "2026-12-27",
+    "nota": "Convenios que liquida el equipo, para destacarlos en Normativa reciente. Sin nombres de clientes: este repo es público. \"sindicato\": textos que identifican al firmante en el resumen oficial, en minúscula y sin tildes."
+  },
+  "convenios": [
+    {
+      "nombre": "Comercio",
+      "sindicato": [
+        "empleados de comercio"
+      ]
+    },
+    {
+      "nombre": "Camioneros",
+      "sindicato": [
+        "camioneros",
+        "choferes de camiones"
+      ]
+    },
+    {
+      "nombre": "Carga y descarga",
+      "sindicato": [
+        "carga y descarga"
+      ]
+    },
+    {
+      "nombre": "SMATA",
+      "sindicato": [
+        "mecanicos y afines",
+        "smata"
+      ]
+    },
+    {
+      "nombre": "Plásticos",
+      "sindicato": [
+        "plastico"
+      ]
+    },
+    {
+      "nombre": "Viajantes",
+      "sindicato": [
+        "viajantes"
+      ]
+    },
+    {
+      "nombre": "UOM",
+      "sindicato": [
+        "union obrera metalurgica"
+      ]
+    },
+    {
+      "nombre": "ASIMRA",
+      "sindicato": [
+        "supervisores de la industria metalmecanica",
+        "asimra"
+      ]
+    },
+    {
+      "nombre": "Sanidad (ATSA)",
+      "sindicato": [
+        "trabajadores de la sanidad"
+      ]
+    },
+    {
+      "nombre": "Vitivinícolas",
+      "sindicato": [
+        "vitivinicol"
+      ]
+    },
+    {
+      "nombre": "Petroleros privados",
+      "sindicato": [
+        "petroler",
+        "petroleo y gas privado"
+      ]
+    }
+  ]
+}

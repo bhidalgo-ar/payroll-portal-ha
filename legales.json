@@ -1,36 +1,41 @@
 {
   "meta": {
-    "actualizado": "2026-10-05",
+    "actualizado": "2026-12-27",
     "carpeta": "https://bhidalgo.sharepoint.com/sites/Payroll/Documentos%20compartidos/General/Informaci%C3%B3n%20Legal",
-    "nota": "Cargado a mano desde la carpeta Información Legal de SharePoint (sitio Payroll)."
+    "nota": "Cargado a mano desde la carpeta Información Legal de SharePoint (sitio Payroll). \"titulo\" es lo que muestra el portal; \"nombre\" es el nombre del archivo o carpeta."
   },
   "items": [
     {
       "nombre": "Art 245 LCT",
+      "titulo": "Art. 245 LCT: base de cálculo de la indemnización",
       "tipo": "carpeta",
       "modificado": "2026-09-30",
       "url": "https://bhidalgo.sharepoint.com/sites/Payroll/Documentos%20compartidos/General/Informaci%C3%B3n%20Legal/Art%20245%20LCT"
     },
     {
       "nombre": "FAL",
+      "titulo": "Fondo de Asistencia Laboral (FAL): novedades e informes",
       "tipo": "carpeta",
       "modificado": "2026-09-30",
       "url": "https://bhidalgo.sharepoint.com/sites/Payroll/Documentos%20compartidos/General/Informaci%C3%B3n%20Legal/FAL"
     },
     {
       "nombre": "Informe Nuevo Recibo de Sueldo - Clientes.pdf",
+      "titulo": "Nuevo recibo de sueldo (Decreto 407/2026): informe para clientes",
       "tipo": "pdf",
       "modificado": "2026-07-31",
       "url": "https://bhidalgo.sharepoint.com/sites/Payroll/Documentos%20compartidos/General/Informaci%C3%B3n%20Legal/Informe%20Nuevo%20Recibo%20de%20Sueldo%20-%20Clientes.pdf"
     },
     {
       "nombre": "informe_decreto_612_interno.pdf",
+      "titulo": "Aportes y contribuciones en convenios (Decreto 612/2026): análisis interno",
       "tipo": "pdf",
       "modificado": "2026-07-21",
       "url": "https://bhidalgo.sharepoint.com/sites/Payroll/Documentos%20compartidos/General/Informaci%C3%B3n%20Legal/informe_decreto_612_interno.pdf"
     },
     {
       "nombre": "informe_recibo_interno.pdf",
+      "titulo": "Nuevo recibo de sueldo (Decreto 407/2026): análisis interno",
       "tipo": "pdf",
       "modificado": "2026-07-17",
       "url": "https://bhidalgo.sharepoint.com/sites/Payroll/Documentos%20compartidos/General/Informaci%C3%B3n%20Legal/informe_recibo_interno.pdf"

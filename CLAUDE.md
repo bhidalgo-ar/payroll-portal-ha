@@ -10,6 +10,8 @@ Publicado con GitHub Pages en **https://bhidalgo-ar.github.io/payroll-portal-ha/
 | `index.html` | El portal. **Es un bundle**: una de las líneas del `<head>` externo es un string JSON con todo el template. Ver §5. |
 | `apps.json` | Catálogo de herramientas. Fuente de verdad de versión, estado y fechas. |
 | `cumpleanios.json`, `frases.json`, `vencimientos.json` | Datos que el portal lee en runtime. `vencimientos.json` alimenta las fichas F.931 del calendario laboral. Ver §9. |
+| `convenios.json` | Convenios que liquida el equipo, para destacarlos en "Normativa reciente". Sin nombres de clientes. Ver §10. |
+| `legales.json` | "Actualizaciones legales". `titulo` es lo que se ve en el portal; `nombre`, el nombre real del archivo o carpeta en SharePoint. |
 | `feriados.json` | Feriados nacionales y días no laborables. El portal lo lee para el calendario laboral y los días hábiles del mes; además lo usa `scripts/validar-vencimientos.mjs`. Ver §9. |
 | `indicadores.json` | Indicadores del mes (SMVM, bases SIPA, IPC, movilidad) que el portal lee en runtime para la tarjeta "Indicadores del mes". Ver §10. |
 | `musica.json` | Listas de YouTube y Spotify de "Música del equipo". Cada una lleva `nombre` (vacío = "Lista de YouTube/Spotify"), `url` (el link normal que se comparte; el portal arma el reproductor) y `recomendadaPor` (vacío si no se sabe, nunca inventarlo). Las recomendaciones llegan por mail a gesposito@bhidalgo.com.ar (botón "Recomendar una lista") y se cargan a mano. |
@@ -272,11 +274,13 @@ citada para esa fecha; si el documento no se pudo abrir completo, `meta.nota` lo
 ### `vencimientos.json`
 
 Lo lee el portal (mismo `loadData` que `apps.json`). Ya no hay bloque "Próximos
-vencimientos" en el hero: las obligaciones F.931 se muestran como fichas por grupo de
+vencimientos" en el hero: las obligaciones F.931 y SICORE se muestran como fichas por grupo de
 terminación dentro del **calendario laboral de 2 semanas** (desde el lunes de la semana
-actual), junto con los feriados de `feriados.json`; debajo van siempre el próximo F.931 con
-sus tres fechas (aunque no entre en las dos semanas) y una línea con el próximo feriado
-fuera de la vista. Si el archivo falta o está roto, el calendario se muestra sin
+actual; sábado y domingo, desde el lunes siguiente), junto con los feriados de
+`feriados.json`; debajo van siempre el próximo F.931 y el próximo SICORE con sus fechas
+(aunque no entren en las dos semanas; si coinciden en días y terminaciones, en un solo
+bloque) y una línea con el próximo feriado fuera de la vista. SICORE se reconoce por el `id`
+(`sicore-q1-AAAA-MM`, `sicore-q2-AAAA-MM`): respetarlo al cargar. Si el archivo falta o está roto, el calendario se muestra sin
 fichas de vencimiento.
 
 ```jsonc
@@ -471,6 +475,11 @@ literal.
   una fila, con quién firma cada uno. Los nombres los lee `partesAcuerdo()` del `resumen`
   oficial ("CELEBRADO ENTRE … POR LA PARTE SINDICAL, Y … POR LA PARTE EMPLEADORA"); si el texto
   no sigue esa fórmula, la norma va sola con su resumen completo. No se cargan a mano.
+- Los acuerdos de convenios que liquidamos van primero y con su etiqueta; el resto queda
+  plegado. La lista sale de `convenios.json` (`nombre` y `sindicato`: textos que identifican al
+  firmante en el resumen oficial, en minúscula y sin tildes). Un acuerdo firmado con una sola
+  empresa no se marca, porque no alcanza al resto de la actividad. **Nunca poner nombres de
+  clientes en ese archivo: el repo es público.** Si falta o está roto, se ven todos sin marcar.
 - El portal resalta con "HOY" las normas con `fecha` igual a la fecha real del día. Si el
   archivo falta o está roto, la sección muestra "No hay normativa cargada por ahora".
 
