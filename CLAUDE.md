@@ -44,6 +44,11 @@ cambiar el catálogo alcanza con editar `apps.json` y pushear** — no hay build
 }
 ```
 
+En el inicio las apps se muestran agrupadas por `categoria`, con su `descripcion` y la fecha de
+`actualizado`; la versión aparece al dejar el mouse encima. En el celular van antes que el
+calendario. El buscador (Ctrl K) busca además en vencimientos, indicadores, normativa y
+documentos de `legales.json`.
+
 `meta.diasReciente` (hoy 7) es la ventana en días para destacar novedades.
 
 ## 3. Versión, cambios y orden (criterio único, reemplaza al anterior)
@@ -260,8 +265,9 @@ citada para esa fecha; si el documento no se pudo abrir completo, `meta.nota` lo
 Lo lee el portal (mismo `loadData` que `apps.json`). Ya no hay bloque "Próximos
 vencimientos" en el hero: las obligaciones F.931 se muestran como fichas por grupo de
 terminación dentro del **calendario laboral de 2 semanas** (desde el lunes de la semana
-actual), junto con los feriados de `feriados.json`; debajo, una línea con el próximo
-feriado fuera de la vista. Si el archivo falta o está roto, el calendario se muestra sin
+actual), junto con los feriados de `feriados.json`; debajo van siempre el próximo F.931 con
+sus tres fechas (aunque no entre en las dos semanas) y una línea con el próximo feriado
+fuera de la vista. Si el archivo falta o está roto, el calendario se muestra sin
 fichas de vencimiento.
 
 ```jsonc
@@ -399,7 +405,8 @@ Advertencia: vencimiento en sábado o domingo, o en un año que `feriados.json` 
 }
 ```
 
-La tarjeta "Indicadores del mes" muestra **dos columnas**, elegidas por la fecha real (hora
+La tarjeta "Indicadores del mes" es una tabla: cada norma se cita una sola vez abajo, con los
+indicadores que salen de ella. Muestra **dos columnas**, elegidas por la fecha real (hora
 local):
 
 - Del día 1 al 10 (inclusive): el mes anterior ("Mes anterior") y el mes en curso
@@ -415,7 +422,7 @@ el día 10 del mes siguiente**; recién después se puede sacar. Los `id` establ
 
 **Regla dura:** un indicador sólo se carga desde fuente oficial, con `fuente` y `cita`
 literal. Si no se pudo verificar, no se carga: la celda muestra "—" con "Pendiente de
-publicación oficial" (las filas base SMVM, base mínima y máxima SIPA e IPC salen siempre). El mes
+publicación oficial" al dejar el mouse encima y la aclaración "— todavía sin publicar" abajo (las filas base SMVM, base mínima y máxima SIPA e IPC salen siempre). El mes
 siguiente se completa a medida que sale cada norma; no se copia el valor del mes anterior.
 Si el archivo falta o está roto, todo sale en "—".
 
@@ -451,6 +458,10 @@ literal.
   designaciones).
 - El `resumen` se copia tal cual de InfoLEG (argentina.gob.ar/normativa); **no se redacta**.
   Si no hay resumen oficial, se omite el campo.
+- Los acuerdos de "Convenciones colectivas de trabajo" del mismo día y organismo se agrupan en
+  una fila, con quién firma cada uno. Los nombres los lee `partesAcuerdo()` del `resumen`
+  oficial ("CELEBRADO ENTRE … POR LA PARTE SINDICAL, Y … POR LA PARTE EMPLEADORA"); si el texto
+  no sigue esa fórmula, la norma va sola con su resumen completo. No se cargan a mano.
 - El portal resalta con "HOY" las normas con `fecha` igual a la fecha real del día. Si el
   archivo falta o está roto, la sección muestra "No hay normativa cargada por ahora".
 
