@@ -1,20 +1,37 @@
 [
   {
+    "nombre": "Julieta Gómez",
+    "fecha": "01-03",
+    "iniciales": "JG",
+    "area": "Administración",
+    "foto": "cumpleanios/32.jpg"
+  },
+  {
     "nombre": "Susana Romano",
     "fecha": "01-11",
-    "iniciales": "SR"
+    "iniciales": "SR",
+    "foto": "cumpleanios/30.jpg"
   },
   {
     "nombre": "Eileen Elliff",
     "fecha": "01-16",
     "iniciales": "EE",
-    "area": "Payroll"
+    "area": "Payroll",
+    "foto": "cumpleanios/29.jpg"
+  },
+  {
+    "nombre": "Flor Sosa",
+    "fecha": "01-22",
+    "iniciales": "FS",
+    "area": "Eventuales",
+    "foto": "cumpleanios/35.jpg"
   },
   {
     "nombre": "Feli Bermudez",
     "fecha": "01-29",
     "iniciales": "FB",
-    "area": "Administración"
+    "area": "Eventuales",
+    "foto": "cumpleanios/33.jpg"
   },
   {
     "nombre": "Miguel Fernández",
@@ -25,69 +42,101 @@
     "nombre": "Celeste Olinik",
     "fecha": "02-22",
     "iniciales": "CO",
-    "area": "Payroll"
+    "area": "Payroll",
+    "foto": "cumpleanios/25.jpg"
   },
   {
     "nombre": "Melina Piri",
     "fecha": "02-28",
     "iniciales": "MP",
-    "area": "Payroll"
+    "area": "Payroll",
+    "foto": "cumpleanios/26.jpg"
   },
   {
-    "nombre": "Vero Labriola",
-    "fecha": "03-14",
-    "iniciales": "VL",
-    "area": "Payroll"
+    "nombre": "Andrea Costa",
+    "fecha": "03-07",
+    "iniciales": "AC",
+    "area": "Capacitación y Desarrollo",
+    "foto": "cumpleanios/27.jpg"
+  },
+  {
+    "nombre": "Laura Tomasincig",
+    "fecha": "03-20",
+    "iniciales": "LT",
+    "area": "Payroll",
+    "foto": "cumpleanios/28.jpg"
+  },
+  {
+    "nombre": "Matías Dobrowolski",
+    "fecha": "03-21",
+    "iniciales": "MD",
+    "area": "Payroll",
+    "foto": "cumpleanios/22.jpg"
   },
   {
     "nombre": "Manu Rossi",
     "fecha": "04-02",
-    "iniciales": "MR"
+    "iniciales": "MR",
+    "foto": "cumpleanios/23.jpg"
   },
   {
     "nombre": "Matías Marcus",
     "fecha": "04-08",
     "iniciales": "MM",
-    "area": "Eventuales"
+    "area": "Eventuales",
+    "foto": "cumpleanios/20.jpg"
   },
   {
     "nombre": "Florencia Marchisone",
     "fecha": "04-09",
     "iniciales": "FM",
-    "area": "Payroll"
+    "area": "Payroll",
+    "foto": "cumpleanios/38.jpg"
+  },
+  {
+    "nombre": "Constanza Ferreiro",
+    "fecha": "04-23",
+    "iniciales": "CF",
+    "area": "Eventuales",
+    "foto": "cumpleanios/21.jpg"
   },
   {
     "nombre": "Araceli Pedraza",
     "fecha": "05-04",
     "iniciales": "AP",
-    "area": "Payroll"
+    "area": "Payroll",
+    "foto": "cumpleanios/39.jpg"
   },
   {
     "nombre": "Micaela Cancellara",
     "fecha": "05-20",
     "iniciales": "MC",
-    "area": "Payroll"
+    "area": "Payroll",
+    "foto": "cumpleanios/17.jpg"
   },
   {
     "nombre": "Veronica Piasco",
     "fecha": "05-28",
     "iniciales": "VP",
-    "area": "Global Finder"
+    "area": "Global Finder",
+    "foto": "cumpleanios/19.jpg"
   },
   {
     "nombre": "Guillermo Esposito",
     "fecha": "06-17",
     "iniciales": "GE",
-    "area": "Operaciones"
+    "area": "Operaciones",
+    "foto": "cumpleanios/16.jpg"
   },
   {
     "nombre": "Juan Vitali",
     "fecha": "06-19",
     "iniciales": "JV",
-    "area": "Administración"
+    "area": "Administración",
+    "foto": "cumpleanios/18.jpg"
   },
   {
-    "nombre": "Nati Guasch",
+    "nombre": "Natacha Guasch",
     "fecha": "06-28",
     "iniciales": "NG",
     "area": "Administración"
@@ -96,71 +145,109 @@
     "nombre": "Candela Morzán",
     "fecha": "07-08",
     "iniciales": "CM",
-    "area": "Payroll"
+    "area": "Payroll",
+    "foto": "cumpleanios/10.jpg"
   },
   {
     "nombre": "Leonardo Sauter",
     "fecha": "07-13",
     "iniciales": "LS",
-    "area": "Payroll"
+    "foto": "cumpleanios/37.jpg"
   },
   {
     "nombre": "Renata Ovando",
     "fecha": "07-20",
     "iniciales": "RO",
-    "area": "Selección"
+    "area": "Selección",
+    "foto": "cumpleanios/09.jpg"
+  },
+  {
+    "nombre": "Elena Meza",
+    "fecha": "08-01",
+    "iniciales": "EM",
+    "area": "Global Finder",
+    "foto": "cumpleanios/13.jpg"
   },
   {
     "nombre": "Germán Valdez",
     "fecha": "08-22",
     "iniciales": "GV",
-    "area": "Eventuales"
+    "area": "Eventuales",
+    "foto": "cumpleanios/11.jpg"
+  },
+  {
+    "nombre": "Agustina Rivas",
+    "fecha": "09-14",
+    "iniciales": "AR",
+    "area": "Payroll",
+    "foto": "cumpleanios/12.jpg"
   },
   {
     "nombre": "Lore Librera",
     "fecha": "09-21",
     "iniciales": "LL",
-    "area": "Evaluaciones"
+    "area": "Evaluaciones",
+    "foto": "cumpleanios/15.jpg"
   },
   {
     "nombre": "Agustin Camporeale",
     "fecha": "09-24",
     "iniciales": "AC",
-    "area": "Administración"
+    "area": "Administración",
+    "foto": "cumpleanios/08.jpg"
+  },
+  {
+    "nombre": "Florencia Cazzulo",
+    "fecha": "10-01",
+    "iniciales": "FC",
+    "area": "Selección",
+    "foto": "cumpleanios/05.jpg"
+  },
+  {
+    "nombre": "María",
+    "fecha": "10-09",
+    "iniciales": "M",
+    "area": "Maestranza"
   },
   {
     "nombre": "Mónica Boggio",
     "fecha": "10-16",
     "iniciales": "MB",
-    "area": "Payroll"
+    "foto": "cumpleanios/06.jpg"
   },
   {
     "nombre": "Ariel Cabrera",
     "fecha": "10-17",
     "iniciales": "AC",
-    "area": "Administración"
+    "area": "Administración",
+    "foto": "cumpleanios/04.jpg"
   },
   {
     "nombre": "Bernardo Hidalgo",
     "fecha": "11-13",
-    "iniciales": "BH"
+    "iniciales": "BH",
+    "area": "Global Finder",
+    "foto": "cumpleanios/01.jpg"
   },
   {
     "nombre": "Vicky Guarino",
     "fecha": "11-30",
     "iniciales": "VG",
-    "area": "Selección"
+    "area": "Selección",
+    "foto": "cumpleanios/07.jpg"
   },
   {
     "nombre": "Sergio Ojeda",
     "fecha": "12-05",
     "iniciales": "SO",
-    "area": "Payroll"
+    "area": "Payroll",
+    "foto": "cumpleanios/02.jpg"
   },
   {
     "nombre": "Franco Hutmacher",
     "fecha": "12-13",
     "iniciales": "FH",
-    "area": "Payroll"
+    "area": "Payroll",
+    "foto": "cumpleanios/00.jpg"
   }
 ]

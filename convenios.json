@@ -68,10 +68,28 @@
       ]
     },
     {
-      "nombre": "Petroleros privados",
+      "nombre": "AOMA",
       "sindicato": [
-        "petroler",
-        "petroleo y gas privado"
+        "asociacion obrera minera",
+        "aoma"
+      ]
+    },
+    {
+      "nombre": "Perfumistas",
+      "sindicato": [
+        "perfumistas"
+      ]
+    },
+    {
+      "nombre": "UTA",
+      "sindicato": [
+        "tranviarios automotor"
+      ]
+    },
+    {
+      "nombre": "Estaciones de servicio",
+      "sindicato": [
+        "estaciones de servicio"
       ]
     }
   ]

@@ -9,14 +9,15 @@ Publicado con GitHub Pages en **https://bhidalgo-ar.github.io/payroll-portal-ha/
 |---|---|
 | `index.html` | El portal. **Es un bundle**: una de las líneas del `<head>` externo es un string JSON con todo el template. Ver §5. |
 | `apps.json` | Catálogo de herramientas. Fuente de verdad de versión, estado y fechas. |
-| `cumpleanios.json`, `frases.json`, `vencimientos.json` | Datos que el portal lee en runtime. `vencimientos.json` alimenta las fichas F.931 del calendario laboral. Ver §9. |
+| `frases.json`, `vencimientos.json` | Datos que el portal lee en runtime. `vencimientos.json` alimenta las fichas F.931 del calendario laboral. Ver §9. |
+| `cumpleanios.json` y `cumpleanios/` | Cada persona lleva `nombre`, `fecha` (MM-DD), `iniciales` y, si se saben, `area` y `foto` (ruta en `cumpleanios/`). Sin foto, o si no carga, se ven las iniciales. El logo sale del `area`: "Global Finder" lleva el suyo, el resto el de H&A. El repo es público: fotos y nombres nuevos, sólo con el visto bueno del responsable. |
 | `convenios.json` | Convenios que liquida el equipo, para destacarlos en "Normativa reciente". Sin nombres de clientes. Ver §10. |
 | `legales.json` | "Actualizaciones legales". `titulo` es lo que se ve en el portal; `nombre`, el nombre real del archivo o carpeta en SharePoint. |
 | `feriados.json` | Feriados nacionales y días no laborables. El portal lo lee para el calendario laboral y los días hábiles del mes; además lo usa `scripts/validar-vencimientos.mjs`. Ver §9. |
 | `indicadores.json` | Indicadores del mes (SMVM, bases SIPA, IPC, movilidad) que el portal lee en runtime para la tarjeta "Indicadores del mes". Ver §10. |
 | `musica.json` | Listas de YouTube y Spotify de "Música del equipo". Cada una lleva `nombre` (vacío = "Lista de YouTube/Spotify"), `url` (el link normal que se comparte; el portal arma el reproductor) y `recomendadaPor` (vacío si no se sabe, nunca inventarlo). Las recomendaciones llegan por mail a gesposito@bhidalgo.com.ar (botón "Recomendar una lista") y se cargan a mano. |
 | `normativa.json` | Normas recientes del Boletín Oficial ya filtradas, que el portal lee en runtime para "Normativa reciente". Ver §10. |
-| `iconos/` | SVG de los accesos rápidos (monday, Outlook, Teams). El portal los pide con la misma base que los JSON (`BASE` + fallback relativo). |
+| `iconos/` | SVG de los accesos rápidos (monday, Outlook, Teams) y los logos de la tarjeta de cumpleaños (`hya.png`, `global-finder.png`). El portal los pide con la misma base que los JSON (`BASE` + fallback relativo). |
 | `*.html` (resto) | Las herramientas en sí. Cada una es un HTML autónomo, sin backend. |
 | `scripts/validar-catalogo.mjs` | Valida `apps.json`. Corre solo vía hook al editarlo. |
 | `scripts/revisar-catalogo.mjs` | Recalcula `cambios`, `actualizado` y `version` de cada app desde su historial git y reordena el catálogo. Ver §3. |
@@ -477,8 +478,8 @@ literal.
   no sigue esa fórmula, la norma va sola con su resumen completo. No se cargan a mano.
 - Los acuerdos de convenios que liquidamos van primero y con su etiqueta; el resto queda
   plegado. La lista sale de `convenios.json` (`nombre` y `sindicato`: textos que identifican al
-  firmante en el resumen oficial, en minúscula y sin tildes). Un acuerdo firmado con una sola
-  empresa no se marca, porque no alcanza al resto de la actividad. **Nunca poner nombres de
+  firmante en el resumen oficial, en minúscula y sin tildes). Un acuerdo de esos gremios
+  firmado con una sola empresa se ve igual, con la etiqueta "una sola empresa": sólo importa si es cliente. **Nunca poner nombres de
   clientes en ese archivo: el repo es público.** Si falta o está roto, se ven todos sin marcar.
 - El portal resalta con "HOY" las normas con `fecha` igual a la fecha real del día. Si el
   archivo falta o está roto, la sección muestra "No hay normativa cargada por ahora".

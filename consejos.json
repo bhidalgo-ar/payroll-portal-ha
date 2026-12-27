@@ -164,6 +164,74 @@
     {
       "tema": "Cultura",
       "texto": "Reportar un error rápido nunca es un problema; ocultarlo sí. Si algo te parece raro, avisá a IT aunque no estés seguro."
+    },
+    {
+      "tema": "Tickets",
+      "texto": "Un buen pedido a Claude en la Ticketera dice cliente, período, legajos y qué querés recibir: una respuesta, un dato puntual o un Excel."
+    },
+    {
+      "tema": "IA",
+      "texto": "Si necesitás que Claude trabaje con datos de un cliente, pedilo por la Ticketera de Soporte (Software: Claude). No los pegues en una IA pública."
+    },
+    {
+      "tema": "Correo",
+      "texto": "No escanees un código QR que te llegó por mail para iniciar sesión o pagar. Puede llevarte a un sitio falso que en el celular cuesta más reconocer."
+    },
+    {
+      "tema": "Tickets",
+      "texto": "Claude revisa la Ticketera cada 10 minutos, de lunes a viernes de 8 a 18, y contesta en el mismo pedido."
+    },
+    {
+      "tema": "IA",
+      "texto": "Pedile a la IA que diga de dónde sale cada dato: archivo, hoja o norma. Si no lo puede decir, verificalo vos."
+    },
+    {
+      "tema": "Navegación",
+      "texto": "Si una página te pide copiar y pegar algo en Windows para demostrar que no sos un robot, cerrala. Es una forma de instalar un virus."
+    },
+    {
+      "tema": "Tickets",
+      "texto": "Si la respuesta de Claude no te sirve, contestá en ese mismo hilo y pasá el Estado a Pendiente Soporte. Hacen falta las dos cosas."
+    },
+    {
+      "tema": "IA",
+      "texto": "Contale a la IA para qué es el resultado y mostrale un ejemplo de cómo lo querés. Rinde más que un pedido de una línea."
+    },
+    {
+      "tema": "Datos",
+      "texto": "Antes de mandar un Excel, revisá filtros, columnas y hojas ocultas: pueden llevar datos de otros empleados o de otro cliente."
+    },
+    {
+      "tema": "Tickets",
+      "texto": "Para que Claude te deje un Excel, pasale una carpeta del SharePoint de Payroll. En tu OneDrive personal no puede."
+    },
+    {
+      "tema": "IA",
+      "texto": "No le pidas a una IA que sume una planilla a ojo: pedile la fórmula o el archivo, y controlá el total contra el original."
+    },
+    {
+      "tema": "Teléfono",
+      "texto": "Con IA se puede imitar una voz o un video. Si un pedido de plata o de datos llega así, cortá y llamá vos a esa persona."
+    },
+    {
+      "tema": "Tickets",
+      "texto": "Claude lee Excel, CSV, PDF e imágenes adjuntas al ticket. No abre archivos .zip y puede fallar con Word o con mails guardados."
+    },
+    {
+      "tema": "IA",
+      "texto": "Si una IA te cita una ley o una resolución, abrila en una fuente oficial antes de usarla. A veces inventa el número."
+    },
+    {
+      "tema": "Navegación",
+      "texto": "Antes de instalar una extensión en el navegador, consultá a IT: muchas pueden leer todo lo que ves en pantalla."
+    },
+    {
+      "tema": "IA",
+      "texto": "Un mail o un archivo puede traer instrucciones escondidas para la IA. Si hace algo que no le pediste, frená y avisá a IT."
+    },
+    {
+      "tema": "Tickets",
+      "texto": "¿Primera vez que le pedís algo a Claude en la Ticketera? Empezá con un pedido chico que puedas verificar."
     }
   ]
 }
