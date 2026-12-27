@@ -11,6 +11,7 @@ Publicado con GitHub Pages en **https://bhidalgo-ar.github.io/payroll-portal-ha/
 | `apps.json` | Catálogo de herramientas. Fuente de verdad de versión, estado y fechas. |
 | `frases.json`, `vencimientos.json` | Datos que el portal lee en runtime. `vencimientos.json` alimenta las fichas F.931 del calendario laboral. Ver §9. |
 | `cumpleanios.json` y `cumpleanios/` | Cada persona lleva `nombre`, `fecha` (MM-DD), `iniciales` y, si se saben, `area` y `foto` (ruta en `cumpleanios/`). Sin foto, o si no carga, se ven las iniciales. El logo sale del `area`: "Global Finder" lleva el suyo, el resto el de H&A. El repo es público: fotos y nombres nuevos, sólo con el visto bueno del responsable. |
+| `aviso.json` | Franja de aviso urgente arriba de todo: `texto`, `link` (https, opcional), `linkTexto`, `desde` y `hasta` (AAAA-MM-DD). Se ve sólo entre esas fechas, inclusive; con `texto` vacío no aparece. |
 | `convenios.json` | Convenios que liquida el equipo, para destacarlos en "Normativa reciente". Sin nombres de clientes. Ver §10. |
 | `legales.json` | "Actualizaciones legales". `titulo` es lo que se ve en el portal; `nombre`, el nombre real del archivo o carpeta en SharePoint. |
 | `feriados.json` | Feriados nacionales y días no laborables. El portal lo lee para el calendario laboral y los días hábiles del mes; además lo usa `scripts/validar-vencimientos.mjs`. Ver §9. |
@@ -51,6 +52,16 @@ En el inicio las apps se muestran agrupadas por `categoria`, con su `descripcion
 `actualizado`; la versión aparece al dejar el mouse encima. En el celular van antes que el
 calendario. El buscador (Ctrl K) busca además en vencimientos, indicadores, normativa y
 documentos de `legales.json`.
+
+**Modo cierre**: se activa solo los últimos 5 días hábiles del mes (`DIAS_CIERRE`) y cada persona
+puede entrar o salir a mano; la elección queda en su navegador (`hyaPortalCierre`) hasta fin de mes.
+"Terminé el último cierre del mes" lo cierra con confeti. Lo que se oculta lleva la clase `pp-no-cierre`.
+
+**Calculadoras** (`calcular()`): días hábiles, antigüedad y vacaciones (LCT arts. 150, 151 y 153).
+Cuentan los dos extremos. Probarlas siempre en hora de Buenos Aires
+(`TZ=America/Argentina/Buenos_Aires`): en UTC no aparecen los errores por cambio de hora histórico.
+
+**"Esto está mal"**: abre el formulario de tickets y copia el nombre del bloque; no envía nada solo.
 
 `meta.diasReciente` (hoy 7) es la ventana en días para destacar novedades.
 
