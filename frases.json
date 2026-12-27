@@ -1,153 +1,310 @@
 [
-  { "texto": "El éxito es la suma de pequeños esfuerzos repetidos día tras día.", "autor": "Robert Collier" },
-  { "texto": "La única forma de hacer un gran trabajo es amar lo que haces.", "autor": "Steve Jobs" },
-  { "texto": "Un desafío solo se convierte en un obstáculo cuando te inclinas ante él.", "autor": "Ray Davis" },
-  { "texto": "Un nuevo desafío mantiene el cerebro pateando y el corazón latiendo.", "autor": "E. A. Bucchianeri" },
-  { "texto": "Si te asusta, podría ser bueno intentarlo.", "autor": "Seth Godin" },
-  { "texto": "Adquirimos la fuerza que hemos vencido.", "autor": "Ralph Waldo Emerson" },
-  { "texto": "El mundo rompe a todos y, después, algunos son fuertes en las partes rotas.", "autor": "Ernest Hemingway" },
-  { "texto": "Si la oportunidad no llama, construye una puerta.", "autor": "Milton Berle" },
-  { "texto": "La adversidad hace que algunos hombres rompan cosas y que otros rompan récords.", "autor": "William Arthur Ward" },
-  { "texto": "Las actividades nuevas son el único medio de superar la adversidad.", "autor": "Johann Wolfgang von Goethe" },
-  { "texto": "La felicidad es una dirección, no un lugar.", "autor": "Sydney J. Harris" },
-  { "texto": "Si no cambias de dirección, puedes terminar en el lugar al que te diriges.", "autor": "Lao Tse" },
-  { "texto": "Debemos viajar en la dirección de nuestro miedo.", "autor": "John Berryman" },
-  { "texto": "El éxito es a menudo el resultado de dar un paso en falso en la dirección correcta.", "autor": "Al Bernstein" },
-  { "texto": "Tienes que estar siempre listo, siempre vivo y siempre dispuesto a moverte en una nueva dirección.", "autor": "Kevin Spacey" },
-  { "texto": "La tragedia de la vida no radica en no alcanzar tu meta. La tragedia radica en no tener metas que alcanzar.", "autor": "Benjamin Mays" },
-  { "texto": "Si no sabes a dónde vas, probablemente terminarás en otro lugar.", "autor": "Lawrence J. Peter" },
-  { "texto": "Ganar no lo es todo, pero querer ganar sí lo es.", "autor": "Vince Lombardi" },
-  { "texto": "El fracaso es el condimento que le da sabor al éxito.", "autor": "Truman Capote" },
-  { "texto": "No importa cuántas metas hayas logrado, siempre debes poner la mirada en un objetivo más alto.", "autor": "Jessica Savitch" },
-  { "texto": "Algunas personas sueñan con el éxito, mientras que otras se despiertan y trabajan duro para lograrlo.", "autor": "Mark Zuckerberg" },
-  { "texto": "El éxito es caminar de fracaso en fracaso sin perder el entusiasmo.", "autor": "Winston Churchill" },
-  { "texto": "La diferencia entre ganar y perder suele ser no darse por vencido.", "autor": "Walt Disney" },
-  { "texto": "Un sueño no se hace realidad por arte de magia, se necesita sudor, determinación y trabajo duro.", "autor": "Colin Powell" },
-  { "texto": "El único lugar donde el éxito viene antes que el trabajo es en el diccionario.", "autor": "Vidal Sassoon" },
-  { "texto": "Conozco el precio del éxito: dedicación, trabajo duro y una devoción incesante por las cosas que quieres que sucedan.", "autor": "Frank Lloyd Wright" },
-  { "texto": "El talento es más barato que la sal de mesa. Lo que separa al individuo talentoso del exitoso es el trabajo duro.", "autor": "Stephen King" },
-  { "texto": "La suerte es un dividendo del sudor. Cuanto más sudas, más suerte tienes.", "autor": "Ray Kroc" },
-  { "texto": "Las cosas no pasan. Uno hace que las cosas pasen.", "autor": "John F Kennedy" },
-  { "texto": "Mucho trabajo duro se esconde detrás de cosas bonitas.", "autor": "Anónimo" },
-  { "texto": "En cada reto laboral se esconde una lección de crecimiento.", "autor": "Anónimo" },
-  { "texto": "El esfuerzo de hoy es el éxito de mañana.", "autor": "Anónimo" },
-  { "texto": "Un equipo motivado avanza más rápido que cualquier individuo.", "autor": "Anónimo" },
-  { "texto": "Trabajar con propósito convierte la rutina en una experiencia enriquecedora.", "autor": "Anónimo" },
-  { "texto": "Haz de hoy tu mejor versión.", "autor": "Anónimo" },
-  { "texto": "La disciplina vence al talento distraído.", "autor": "Anónimo" },
-  { "texto": "Trabaja en silencio, brilla con tus resultados.", "autor": "Anónimo" },
-  { "texto": "Nunca te pares, nunca te conformes.", "autor": "Anónimo" },
-  { "texto": "Enfócate y avanza un paso cada día.", "autor": "Anónimo" },
-  { "texto": "Donde otros dudan, tú actúa.", "autor": "Anónimo" },
-  { "texto": "El trabajo duro siempre recompensa.", "autor": "Anónimo" },
-  { "texto": "La constancia significa progreso.", "autor": "Anónimo" },
-  { "texto": "Tu energía define tu día.", "autor": "Anónimo" },
-  { "texto": "Juntos somos capaces de alcanzar metas imposibles en solitario.", "autor": "Anónimo" },
-  { "texto": "Un equipo unido convierte la dificultad en fortaleza.", "autor": "Anónimo" },
-  { "texto": "La colaboración multiplica resultados y reduce obstáculos.", "autor": "Anónimo" },
-  { "texto": "Compartir esfuerzos hace que los logros sepan mejor.", "autor": "Anónimo" },
-  { "texto": "Cada talento aporta una pieza única al éxito común.", "autor": "Anónimo" },
-  { "texto": "El verdadero poder está en la unión de las ideas.", "autor": "Anónimo" },
-  { "texto": "La confianza mutua es la base de un gran trabajo.", "autor": "Anónimo" },
-  { "texto": "Cuando todos reman en la misma dirección, no hay tormenta que detenga.", "autor": "Anónimo" },
-  { "texto": "El trabajo en equipo transforma sueños colectivos en realidades tangibles.", "autor": "Anónimo" },
-  { "texto": "La gente consigue más como resultado de trabajar con otros que contra ellos.", "autor": "Dr. Allan Fromme" },
-  { "texto": "Si tú sabes lo que vales, ve y consigue lo que mereces.", "autor": "Rocky Balboa" },
-  { "texto": "Por muy alta que sea una montaña, siempre hay un camino hacia la cima.", "autor": "Anónimo" },
-  { "texto": "El triunfo verdadero del hombre surge de las cenizas del error.", "autor": "Pablo Neruda" },
-  { "texto": "Lo único imposible es aquello que no intentas.", "autor": "Anónimo" },
-  { "texto": "El 80% del éxito se basa simplemente en insistir.", "autor": "Woody Allen" },
-  { "texto": "Nunca pares, nunca te conformes, hasta que lo bueno sea mejor y lo mejor excelente.", "autor": "Anónimo" },
-  { "texto": "Cuanto más hacemos, más podemos hacer.", "autor": "William Hazlitt" },
-  { "texto": "Da siempre lo mejor que tienes. Lo que plantes ahora, lo cosecharás más tarde.", "autor": "Og Mandino" },
-  { "texto": "El éxito no está en vencer siempre sino en no desanimarse nunca.", "autor": "Napoleón Bonaparte" },
-  { "texto": "Sin trabajo es difícil que exista una persona realizada.", "autor": "Anónimo" },
-  { "texto": "La suerte no viene sola; debe pillarte trabajando duro.", "autor": "Anónimo" },
-  { "texto": "Las bondades de trabajar no se limitan a lo económico.", "autor": "Anónimo" },
-  { "texto": "No ceder ante el pesimismo es el mejor antídoto para una vida decadente.", "autor": "Anónimo" },
-  { "texto": "Esta es una de las frases de trabajo más repetidas y célebres.", "autor": "Anónimo" },
-  { "texto": "La perseverancia es la mejor herramienta para el éxito.", "autor": "Anónimo" },
-  { "texto": "El esmero en los pequeños detalles marca la diferencia.", "autor": "Anónimo" },
-  { "texto": "No esperes que el mundo se alíe para ponerte las cosas fáciles.", "autor": "Anónimo" },
-  { "texto": "La mala suerte no existe si siempre das tu mejor versión.", "autor": "Anónimo" },
-  { "texto": "Si sigues trabajando en lo que amas, poco a poco los beneficios se irán acumulando.", "autor": "Bill Gates" },
-  { "texto": "La agilidad siempre es un gran aliado a la hora de hacer negocios.", "autor": "Anónimo" },
-  { "texto": "Perseverancia. No hay otro secreto para el éxito.", "autor": "Anónimo" },
-  { "texto": "Quien da lo mejor de sí mismo durante un buen lapso de tiempo será recompensado.", "autor": "Anónimo" },
-  { "texto": "Si no te ayudas a ti mismo no esperes el favor de nadie.", "autor": "Anónimo" },
-  { "texto": "El valor de las cosas se basa en el esfuerzo invertido.", "autor": "Anónimo" },
-  { "texto": "El trabajo vence todos los defectos y malos hábitos.", "autor": "Anónimo" },
-  { "texto": "Se puede convivir en el mismo gremio con ideas diametralmente opuestas.", "autor": "Anónimo" },
-  { "texto": "Sobre la procrastinación y sus efectos indeseados.", "autor": "Anónimo" },
-  { "texto": "El trabajo duro es la mejor medicina del alma.", "autor": "Anónimo" },
-  { "texto": "Elige un trabajo que te guste y no tendrás que trabajar ni un día de tu vida.", "autor": "Confucio" },
-  { "texto": "Haz de cada día tu obra maestra.", "autor": "John Wooden" },
-  { "texto": "No tienes que ser grande para empezar, pero tienes que empezar para ser grande.", "autor": "Zig Ziglar" },
-  { "texto": "Cree en ti mismo y todo será posible.", "autor": "Anónimo" },
-  { "texto": "El éxito no se logra sólo con cualidades especiales. Es sobre todo un trabajo de constancia, de método y de organización.", "autor": "Anónimo" },
-  { "texto": "Para dirigir personas, camina detrás de ellas.", "autor": "Lao Tse" },
-  { "texto": "El trabajo que nunca se empieza es el que tarda más en finalizarse.", "autor": "Anónimo" },
-  { "texto": "Es difícil vencer a una persona que nunca se da por vencida.", "autor": "Norman Vincent Peale" },
-  { "texto": "La perseverancia es el trabajo duro que uno hace después de que se cansa de hacer el trabajo que ya hizo.", "autor": "Newt Gingrich" },
-  { "texto": "Soy gran creyente en la suerte y he descubierto que mientras más duro trabajo, más suerte tengo.", "autor": "Thomas Jefferson" },
-  { "texto": "Sin trabajo duro y disciplina es difícil ser un buen profesional.", "autor": "Anónimo" },
-  { "texto": "Trabajar en equipo divide el trabajo y multiplica los resultados.", "autor": "Anónimo" },
-  { "texto": "Trabajar duro por algo que no nos interesa se llama estrés. Trabajar duro por algo que amamos se llama pasión.", "autor": "Simon Sinek" },
-  { "texto": "Trabaja duro en silencio y deja que tu éxito haga todo el ruido.", "autor": "Anónimo" },
-  { "texto": "No hay meta inalcanzable solo gente que se cansa a mitad del camino.", "autor": "Anónimo" },
-  { "texto": "Las oportunidades no son producto de la casualidad, más bien son resultado del trabajo.", "autor": "Anónimo" },
-  { "texto": "Hagas lo que hagas, hazlo tan bien, para que vuelvan y además traigan a sus amigos.", "autor": "Walt Disney" },
-  { "texto": "La vida es demasiado corta para tener el trabajo equivocado.", "autor": "Anónimo" },
-  { "texto": "Para mí el éxito es tener conciencia clara y plena del trabajo bien hecho.", "autor": "Anónimo" },
-  { "texto": "Siempre que te pregunten si puedes hacer un trabajo, contesta que sí y ponte enseguida a aprender cómo se hace.", "autor": "Walt Disney" },
-  { "texto": "El triunfo no está en vencer siempre, sino en nunca desanimarse.", "autor": "Anónimo" },
-  { "texto": "Un mar calmado no hace marineros.", "autor": "Anónimo" },
-  { "texto": "La innovación distingue a un líder de un seguidor.", "autor": "Steve Jobs" },
-  { "texto": "La creatividad es contagiosa. Pásala.", "autor": "Albert Einstein" },
-  { "texto": "No es la fuerza, sino la perseverancia, la que tiene el mayor poder.", "autor": "Samuel Johnson" },
-  { "texto": "La diferencia entre lo posible y lo imposible reside en la determinación de una persona.", "autor": "Tommy Lasorda" },
-  { "texto": "La resiliencia se forja en las llamas de la adversidad.", "autor": "Anónimo" },
-  { "texto": "La determinación de hoy forja el éxito del mañana.", "autor": "Anónimo" },
-  { "texto": "En la constancia y la tenacidad, encontramos las llaves para superar cualquier desafío.", "autor": "Anónimo" },
-  { "texto": "Solos podemos hacer tan poco; juntos podemos hacer mucho.", "autor": "Helen Keller" },
-  { "texto": "La fuerza del equipo se encuentra en cada miembro individual. La fuerza de cada miembro está en el equipo.", "autor": "Phil Jackson" },
-  { "texto": "El talento gana juegos, pero el trabajo en equipo y la inteligencia ganan campeonatos.", "autor": "Michael Jordan" },
-  { "texto": "La unidad es la fuerza… cuando hay trabajo en equipo y colaboración, se pueden lograr cosas maravillosas.", "autor": "Mattie Stepanek" },
-  { "texto": "Juntos logramos que lo ordinario se convierta en extraordinario.", "autor": "Anónimo" },
-  { "texto": "Un equipo no es un grupo de personas que trabajan juntas, sino un grupo que se fía mutuamente.", "autor": "Simon Sinek" },
-  { "texto": "La preparación es la llave del éxito.", "autor": "Alexander Graham Bell" },
-  { "texto": "Lo que no se puede medir no se puede mejorar.", "autor": "Lord Kelvin" },
-  { "texto": "No se puede construir una reputación sobre lo que uno va a hacer.", "autor": "Henry Ford" },
-  { "texto": "La disciplina es el puente entre las metas y los logros.", "autor": "Jim Rohn" },
-  { "texto": "Primero resolvé el problema, luego escribí el código.", "autor": "John Johnson" },
-  { "texto": "La organización no es un fin en sí mismo, es el vehículo para hacer bien el trabajo.", "autor": "Peter Drucker" },
-  { "texto": "La eficiencia no es hacer muchas cosas a la vez, es hacer lo que importa, bien.", "autor": "Peter Drucker" },
-  { "texto": "El éxito no es definitivo y el fracaso no es fatal: lo que cuenta es el coraje para continuar.", "autor": "Winston Churchill" },
-  { "texto": "La diferencia entre una cosa imposible y una posible está en la determinación.", "autor": "Anónimo" },
-  { "texto": "El mejor momento para plantar un árbol fue hace 20 años. El segundo mejor momento es ahora.", "autor": "Proverbio chino" },
-  { "texto": "La oportunidad no aparece dos veces en la puerta de un hombre.", "autor": "Confucio" },
-  { "texto": "Todo lo que eres es el resultado de tus pensamientos.", "autor": "Buda" },
-  { "texto": "El entusiasmo es el punto de partida de la victoria.", "autor": "Norman Vincent Peale" },
-  { "texto": "Un paso adelante es lo único que necesitas para ganar.", "autor": "Anónimo" },
-  { "texto": "La vida es lo que pasa mientras estás ocupado haciendo otros planes.", "autor": "John Lennon" },
-  { "texto": "No hay viento favorable para el que no sabe a dónde va.", "autor": "Séneca" },
-  { "texto": "El miedo es el resultado de la falta de conocimiento.", "autor": "Anónimo" },
-  { "texto": "El único límite es el que ponemos en nuestras mentes.", "autor": "Anónimo" },
-  { "texto": "Hoy es el primer día del resto de tu vida.", "autor": "Charles Dederich" },
-  { "texto": "Tu mentalidad determina tu destino.", "autor": "Anónimo" },
-  { "texto": "El éxito es un viaje, no un destino.", "autor": "Arthur Ashe" },
-  { "texto": "La única manera de hacer un excelente trabajo es amar lo que haces.", "autor": "Steve Jobs" },
-  { "texto": "Nunca es demasiado tarde para ser lo que querías ser.", "autor": "George Eliot" },
-  { "texto": "Las mentes grandes discuten ideas, las mentes promedio discuten eventos, las mentes pequeñas discuten gente.", "autor": "Eleanor Roosevelt" },
-  { "texto": "El cambio es la única constante en la vida.", "autor": "Heráclito" },
-  { "texto": "Tu valor no está determinado por tu productividad.", "autor": "Anónimo" },
-  { "texto": "El fracaso es solo un evento, nunca una persona.", "autor": "John C. Maxwell" },
-  { "texto": "Si quieres resultados diferentes, no hagas lo mismo.", "autor": "Albert Einstein" },
-  { "texto": "La acción es la llave fundamental del éxito.", "autor": "Picasso" },
-  { "texto": "El tiempo es dinero, no lo desperdicies.", "autor": "Benjamin Franklin" },
-  { "texto": "La honestidad es la mejor política.", "autor": "Benjamin Franklin" },
-  { "texto": "El arrepentimiento es el resultado de la inacción.", "autor": "Anónimo" },
-  { "texto": "No vivas para trabajar, trabaja para vivir.", "autor": "Anónimo" },
-  { "texto": "La excelencia no es un destino, es un viaje.", "autor": "Ralph Marston" },
-  { "texto": "Cada día es una nueva oportunidad para crecer.", "autor": "Anónimo" }
+  {
+    "texto": "No hay nada tan inútil como hacer con gran eficiencia lo que no habría que hacer.",
+    "autor": "Peter Drucker, «Managing for Business Effectiveness»"
+  },
+  {
+    "texto": "\"Es un cambio chiquito\" suele llegar el último día del cierre.",
+    "autor": ""
+  },
+  {
+    "texto": "Cómo pasamos nuestros días es, por supuesto, cómo pasamos nuestra vida.",
+    "autor": "Annie Dillard, escritora"
+  },
+  {
+    "texto": "Tres personas mirando un error ven tres errores distintos. Conviene hablar.",
+    "autor": ""
+  },
+  {
+    "texto": "Responder a todos: con gran poder viene una gran bandeja de entrada.",
+    "autor": ""
+  },
+  {
+    "texto": "Cerrar el mes en equipo es más corto, aunque tarde lo mismo.",
+    "autor": ""
+  },
+  {
+    "texto": "Preguntar tarda dos minutos. Suponer puede tardar un retroactivo.",
+    "autor": ""
+  },
+  {
+    "texto": "El futuro ya llegó, sólo que no está repartido de forma muy pareja.",
+    "autor": "William Gibson, escritor"
+  },
+  {
+    "texto": "BUSCARV nunca falla. Lo que falla es el espacio al final del legajo.",
+    "autor": ""
+  },
+  {
+    "texto": "El recibo es una hoja para nosotros. Para quien lo recibe, es el mes.",
+    "autor": ""
+  },
+  {
+    "texto": "Un buen mail dice qué necesitás, de quién y para cuándo. Lo demás es prólogo.",
+    "autor": ""
+  },
+  {
+    "texto": "La IA contesta con mucha seguridad. Vos preguntale de dónde lo sacó.",
+    "autor": ""
+  },
+  {
+    "texto": "Agradecé el control que te encontró el error. Y a quien lo corrió.",
+    "autor": ""
+  },
+  {
+    "texto": "Se puede ser rápido y cuidadoso. Lo que no se puede es ser rápido y adivino.",
+    "autor": ""
+  },
+  {
+    "texto": "La estupidez real le gana siempre a la inteligencia artificial.",
+    "autor": "Terry Pratchett, «Papá Puerco»"
+  },
+  {
+    "texto": "Los errores que se cuentan a tiempo salen más baratos.",
+    "autor": ""
+  },
+  {
+    "texto": "Pedir ayuda a las once ahorra quedarse hasta las siete.",
+    "autor": ""
+  },
+  {
+    "texto": "La inteligencia artificial todavía no sabe quién se llevó la taza de la cocina.",
+    "autor": ""
+  },
+  {
+    "texto": "El retroactivo es la prueba de que se puede viajar en el tiempo.",
+    "autor": ""
+  },
+  {
+    "texto": "Ninguna reunión mejora por durar más.",
+    "autor": ""
+  },
+  {
+    "texto": "Hoy alguien va a cobrar bien gracias a algo que vos revisaste.",
+    "autor": ""
+  },
+  {
+    "texto": "Me encantan las fechas límite. Me encanta el ruido que hacen al pasar volando.",
+    "autor": "Douglas Adams, escritor"
+  },
+  {
+    "texto": "El mejor atajo es un proceso que ya funciona.",
+    "autor": ""
+  },
+  {
+    "texto": "Si el mail dice \"URGENTE\" tres veces, desconfiá cuatro.",
+    "autor": ""
+  },
+  {
+    "texto": "Un control que da cero diferencias a la primera merece un segundo control.",
+    "autor": ""
+  },
+  {
+    "texto": "La IA no se cansa. Vos sí: que lo repetitivo lo haga ella.",
+    "autor": ""
+  },
+  {
+    "texto": "Si la IA te dio la razón en todo, probá preguntarle al revés.",
+    "autor": ""
+  },
+  {
+    "texto": "Lo urgente grita. El control que te faltó, no.",
+    "autor": ""
+  },
+  {
+    "texto": "Paritaria firmada un viernes, lunes con sorpresa.",
+    "autor": ""
+  },
+  {
+    "texto": "Control Z no funciona con los mails enviados.",
+    "autor": ""
+  },
+  {
+    "texto": "Lo que sabe una sola persona se va de vacaciones con esa persona.",
+    "autor": ""
+  },
+  {
+    "texto": "El primer principio es no engañarte a vos mismo, y sos la persona más fácil de engañar.",
+    "autor": "Richard Feynman, físico"
+  },
+  {
+    "texto": "Nada en la vida es tan importante como creés mientras lo estás pensando.",
+    "autor": "Daniel Kahneman, psicólogo"
+  },
+  {
+    "texto": "Cuando una medida se convierte en objetivo, deja de ser una buena medida.",
+    "autor": "Ley de Goodhart, según Marilyn Strathern"
+  },
+  {
+    "texto": "Hacé de cuenta que esta es la peor IA que vas a usar en tu vida.",
+    "autor": "Ethan Mollick, «Cointeligencia»"
+  },
+  {
+    "texto": "Los lunes también cuentan como días hábiles. Lo verificamos en el calendario.",
+    "autor": ""
+  },
+  {
+    "texto": "Tomarte el descanso también entra en el cronograma.",
+    "autor": ""
+  },
+  {
+    "texto": "Ser claro es ser amable. No ser claro es no ser amable.",
+    "autor": "Brené Brown, investigadora"
+  },
+  {
+    "texto": "Cuidado con los errores de este código: sólo demostré que es correcto, no lo probé.",
+    "autor": "Donald Knuth, informático"
+  },
+  {
+    "texto": "La persona que pregunta \"¿y si probamos con un caso?\" acaba de ahorrarte el mes.",
+    "autor": ""
+  },
+  {
+    "texto": "Todo legajo tiene una historia. Algunos, varias temporadas.",
+    "autor": ""
+  },
+  {
+    "texto": "Hidratate. El F.931 puede esperar un vaso de agua.",
+    "autor": ""
+  },
+  {
+    "texto": "El archivo se llama \"final\". El que vale es \"final_v3_ahora_sí\".",
+    "autor": ""
+  },
+  {
+    "texto": "Siempre lleva más tiempo del que esperás, incluso si tenés en cuenta la ley de Hofstadter.",
+    "autor": "Douglas Hofstadter, ley de Hofstadter"
+  },
+  {
+    "texto": "Reiniciar es una solución técnica respetable.",
+    "autor": ""
+  },
+  {
+    "texto": "Detrás de cada legajo hay alguien esperando que esté bien.",
+    "autor": ""
+  },
+  {
+    "texto": "Cerrá algunas pestañas. Sí, esa también.",
+    "autor": ""
+  },
+  {
+    "texto": "Un vencimiento anotado es un susto menos.",
+    "autor": ""
+  },
+  {
+    "texto": "Si hoy salió todo bien, no preguntes por qué. Bueno, sí: anotalo.",
+    "autor": ""
+  },
+  {
+    "texto": "Decir \"no sé, lo averiguo\" es una respuesta excelente.",
+    "autor": ""
+  },
+  {
+    "texto": "\"¿Se ve mi pantalla?\" Se ve. También se ve el chat.",
+    "autor": ""
+  },
+  {
+    "texto": "Un pedido claro le sirve a la IA y también a quien se sienta al lado.",
+    "autor": ""
+  },
+  {
+    "texto": "Si lo hiciste tres veces a mano, la cuarta merece un ticket.",
+    "autor": ""
+  },
+  {
+    "texto": "No te elevás al nivel de tus metas: caés al nivel de tus sistemas.",
+    "autor": "James Clear, «Hábitos atómicos»"
+  },
+  {
+    "texto": "Terminado y revisado le gana a perfecto y pendiente.",
+    "autor": ""
+  },
+  {
+    "texto": "Hoy es un buen día para borrar \"Copia de Copia de Libro1\".",
+    "autor": ""
+  },
+  {
+    "texto": "Nadie felicita por una liquidación sin errores. Hoy sí: felicitaciones.",
+    "autor": ""
+  },
+  {
+    "texto": "Casi todo vuelve a funcionar si lo desenchufás unos minutos. Vos también.",
+    "autor": "Anne Lamott, escritora"
+  },
+  {
+    "texto": "Dejá la planilla como te gustaría encontrarla en marzo.",
+    "autor": ""
+  },
+  {
+    "texto": "La novedad que \"ya te mandé la semana pasada\" está en borradores.",
+    "autor": ""
+  },
+  {
+    "texto": "El CUIL tiene once dígitos. El que te pasaron, a veces diez.",
+    "autor": ""
+  },
+  {
+    "texto": "Gestar un bebé lleva nueve meses, sin importar cuántas mujeres se asignen a la tarea.",
+    "autor": "Fred Brooks, ingeniero de software"
+  },
+  {
+    "texto": "Si te lo explicaron y no lo entendiste, todavía falta una explicación.",
+    "autor": ""
+  },
+  {
+    "texto": "Ese feriado que esperás ya está en el calendario. Fijate, te esperamos.",
+    "autor": ""
+  },
+  {
+    "texto": "Primero el café, después el SIRADIG.",
+    "autor": ""
+  },
+  {
+    "texto": "Hay dos clases de Excel: los que tienen una columna oculta y los que todavía no revisaste.",
+    "autor": ""
+  },
+  {
+    "texto": "La calma también es una herramienta de cierre.",
+    "autor": ""
+  },
+  {
+    "texto": "El trabajo se expande hasta ocupar todo el tiempo disponible para terminarlo.",
+    "autor": "C. Northcote Parkinson, ley de Parkinson"
+  },
+  {
+    "texto": "Si el total cierra pero nadie sabe por qué, todavía no cerró.",
+    "autor": ""
+  },
+  {
+    "texto": "Tu contraseña no puede ser el nombre de tu perro. Perdón, Firulais.",
+    "autor": ""
+  },
+  {
+    "texto": "La mejor fórmula es la que otra persona entiende sin llamarte.",
+    "autor": ""
+  },
+  {
+    "texto": "Todos los modelos están equivocados, pero algunos son útiles.",
+    "autor": "George Box, estadístico"
+  },
+  {
+    "texto": "\"Después lo documento\" es el género más corto de la ciencia ficción.",
+    "autor": ""
+  },
+  {
+    "texto": "Un centavo de diferencia puede llevarse una tarde entera.",
+    "autor": ""
+  },
+  {
+    "texto": "El micrófono estaba en silencio. Contalo de nuevo, que era buenísimo.",
+    "autor": ""
+  },
+  {
+    "texto": "Guardá una copia antes. Siempre antes.",
+    "autor": ""
+  },
+  {
+    "texto": "La IA puede armar el borrador. La firma sigue siendo tuya.",
+    "autor": ""
+  }
 ]
