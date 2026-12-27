@@ -66,8 +66,6 @@
     --shadow:0 1px 3px rgba(30,58,95,.08);
   }
   body{margin:0;background:var(--bg-base);color:var(--text);font-family:'Plus Jakarta Sans',system-ui,Arial,sans-serif;transition:background .2s ease,color .2s ease}
-  .ha-wordmark{font-family:'Plus Jakarta Sans',system-ui,Arial,sans-serif;font-weight:400;color:var(--accent-mutual);}
-  .ha-iso{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#00ACD4;color:#fff;font-family:'Plus Jakarta Sans',system-ui,Arial,sans-serif;font-weight:700;letter-spacing:-.5px;flex-shrink:0}
   .vendor-chip{display:inline-flex;align-items:center;justify-content:center;background:#fff;padding:4px 8px;border-radius:6px;border:1px solid rgba(0,0,0,.06);box-shadow:0 1px 2px rgba(0,0,0,.06);transition:transform .2s,box-shadow .2s}
   .vendor-chip:hover{transform:scale(1.05);box-shadow:0 2px 6px rgba(0,0,0,.12)}
   .vendor-logo{height:18px;object-fit:contain;display:block}
@@ -94,15 +92,12 @@
   .preview-table tr:nth-child(even) td{background:var(--row-alt)}
   .preview-table tr:hover td{background:var(--row-hover)}
   .detected-tag{display:inline-block;font-size:12px;padding:1px 6px;border-radius:4px;background:rgba(0,172,212,.18);color:var(--brand-primary);margin-left:6px}
-  .ha-brand-line{height:4px;background:linear-gradient(90deg,var(--brand-primary) 0%,#1E3A5F 100%);width:100%}
   /* Cards activas — borde izquierdo celeste */
   .card-step{border-left:3px solid var(--brand-primary)!important}
   /* Scrollbar mejorado */
   ::-webkit-scrollbar{width:5px;height:5px}
   ::-webkit-scrollbar-track{background:transparent}
   ::-webkit-scrollbar-thumb{background:var(--border-strong);border-radius:10px}
-  .theme-toggle{background:transparent;border:1px solid var(--border-strong);color:var(--text);border-radius:8px;padding:6px 10px;cursor:pointer;font-size:12px;font-weight:600;font-family:inherit;transition:all .2s}
-  .theme-toggle:hover{background:var(--bg-input);color:var(--brand-primary);border-color:var(--brand-primary)}
   /* Tab hover */
   .tab-btn:hover{color:var(--brand-primary)!important;background:rgba(0,172,212,.07)!important}
   /* File list item hover */
@@ -140,9 +135,78 @@
 .ic-sol{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI0Ii8+PHBhdGggZD0iTTEyIDIuNXYyTTEyIDE5LjV2Mk0yLjUgMTJoMk0xOS41IDEyaDJNNS4zIDUuM2wxLjQgMS40TTE3LjMgMTcuM2wxLjQgMS40TTE4LjcgNS4zbC0xLjQgMS40TTYuNyAxNy4zbC0xLjQgMS40Ii8+PC9zdmc+")}
 .ic-subir{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgMTZWNU03IDlsNS01IDUgNU01IDIwaDE0Ii8+PC9zdmc+")}
 .ic-tabla{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIzIiB5PSI0IiB3aWR0aD0iMTgiIGhlaWdodD0iMTYiIHJ4PSIyIi8+PHBhdGggZD0iTTMgMTBoMThNMyAxNWgxOE0xMCA0djE2Ii8+PC9zdmc+")}
+.ic-candado{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSI1IiB5PSIxMSIgd2lkdGg9IjE0IiBoZWlnaHQ9IjkiIHJ4PSIyIi8+PHBhdGggZD0iTTggMTFWOGE0IDQgMCAwIDEgOCAwdjMiLz48L3N2Zz4=")}
+/* Lista de clientes */
+.cli-lista{list-style:none;margin:0;padding:0;border:1px solid var(--border);border-radius:12px;background:var(--bg-card);overflow:hidden}
+.cli-fila{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:14px;padding:8px 16px;border-bottom:1px solid var(--border)}
+.cli-fila:last-child{border-bottom:none}
+.cli-fila:hover{background:var(--row-hover)}
+.cli-nom{font-size:14px;font-weight:600;color:var(--text-bright)}
+.cli-det{font-size:12px;color:var(--text-dim)}
+.cli-buscar{position:relative;margin-bottom:14px}
+.cli-buscar .ic{position:absolute;left:13px;top:50%;transform:translateY(-50%);color:var(--text-dim)}
+.cli-buscar input{width:100%;min-height:44px;padding:10px 14px 10px 40px;border:1px solid var(--border-strong);border-radius:8px;background:var(--bg-card);color:var(--text);font:inherit;font-size:14px}
+.cli-buscar input:focus-visible{outline:2px solid var(--brand-primary);outline-offset:1px}
+.estado-chips{display:flex;align-items:center;gap:8px;margin-left:auto;padding:8px 24px 8px 12px;flex-wrap:wrap}
+@media(max-width:600px){.estado-chips{margin-left:0;padding:8px 16px}}
+
+/* ── Barra común de las herramientas (igual en las cinco) ── */
+.hb{--hb-f:#fff;--hb-b:#DDE5EF;--hb-t:#15263D;--hb-g:#4A6080;--hb-s:#F0F4F8;--hb-a:#007896;position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:10px;min-height:56px;padding:8px 20px;background:var(--hb-f);border-bottom:1px solid var(--hb-b);color:var(--hb-t);font:500 14px 'Plus Jakarta Sans',system-ui,Arial,sans-serif}
+[data-theme="dark"] .hb,[data-theme="dark"] .hb-ay{--hb-f:#062A40;--hb-b:#1D4258;--hb-t:#E8ECF6;--hb-g:#A9BCCD;--hb-s:#0A3149;--hb-a:#5AD2EE}
+.hb img{width:34px;height:34px;flex:none;display:block}
+.hb h1{font-size:17px;font-weight:700;line-height:1.25;margin:0;color:var(--hb-t);letter-spacing:0}
+.hb .hb-v{color:var(--hb-g);font-size:12px;font-weight:500;white-space:nowrap}
+.hb .hb-e{flex:1}
+.hb a.hb-c,.hb button.hb-c{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;min-width:40px;padding:0 12px;border:1px solid var(--hb-b);border-radius:8px;background:var(--hb-f);color:var(--hb-t);font:600 13px 'Plus Jakarta Sans',system-ui,Arial,sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}
+.hb .hb-c:hover{background:var(--hb-s);border-color:var(--hb-a)}
+.hb .hb-c:focus-visible,.hb-ay button:focus-visible{outline:2px solid var(--hb-a);outline-offset:2px}
+@media(max-width:600px){.hb{padding:8px 12px;gap:8px}.hb .hb-l,.hb .hb-v{display:none}.hb a.hb-c,.hb button.hb-c{padding:0}.hb h1{font-size:15px}}
+@media print{.hb{display:none}}
+.hb-ay{--hb-f:#fff;--hb-b:#DDE5EF;--hb-t:#15263D;--hb-g:#4A6080;--hb-s:#F0F4F8;--hb-a:#007896;position:fixed;inset:0 0 0 auto;margin:0;width:min(400px,100vw);height:100dvh;max-height:none;max-width:none;padding:20px 24px;border:0;border-left:1px solid var(--hb-b);background:var(--hb-f);color:var(--hb-t);font:400 14px/1.6 'Plus Jakarta Sans',system-ui,Arial,sans-serif;overflow-y:auto}
+.hb-ay::backdrop{background:rgba(1,27,47,.55)}
+.hb-ay .hb-at{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px}
+.hb-ay h2{font-size:17px;font-weight:700;margin:0;color:var(--hb-t)}
+.hb-ay h3{font-size:14px;font-weight:700;margin:18px 0 6px;color:var(--hb-t)}
+.hb-ay p{margin:0 0 8px;color:var(--hb-t)}
+.hb-ay ol{margin:0;padding-left:20px;list-style:decimal}
+.hb-ay li{margin-bottom:8px}
+.hb-ay .hb-n{color:var(--hb-g);font-size:13px}
+.hb-ay button{min-width:40px;min-height:40px;border:1px solid var(--hb-b);border-radius:8px;background:var(--hb-f);color:var(--hb-t);font-size:16px;cursor:pointer}
 </style>
 </head>
 <body>
+<div class="hb" role="banner">
+  <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgLTggMjQ1NSAyNDU1Ij48cGF0aCBkPSJNMTIyNyAtOCBMMTIyNyAtOCBDNTQ5IC04IDAgNTQxIDAgMTIxOSBDMCAxODk3IDU0OSAyNDQ3IDEyMjcgMjQ0NyBDMTkwNSAyNDQ3IDI0NTUgMTg5NyAyNDU1IDEyMTkgQzI0NTUgNTQxIDE5MDUgLTggMTIyNyAtOCBaIiBmaWxsPSIjMDBBQ0Q0Ii8+PHBhdGggZD0iTTg3MCAxNTg0IEw4NzAgMTU4NCBMNzA0IDE1ODQgTDczNyAxMjU4IEw1NDUgMTI1OCBMNTExIDE1ODQgTDM0NiAxNTg0IEw0MjUgODI1IEw1OTAgODI1IEw1NTkgMTEyMSBMNzUyIDExMjEgTDc4MyA4MjUgTDk0OSA4MjUgTDg3MCAxNTg0IFoiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNMTIxMiAxMDA3IEwxMjEyIDEwMDcgQzEyMTggOTU2IDEyNDcgOTI5IDEzMDIgOTI5IEMxMzQ3IDkyOSAxMzY4IDk0NCAxMzY4IDk3NiBDMTM2OCA5ODAgMTM2OCA5OTUgMTM2NyAxMDAyIEMxMzU5IDEwNDUgMTMzNCAxMDUzIDEyNzAgMTA3OCBMMTIwMCAxMTAzIEwxMjEyIDEwMDcgWiBNMTk3NiA4MTUgTDE5NzYgODE1IEwxNzkzIDgxNSBMMTY3MiAxMTQyIEwxMzQ4IDEyMzMgQzEyNDEgMTI2NSAxMjMxIDEyODggMTIyNSAxMzUzIEwxMjI0IDEzOTIgTDEzNDIgMTM1OCBMMTM0MCAxMzc3IEMxMzMzIDE0NDYgMTI5OCAxNDY2IDEyMjcgMTQ2NiBDMTE1NCAxNDY2IDExMjggMTQ0MCAxMTMxIDEzNzMgTDExMzIgMTM1MyBDMTE0MCAxMjYwIDExNTggMTIzNSAxMjc5IDExOTYgQzE0NDEgMTE0MiAxNTI2IDExMzAgMTUyNiA5NjggQzE1MjYgODQ4IDE0MTggODE1IDEzMDYgODE1IEMxMTcxIDgxNSAxMDY3IDg2NCAxMDU0IDEwMDMgTDEwMzUgMTE3MyBDOTc2IDEyMTkgOTU4IDEyOTkgOTU4IDE0MDQgQzk1OCAxNTQwIDEwNDggMTU5NCAxMjI0IDE1OTQgQzEzNzEgMTU5NCAxNDg0IDE1MzUgMTQ5OCAxMzk5IEwxNTA3IDEzMTggQzE1NTcgMTMwMiAxNTk4IDEyODcgMTYyNiAxMjY3IEwxNTEyIDE1NzQgTDE2ODMgMTU3NCBMMTg2MyAxMDI3IEwxODY4IDEwMjcgTDE5MzMgMTU3NCBMMjA5OSAxNTc0IEwxOTc2IDgxNSBaIiBmaWxsPSIjZmZmIi8+PC9zdmc+Cg==" alt="Hidalgo &amp; Asociados">
+  <h1>Validador Novedades</h1>
+  <span class="hb-e"></span>
+  <a class="hb-c" href="./index.html" aria-label="Volver al portal"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-5 5 5 5M4 11h10a6 6 0 0 1 6 6v2"/></svg><span class="hb-l">Portal</span></a>
+  <button class="hb-c" type="button" onclick="document.getElementById('hbAyuda').showModal()" aria-label="Ayuda"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1.9-1.1 1.8M12 16.5v.5"/></svg><span class="hb-l">Ayuda</span></button>
+  <button class="hb-c" type="button" id="hbTema" onclick="HyaTema.cambiar()"></button>
+</div>
+<dialog class="hb-ay" id="hbAyuda" aria-labelledby="hbAyudaT" onclick="if(event.target===this)this.close()">
+  <div class="hb-at"><h2 id="hbAyudaT">Ayuda</h2><button type="button" onclick="this.closest('dialog').close()" aria-label="Cerrar la ayuda">✕</button></div>
+  <p>Toma los archivos de novedades de un cliente, los revisa y arma el archivo para importar en su sistema de liquidación.</p>
+  <h3>Paso a paso</h3>
+  <ol><li>Elegí el cliente y el período.</li><li>Indicá de qué sistema viene el archivo y cargalo. Podés cargar más de uno.</li><li>Revisá que cada columna haya quedado asignada al dato que corresponde.</li><li>Pasá a <b>Revisar y exportar</b> para ver los errores y las advertencias, y bajar el archivo.</li><li>En <b>Nómina</b> cargás los legajos activos y el mapa de conceptos de Axton. Quedan guardados en este navegador.</li></ol>
+  <h3>Tus archivos</h3>
+  <p>Los archivos se procesan en tu computadora: no se suben a ningún lado.</p>
+</dialog>
+<script>
+/* Tema claro u oscuro: el mismo del portal, compartido por todas las herramientas */
+const HyaTema={
+  actual(){return document.documentElement.dataset.theme},
+  poner(t,guardar){
+    document.documentElement.dataset.theme=t;
+    document.body.classList.toggle('light-mode',t==='light');
+    if(guardar){try{localStorage.setItem('hyaPortalTheme',t)}catch(e){}}
+    const b=document.getElementById('hbTema');
+    if(b){const o=t==='light'?'oscuro':'claro';b.innerHTML=t==='light'?'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg>':'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M18.700 5.300l-1.400 1.400M6.700 17.300l-1.400 1.400"/></svg>';b.setAttribute('aria-label','Pasar a tema '+o);b.title='Pasar a tema '+o}
+    document.dispatchEvent(new CustomEvent('hya-tema',{detail:t}));
+  },
+  cambiar(){this.poner(this.actual()==='light'?'dark':'light',true)}
+};
+(()=>{let t=null;try{t=localStorage.getItem('hyaPortalTheme')}catch(e){}HyaTema.poner(t==='dark'?'dark':'light')})();
+</script>
 <div id="root"></div>
 <script type="text/babel">
 /* ═══════════════════════════════════════════
@@ -1251,7 +1315,6 @@ const S={
 function App(){
   /* ── Persistent state ── */
   const [tab,setTab]=useState("procesar");
-  const [theme,setTheme]=useState(()=>ls("hya_theme")||"dark");
   const [clients,setClients]=useState(()=>{
     const saved=ls("hya_clients")||[];
     const savedIds=new Set(saved.map(c=>c.id));
@@ -1287,6 +1350,7 @@ function App(){
   const [subView,setSubView]=useState("configurar");
   const [modal,setModal]=useState(false);
   const [editCli,setEditCli]=useState(null);
+  const [busCli,setBusCli]=useState("");
   /* Convenience: archivo actualmente seleccionado */
   const selFile=files.find(f=>f.id===selFileId)||null;
 
@@ -1295,7 +1359,6 @@ function App(){
   useEffect(()=>{lss("hya_nomina",{data:nomina,updated:nomUpdated})},[nomina,nomUpdated]);
   useEffect(()=>{lss("hya_history",history)},[history]);
   useEffect(()=>{lss("hya_axton_map",axtonMap)},[axtonMap]);
-  useEffect(()=>{document.body.dataset.theme=theme;lss("hya_theme",theme);},[theme]);
 
   /* ═══════════════════════════════════════════
      SECCIÓN: CONCEPT MAP HANDLERS
@@ -1896,6 +1959,15 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
   setNomUpdated(new Date().toLocaleString("es-AR"));
   setNominaMapModal(null);
 }
+  function exportarCliente(c){
+    const u=URL.createObjectURL(new Blob([JSON.stringify(c,null,2)],{type:"application/json"}));
+    const a=document.createElement("a");a.href=u;a.download=`${c.shortName||c.name}.json`;a.click();URL.revokeObjectURL(u);
+  }
+  function borrarCliente(c){
+    if(!confirm(`¿Eliminar ${c.name}?`))return;
+    setClients(p=>p.filter(x=>x.id!==c.id));
+    setModal(false);setEditCli(null);
+  }
   function saveClient(c){
     const updated={...c,_modified:true};
     if(c.id&&clients.find(x=>x.id===c.id))
@@ -1912,6 +1984,9 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
      UI HISTORIAL / MODAL CLIENTE
      ═══════════════════════════════════════════ */
   const selCli=clients.find(c=>c.id===selId);
+  const sinTildes=t=>(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+  const clientesVistos=clients.filter(c=>sinTildes(c.name+" "+c.shortName).includes(sinTildes(busCli.trim())));
+  const cliGuardado=editCli?.id?clients.find(c=>c.id===editCli.id):null; /* el que se edita, como está guardado */
   const activeMap=getActiveMap(selCli,axtonMap,clientMap);
   /* Agregados multi-archivo — memoizados para no recalcular en cada render (ítem #6) */
   const fileGroups=useMemo(()=>({
@@ -1930,30 +2005,12 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
   return(
     <div style={{minHeight:"100vh",color:"var(--text)"}}>
 
-      {/* Línea brand H&A · separator celeste superior */}
-      <div className="ha-brand-line"></div>
-
-      {/* Header */}
-      <div style={{background:"var(--bg-card)",borderBottom:"1px solid var(--border)",padding:"14px 24px",display:"flex",alignItems:"center",gap:16,position:"sticky",top:0,zIndex:10}}>
-        {/* Isotipo + wordmark H&A oficial */}
-        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgLTggMjQ1NSAyNDU1Ij48cGF0aCBkPSJNMTIyNyAtOCBMMTIyNyAtOCBDNTQ5IC04IDAgNTQxIDAgMTIxOSBDMCAxODk3IDU0OSAyNDQ3IDEyMjcgMjQ0NyBDMTkwNSAyNDQ3IDI0NTUgMTg5NyAyNDU1IDEyMTkgQzI0NTUgNTQxIDE5MDUgLTggMTIyNyAtOCBaIiBmaWxsPSIjMDBBQ0Q0Ii8+PHBhdGggZD0iTTg3MCAxNTg0IEw4NzAgMTU4NCBMNzA0IDE1ODQgTDczNyAxMjU4IEw1NDUgMTI1OCBMNTExIDE1ODQgTDM0NiAxNTg0IEw0MjUgODI1IEw1OTAgODI1IEw1NTkgMTEyMSBMNzUyIDExMjEgTDc4MyA4MjUgTDk0OSA4MjUgTDg3MCAxNTg0IFoiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNMTIxMiAxMDA3IEwxMjEyIDEwMDcgQzEyMTggOTU2IDEyNDcgOTI5IDEzMDIgOTI5IEMxMzQ3IDkyOSAxMzY4IDk0NCAxMzY4IDk3NiBDMTM2OCA5ODAgMTM2OCA5OTUgMTM2NyAxMDAyIEMxMzU5IDEwNDUgMTMzNCAxMDUzIDEyNzAgMTA3OCBMMTIwMCAxMTAzIEwxMjEyIDEwMDcgWiBNMTk3NiA4MTUgTDE5NzYgODE1IEwxNzkzIDgxNSBMMTY3MiAxMTQyIEwxMzQ4IDEyMzMgQzEyNDEgMTI2NSAxMjMxIDEyODggMTIyNSAxMzUzIEwxMjI0IDEzOTIgTDEzNDIgMTM1OCBMMTM0MCAxMzc3IEMxMzMzIDE0NDYgMTI5OCAxNDY2IDEyMjcgMTQ2NiBDMTE1NCAxNDY2IDExMjggMTQ0MCAxMTMxIDEzNzMgTDExMzIgMTM1MyBDMTE0MCAxMjYwIDExNTggMTIzNSAxMjc5IDExOTYgQzE0NDEgMTE0MiAxNTI2IDExMzAgMTUyNiA5NjggQzE1MjYgODQ4IDE0MTggODE1IDEzMDYgODE1IEMxMTcxIDgxNSAxMDY3IDg2NCAxMDU0IDEwMDMgTDEwMzUgMTE3MyBDOTc2IDEyMTkgOTU4IDEyOTkgOTU4IDE0MDQgQzk1OCAxNTQwIDEwNDggMTU5NCAxMjI0IDE1OTQgQzEzNzEgMTU5NCAxNDg0IDE1MzUgMTQ5OCAxMzk5IEwxNTA3IDEzMTggQzE1NTcgMTMwMiAxNTk4IDEyODcgMTYyNiAxMjY3IEwxNTEyIDE1NzQgTDE2ODMgMTU3NCBMMTg2MyAxMDI3IEwxODY4IDEwMjcgTDE5MzMgMTU3NCBMMjA5OSAxNTc0IEwxOTc2IDgxNSBaIiBmaWxsPSIjZmZmIi8+PC9zdmc+Cg==" alt="Hidalgo & Asociados"
-          style={{width:44,height:44,objectFit:"contain",flexShrink:0}}
-          onError={e=>{
-            const f=document.createElement("div");
-            f.className="ha-iso";f.style.width="44px";f.style.height="44px";f.style.fontSize="16px";f.textContent="H&A";
-            e.target.replaceWith(f);
-          }}/>
-        <div style={{display:"flex",flexDirection:"column",lineHeight:1.15}}>
-          <span className="ha-wordmark" style={{fontSize:18}}>Hidalgo & Asociados</span>
-          <h1 style={{fontWeight:700,fontSize:14,color:"var(--text-bright)",margin:0}}>Gestor de Novedades · Payroll</h1>
-        </div>
-        <div style={{marginLeft:"auto",display:"flex",alignItems:"center",gap:14,flexWrap:"wrap"}}>
-          {/* Integra con: logos Axton + Meta4 (sobre chip blanco para legibilidad en ambos temas) */}
-          <div style={{display:"flex",alignItems:"center",gap:8,paddingRight:14,borderRight:"1px solid var(--border)"}}>
-            <span style={{fontSize:12,color:"var(--text-dim)",fontWeight:600}}>Integra con</span>
-            <span className="vendor-chip" title="Axton IT"><img src="Axton_LOGO_ColorAzul-1-1536x293.png" alt="Axton IT" className="vendor-logo" style={{height:16}}/></span>
-            <span className="vendor-chip" title="Meta 4"><img src="meta4_logo_orh.png" alt="Meta 4" className="vendor-logo" style={{height:16}}/></span>
-          </div>
+      {/* Tab Bar */}
+      <div style={{display:"flex",flexWrap:"wrap",background:"var(--bg-card)",borderBottom:"1px solid var(--border)",paddingLeft:24}}>
+        {[["procesar","Procesar","lista"],["clientes","Clientes","empresa"],["nomina","Nómina","personas"],["historial","Historial","reloj"]].map(([id,label,ico])=>(
+          <button key={id} className="tab-btn" onClick={()=>setTab(id)} style={tab===id?S.tabActive:S.tabInactive}><span className={"ic ic-"+ico} aria-hidden="true"/> {label}</button>
+        ))}
+        <div className="estado-chips">
           <div style={{fontSize:12,padding:"6px 12px",borderRadius:8,border:`1px solid ${nomina.length>0?"var(--brand-primary)":"var(--accent-warning)"}`,
             background:nomina.length>0?"rgba(0,172,212,.14)":"rgba(251,191,36,.14)",color:nomina.length>0?"var(--brand-primary)":"var(--accent-warning)"}}>
             {nomina.length>0?`✓ Nómina: ${nomina.length} emp.`:<><span className="ic ic-aviso" aria-hidden="true"/> Sin nómina activa</>}
@@ -1962,18 +2019,7 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
             background:axtonMap?"rgba(30,58,95,.14)":"transparent",color:axtonMap?"var(--brand-secondary)":"var(--text-dim)"}}>
             {axtonMap?`AX: ${axtonMap.concepts.length} conceptos`:"AX: sin mapa"}
           </div>
-          <button className="theme-toggle" onClick={()=>setTheme(t=>t==="dark"?"light":"dark")}
-            title={theme==="dark"?"Cambiar a modo claro":"Cambiar a modo oscuro"}>
-            {theme==="dark"?<><span className="ic ic-sol" aria-hidden="true"/> Claro</>:<><span className="ic ic-luna" aria-hidden="true"/> Oscuro</>}
-          </button>
         </div>
-      </div>
-
-      {/* Tab Bar */}
-      <div style={{display:"flex",background:"var(--bg-card)",borderBottom:"1px solid var(--border)",paddingLeft:24}}>
-        {[["procesar","Procesar","lista"],["clientes","Clientes","empresa"],["nomina","Nómina","personas"],["historial","Historial","reloj"]].map(([id,label,ico])=>(
-          <button key={id} className="tab-btn" onClick={()=>setTab(id)} style={tab===id?S.tabActive:S.tabInactive}><span className={"ic ic-"+ico} aria-hidden="true"/> {label}</button>
-        ))}
       </div>
 
       <div style={{padding:24}}>
@@ -2008,9 +2054,9 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
             {subView==="configurar"&&(
             <div>
 
-            {/* Aviso de privacidad obligatorio (H&A brand skill v2.0 — §5.7) */}
+            {/* Aviso de privacidad */}
             <div className="privacy-notice">
-              <strong><span className="ic ic-aviso" aria-hidden="true"/> Aviso de privacidad:</strong> Por seguridad, no subas información personal real de empleados o clientes a esta herramienta. Usá datos de prueba o anonimizados.
+              <span className="ic ic-candado" aria-hidden="true"/> Los archivos se procesan en tu computadora: no se suben a ningún lado.
             </div>
 
             {/* Step indicators */}
@@ -2523,8 +2569,8 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
 
         {/* ═══ CLIENTES ═══ */}
         {tab==="clientes"&&(
-          <div style={{maxWidth:1100,margin:"0 auto"}}>
-            <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:20}}>
+          <div style={{maxWidth:920,margin:"0 auto"}}>
+            <div style={{display:"flex",flexWrap:"wrap",gap:10,justifyContent:"space-between",alignItems:"center",marginBottom:20}}>
               <h2 style={{fontSize:20,fontWeight:700,color:"var(--text-bright)",margin:0}}>Clientes <span style={{fontSize:13,fontWeight:400,color:"var(--text-dim)"}}>({clients.length})</span></h2>
               <div style={{display:"flex",gap:10}}>
                 <label style={{cursor:"pointer",fontSize:12,color:"var(--brand-primary)",display:"flex",alignItems:"center",gap:4,padding:"7px 12px",background:"var(--bg-card)",border:"1px solid var(--border)",borderRadius:8}}>
@@ -2540,32 +2586,27 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                   style={{...S.btn,...S.btnPrimary}}>+ Nuevo cliente</button>
               </div>
             </div>
-            <div style={{display:"grid",gridTemplateColumns:"repeat(auto-fill,minmax(280px,1fr))",gap:14}}>
-              {clients.map(c=>(
-                <div key={c.id} style={S.card}>
-                  <div style={{display:"flex",justifyContent:"space-between",alignItems:"flex-start",marginBottom:10}}>
-                    <div>
-                      <h3 style={{fontWeight:700,color:"var(--text-bright)",margin:0,fontSize:14}}>{c.name}</h3>
-                      {c.shortName&&<p style={{fontSize:12,color:"var(--text-dim)",margin:0}}>{c.shortName}</p>}
-                    </div>
-                    <span style={{...S.pill(SYSTEMS[c.system]?.text,SYSTEMS[c.system]?.bg,SYSTEMS[c.system]?.border)}}>{SYSTEMS[c.system]?.badge}</span>
-                  </div>
-                  <div style={{fontSize:12,color:"var(--text-dim)",marginBottom:12,lineHeight:1.7}}>
-                    <span>{SYSTEMS[c.system]?.label}</span>
-                    {c.orgId&&<span> · Org {c.orgId}</span>}
-                    {c.convenio&&<span> · {c.convenio}</span>}
-                  </div>
-                  <div style={{display:"flex",gap:6}}>
-                    <button onClick={()=>{setEditCli({...c,concepts:[...(c.concepts||[])]});setModal(true);}}
-                      style={{...S.btn,...S.btnSecondary,flex:1,fontSize:12,padding:"5px 0"}}><span className="ic ic-lapiz" aria-hidden="true"/> Editar</button>
-                    <button onClick={()=>{const b=new Blob([JSON.stringify(c,null,2)],{type:"application/json"});const u=URL.createObjectURL(b);const a=document.createElement("a");a.href=u;a.download=`${c.shortName||c.name}.json`;a.click();URL.revokeObjectURL(u);}}
-                      style={{...S.btn,...S.btnSecondary,flex:1,fontSize:12,padding:"5px 0"}}><span className="ic ic-subir" aria-hidden="true"/> Exportar</button>
-                    <button onClick={()=>{if(confirm(`¿Eliminar ${c.name}?`))setClients(p=>p.filter(x=>x.id!==c.id));}}
-                      style={{...S.btn,background:"var(--border)",color:"var(--text-dim)",fontSize:12,padding:"5px 10px"}}><span className="ic ic-borrar" aria-hidden="true"/></button>
-                  </div>
-                </div>
-              ))}
+            <div className="cli-buscar">
+              <span className="ic ic-lupa" aria-hidden="true"/>
+              <input type="search" value={busCli} onChange={e=>setBusCli(e.target.value)} placeholder="Buscar cliente" aria-label="Buscar cliente"/>
             </div>
+            {clientesVistos.length?(
+              <ul className="cli-lista">
+                {clientesVistos.map(c=>(
+                  <li key={c.id} className="cli-fila">
+                    <div>
+                      <div className="cli-nom">{c.name}</div>
+                      <div className="cli-det">{[c.shortName,c.orgId&&"Org "+c.orgId,c.convenio].filter(Boolean).join(" · ")}</div>
+                    </div>
+                    <span style={{...S.pill(SYSTEMS[c.system]?.text,SYSTEMS[c.system]?.bg,SYSTEMS[c.system]?.border)}}>{SYSTEMS[c.system]?.label}</span>
+                    <button onClick={()=>{setEditCli({...c,concepts:[...(c.concepts||[])]});setModal(true);}} aria-label={"Editar "+c.name}
+                      style={{...S.btn,...S.btnSecondary,fontSize:13,padding:"0 14px",minHeight:40}}><span className="ic ic-lapiz" aria-hidden="true"/> Editar</button>
+                  </li>
+                ))}
+              </ul>
+            ):(
+              <p style={{textAlign:"center",padding:"40px 0",color:"var(--text-dim)",fontSize:14}}>Ningún cliente coincide con "{busCli}".</p>
+            )}
           </div>
         )}
 
@@ -2729,9 +2770,13 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                   <Field label="Convenio / U.O." value={editCli.convenio||""} onChange={v=>setEditCli(p=>({...p,convenio:v}))} placeholder="ej: FUERA DE CONVENIO"/>
                 </div>
               )}
-              <p style={{fontSize:12,color:"var(--border-strong)",fontStyle:"italic",marginTop:8}}>Los conceptos se cargan desde el mapa de conceptos al procesar.</p>
+              <p style={{fontSize:12,color:"var(--text-dim)",fontStyle:"italic",marginTop:8}}>Los conceptos se cargan desde el mapa de conceptos al procesar.</p>
             </div>
-            <div style={{padding:20,borderTop:"1px solid var(--border)",display:"flex",gap:10,justifyContent:"flex-end"}}>
+            <div style={{padding:20,borderTop:"1px solid var(--border)",display:"flex",flexWrap:"wrap",gap:10,justifyContent:"flex-end"}}>
+              {cliGuardado&&<>
+                <button onClick={()=>exportarCliente(cliGuardado)} style={{...S.btn,...S.btnSecondary}}><span className="ic ic-bajar" aria-hidden="true"/> Exportar</button>
+                <button onClick={()=>borrarCliente(cliGuardado)} style={{...S.btn,background:"none",color:"var(--accent-error)",marginRight:"auto"}}><span className="ic ic-borrar" aria-hidden="true"/> Borrar</button>
+              </>}
               <button onClick={()=>{setModal(false);setEditCli(null);}} style={{...S.btn,...S.btnSecondary}}>Cancelar</button>
               <button onClick={()=>saveClient(editCli)} disabled={!editCli.name.trim()}
                 style={{...S.btn,...S.btnPrimary,opacity:editCli.name.trim()?1:.4,fontWeight:700}}>Guardar cliente</button>

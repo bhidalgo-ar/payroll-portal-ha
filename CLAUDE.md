@@ -177,6 +177,15 @@ El template carga React desde `unpkg.com`; si el entorno bloquea salida a intern
 la página queda en `[bundle] error`. En ese caso hay que interceptar esas dos
 requests y servir React desde `npm install react@18.3.1 react-dom@18.3.1`.
 
+### Barra común de las herramientas
+
+Las cinco herramientas de este repo (ids 1 a 5) llevan arriba la misma barra (`.hb`): isotipo,
+nombre igual al del catálogo, Portal, Ayuda y tema. El bloque está copiado en cada HTML porque
+cada herramienta es autónoma: **un cambio en la barra se hace en las cinco**. Los botones propios
+de cada herramienta van en su pantalla, no en la barra. El tema claro u oscuro se guarda en
+`localStorage['hyaPortalTheme']`, el mismo dato que usa el portal (`HyaTema`); los colores salen
+de variables CSS, no de valores fijos, para que anden los dos temas.
+
 ## 6. Inventario de repos de la organización
 
 Estado al 2026-12-21. Actualizar en cada revisión semanal.
