@@ -216,6 +216,23 @@ header .hdr-right{display:flex;align-items:center;gap:10px;flex-shrink:0}
 .summary-group-card .sgc-row:last-child{border-bottom:none}
 .summary-group-card .sgc-row .sgc-label{flex:1;color:var(--navy2)}
 .summary-group-card .sgc-row .sgc-val{font-weight:700;font-variant-numeric:tabular-nums}
+
+/* Íconos de línea (reemplazan a los emojis) */
+.ic{display:inline-block;flex:none;width:1.2em;height:1.2em;vertical-align:-.24em;background:currentColor;-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}
+.ic-aviso{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgNGw5IDE2SDN6Ii8+PHBhdGggZD0iTTEyIDEwdjRNMTIgMTd2LjUiLz48L3N2Zz4=")}
+.ic-carpeta{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMyA3YTIgMiAwIDAgMSAyLTJoNGwyIDJoOGEyIDIgMCAwIDEgMiAydjhhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJ6Ii8+PC9zdmc+")}
+.ic-empresa{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCAyMVY1YTEgMSAwIDAgMSAxLTFoOWExIDEgMCAwIDEgMSAxdjE2TTE1IDEwaDRhMSAxIDAgMCAxIDEgMXYxME0yLjUgMjFoMTlNOCA4aDNNOCAxMmgzTTggMTZoMyIvPjwvc3ZnPg==")}
+.ic-error{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI5Ii8+PHBhdGggZD0iTTkgOWw2IDZNMTUgOWwtNiA2Ii8+PC9zdmc+")}
+.ic-info{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI5Ii8+PHBhdGggZD0iTTEyIDExdjVNMTIgOHYuNSIvPjwvc3ZnPg==")}
+.ic-lapiz{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCAyMGwxLTRMMTYgNWwzIDNMOCAxOXoiLz48cGF0aCBkPSJNMTQgN2wzIDMiLz48L3N2Zz4=")}
+.ic-lista{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNOSA2aDExTTkgMTJoMTFNOSAxOGgxMU00IDZoLjVNNCAxMmguNU00IDE4aC41Ii8+PC9zdmc+")}
+.ic-lupa{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMC41IiBjeT0iMTAuNSIgcj0iNi41Ii8+PHBhdGggZD0iTTE1LjUgMTUuNUwyMSAyMSIvPjwvc3ZnPg==")}
+.ic-moneda{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI5Ii8+PHBhdGggZD0iTTE1IDkuMkMxNC41IDguMyAxMy40IDggMTIgOGMtMS43IDAtMyAuNy0zIDJzMS4zIDEuOCAzIDIgMyAuNyAzIDItMS4zIDItMyAyYy0xLjQgMC0yLjUtLjQtMy0xLjNNMTIgNi4zdjExLjQiLz48L3N2Zz4=")}
+.ic-organismo{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMyA5bDktNSA5IDV6TTUgOXY4TTEwIDl2OE0xNCA5djhNMTkgOXY4TTMgMjBoMTgiLz48L3N2Zz4=")}
+.ic-personas{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSI5IiBjeT0iOCIgcj0iMy41Ii8+PHBhdGggZD0iTTIuNSAyMGE2LjUgNi41IDAgMCAxIDEzIDBNMTYgNC44YTMuNSAzLjUgMCAwIDEgMCA2LjRNMTggMTQuNGE2LjUgNi41IDAgMCAxIDMuNSA1LjYiLz48L3N2Zz4=")}
+.ic-recibo{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNSAzaDE0djE4bC0yLjMtMS43TDE0LjMgMjEgMTIgMTkuMyA5LjcgMjFsLTIuNC0xLjdMNSAyMXoiLz48cGF0aCBkPSJNOSA4aDZNOSAxMmg2Ii8+PC9zdmc+")}
+.ic-revisado{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI5Ii8+PHBhdGggZD0iTTggMTIuNWwzIDMgNS02Ii8+PC9zdmc+")}
+.ic-tabla{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIzIiB5PSI0IiB3aWR0aD0iMTgiIGhlaWdodD0iMTYiIHJ4PSIyIi8+PHBhdGggZD0iTTMgMTBoMThNMyAxNWgxOE0xMCA0djE2Ii8+PC9zdmc+")}
 </style>
 </head>
 <body>
@@ -251,11 +268,11 @@ header .hdr-right{display:flex;align-items:center;gap:10px;flex-shrink:0}
    <div class="file-row">
     <div>
      <label>IMPGAN Diciembre <span class="req">*</span></label>
-     <div class="file-drop" id="zone-impgan-dic"><span class="drop-icon">📊</span><div class="drop-text"><div class="drop-title">IMPGAN Diciembre</div><div class="drop-sub">Arrastrá o hacé click para seleccionar</div><div class="drop-name"></div></div><input type="file" accept=".xlsx,.xls"><button class="clear-btn" title="Quitar">&times;</button></div>
+     <div class="file-drop" id="zone-impgan-dic"><span class="drop-icon"><span class="ic ic-tabla" aria-hidden="true"></span></span><div class="drop-text"><div class="drop-title">IMPGAN Diciembre</div><div class="drop-sub">Arrastrá o hacé click para seleccionar</div><div class="drop-name"></div></div><input type="file" accept=".xlsx,.xls"><button class="clear-btn" title="Quitar">&times;</button></div>
     </div>
     <div>
      <label>IMPGAN Anual / Liq. 99 <span class="req">*</span></label>
-     <div class="file-drop" id="zone-impgan-anual"><span class="drop-icon">📊</span><div class="drop-text"><div class="drop-title">IMPGAN Anual / 99</div><div class="drop-sub">Arrastrá o hacé click para seleccionar</div><div class="drop-name"></div></div><input type="file" accept=".xlsx,.xls"><button class="clear-btn" title="Quitar">&times;</button></div>
+     <div class="file-drop" id="zone-impgan-anual"><span class="drop-icon"><span class="ic ic-tabla" aria-hidden="true"></span></span><div class="drop-text"><div class="drop-title">IMPGAN Anual / 99</div><div class="drop-sub">Arrastrá o hacé click para seleccionar</div><div class="drop-name"></div></div><input type="file" accept=".xlsx,.xls"><button class="clear-btn" title="Quitar">&times;</button></div>
     </div>
    </div>
    <!-- SIRADIG -->
@@ -263,11 +280,11 @@ header .hdr-right{display:flex;align-items:center;gap:10px;flex-shrink:0}
    <div class="file-row">
     <div>
      <label>XMLs Diciembre <span class="opt">opcional</span></label>
-     <div class="file-drop" id="zone-siradig-dic"><span class="drop-icon">📁</span><div class="drop-text"><div class="drop-title">ZIP SIRADIG Diciembre</div><div class="drop-sub">Arrastrá o hacé click</div><div class="drop-name"></div></div><input type="file" accept=".zip"><button class="clear-btn" title="Quitar">&times;</button></div>
+     <div class="file-drop" id="zone-siradig-dic"><span class="drop-icon"><span class="ic ic-carpeta" aria-hidden="true"></span></span><div class="drop-text"><div class="drop-title">ZIP SIRADIG Diciembre</div><div class="drop-sub">Arrastrá o hacé click</div><div class="drop-name"></div></div><input type="file" accept=".zip"><button class="clear-btn" title="Quitar">&times;</button></div>
     </div>
     <div>
      <label>XMLs Anual <span class="opt">opcional</span></label>
-     <div class="file-drop" id="zone-siradig-anual"><span class="drop-icon">📁</span><div class="drop-text"><div class="drop-title">ZIP SIRADIG Anual</div><div class="drop-sub">Arrastrá o hacé click</div><div class="drop-name"></div></div><input type="file" accept=".zip"><button class="clear-btn" title="Quitar">&times;</button></div>
+     <div class="file-drop" id="zone-siradig-anual"><span class="drop-icon"><span class="ic ic-carpeta" aria-hidden="true"></span></span><div class="drop-text"><div class="drop-title">ZIP SIRADIG Anual</div><div class="drop-sub">Arrastrá o hacé click</div><div class="drop-name"></div></div><input type="file" accept=".zip"><button class="clear-btn" title="Quitar">&times;</button></div>
     </div>
    </div>
    <!-- NOMINA -->
@@ -275,7 +292,7 @@ header .hdr-right{display:flex;align-items:center;gap:10px;flex-shrink:0}
    <div class="file-row">
     <div>
      <label>Excel Nómina <span class="opt">opcional</span></label>
-     <div class="file-drop" id="zone-nomina"><span class="drop-icon">👥</span><div class="drop-text"><div class="drop-title">Nómina empleados</div><div class="drop-sub">Arrastrá o hacé click</div><div class="drop-name"></div></div><input type="file" accept=".xlsx,.xls"><button class="clear-btn" title="Quitar">&times;</button></div>
+     <div class="file-drop" id="zone-nomina"><span class="drop-icon"><span class="ic ic-personas" aria-hidden="true"></span></span><div class="drop-text"><div class="drop-title">Nómina empleados</div><div class="drop-sub">Arrastrá o hacé click</div><div class="drop-name"></div></div><input type="file" accept=".xlsx,.xls"><button class="clear-btn" title="Quitar">&times;</button></div>
     </div>
    </div>
   </div>
@@ -336,18 +353,18 @@ const APP_VERSION='4.1';
 const TIPO_LABELS={1:"Cuotas médico-asistenciales",2:"Seguro de vida/muerte",3:"Donaciones",4:"Intereses hipotecario",5:"Sepelio",7:"Gastos médicos/paramédicos",8:"Servicio doméstico",9:"SGR",10:"Vehículos corredor/viajante",11:"Combustible/nafta",21:"Indumentaria/equipamiento laboral",22:"Alquiler inmueble (40%)",23:"Seguros mixtos/ahorro",24:"Seguro de retiro privado",25:"FCI",32:"Gastos de educación",33:"Alquiler",34:"Alquiler (otro)",99:"Otras deducciones"};
 
 const IMPGAN_GROUPS=[
- {id:'haberes',label:'Haberes',icon:'💰',keys:[
+ {id:'haberes',label:'Haberes',icon:'<span class="ic ic-moneda" aria-hidden="true"></span>',keys:[
   {k:'IG_TOT_C_IM_ST',l:'Total Haberes',dir:'income'},
   {k:'TOT_SAC_PRORRA',l:'SAC Prorrateo (informativo)',dir:'income'},
   {k:'IG_SAC_PRES',l:'SAC Presunto (informativo)',dir:'income'},
  ]},
- {id:'retenciones',label:'Retenciones / Aportes',icon:'🏛️',keys:[
+ {id:'retenciones',label:'Retenciones / Aportes',icon:'<span class="ic ic-organismo" aria-hidden="true"></span>',keys:[
   {k:'IG_TOT_JUB_ST',l:'Jubilación',dir:'ded'},
   {k:'IG_T_19032_ST',l:'PAMI / Ley 19.032',dir:'ded'},
   {k:'IG_TOT_OB_S_ST',l:'Obra Social',dir:'ded'},
   {k:'IG_O_DEDUC_REM',l:'Aportes Sindicales',dir:'ded'},
  ]},
- {id:'deducciones',label:'Deducciones',icon:'📝',keys:[
+ {id:'deducciones',label:'Deducciones',icon:'<span class="ic ic-lapiz" aria-hidden="true"></span>',keys:[
   {k:'IG_ALQUILER',l:'Alquiler',dir:'ded'},
   {k:'IG_INT_HIP',l:'Intereses hipotecarios',dir:'ded'},
   {k:'IMP_DED_HON_MED',l:'Honorarios médicos',dir:'ded'},
@@ -368,12 +385,12 @@ const IMPGAN_GROUPS=[
   {k:'IG_HIJOS_REM',l:'Hijos',dir:'ded'},
   {k:'IG_OCARGAS_REM',l:'Otras cargas de familia',dir:'ded'},
  ]},
- {id:'otros_emp',label:'Otros Empleadores',icon:'🏢',keys:[
+ {id:'otros_emp',label:'Otros Empleadores',icon:'<span class="ic ic-empresa" aria-hidden="true"></span>',keys:[
   {k:'BASE_ANT_EMP',l:'Base anterior empleador',dir:'income'},
   {k:'IMP_ANT_EMP',l:'Impuesto anterior empleador',dir:'tax'},
   {k:'REM_ANT_EMP',l:'Remuneración anterior empleador',dir:'income'},
  ]},
- {id:'impuesto',label:'Impuesto',icon:'🧾',keys:[
+ {id:'impuesto',label:'Impuesto',icon:'<span class="ic ic-recibo" aria-hidden="true"></span>',keys:[
   {k:'IMPUESTO_TOTAL',l:'Impuesto Determinado (Escala)',dir:'tax'},
   {k:'ACM_IMPUESTO',l:'Impuesto Retenido Acumulado',dir:'tax'},
   {k:'IMPUESTO',l:'Saldo (Ret./Dev.)',dir:'final'},
@@ -982,10 +999,10 @@ function showGauge(){
 
  // Detail cards
  document.getElementById('gauge-detail').innerHTML=`
-  <div class="gauge-detail-card ok"><div class="gd-icon">✅</div><div class="gd-val">${s.ok}</div><div class="gd-label">Coherentes</div></div>
-  <div class="gauge-detail-card review"><div class="gd-icon">🔍</div><div class="gd-val">${s.review}</div><div class="gd-label">A revisar</div></div>
-  <div class="gauge-detail-card warn"><div class="gd-icon">⚠️</div><div class="gd-val">${s.warn}</div><div class="gd-label">Inconsistentes</div></div>
-  <div class="gauge-detail-card" style="border-color:var(--cyan)"><div class="gd-icon">💲</div><div class="gd-val" style="color:${_APP.stats.totalAjuste>=0?'var(--red)':'var(--green)'};font-size:18px">$${fmt(_APP.stats.totalAjuste)}</div><div class="gd-label">Ajuste neto total</div></div>
+  <div class="gauge-detail-card ok"><div class="gd-icon"><span class="ic ic-revisado" aria-hidden="true"></span></div><div class="gd-val">${s.ok}</div><div class="gd-label">Coherentes</div></div>
+  <div class="gauge-detail-card review"><div class="gd-icon"><span class="ic ic-lupa" aria-hidden="true"></span></div><div class="gd-val">${s.review}</div><div class="gd-label">A revisar</div></div>
+  <div class="gauge-detail-card warn"><div class="gd-icon"><span class="ic ic-aviso" aria-hidden="true"></span></div><div class="gd-val">${s.warn}</div><div class="gd-label">Inconsistentes</div></div>
+  <div class="gauge-detail-card" style="border-color:var(--cyan)"><div class="gd-icon"><span class="ic ic-moneda" aria-hidden="true"></span></div><div class="gd-val" style="color:${_APP.stats.totalAjuste>=0?'var(--red)':'var(--green)'};font-size:18px">$${fmt(_APP.stats.totalAjuste)}</div><div class="gd-label">Ajuste neto total</div></div>
  `;
 }
 
@@ -1156,7 +1173,7 @@ function buildCard(emp){
  const saldoDicCls=abs(saldoDic)<0.01?'dif-zero':saldoDic>0?'dif-neg':'dif-pos';
 
  let zoneA=`<div style="padding:14px 18px 12px;background:#f8fafc;border-bottom:1.5px solid var(--border)">`;
- zoneA+=`<div style="font-size:12px;font-weight:700;color:var(--gray);margin-bottom:10px">🧾 Impuesto</div>`;
+ zoneA+=`<div style="font-size:12px;font-weight:700;color:var(--gray);margin-bottom:10px"><span class="ic ic-recibo" aria-hidden="true"></span> Impuesto</div>`;
  zoneA+=`<table class="ded-table"><thead><tr><th>Concepto</th><th>Diciembre</th><th>Anual</th><th>Diferencia</th></tr></thead><tbody>`;
  zoneA+=`<tr><td class="rubro-name">Impuesto Determinado <span style="color:var(--gray);font-size:12px">(Escala)</span></td><td class="num">${fmt(detDic)}</td><td class="num">${fmt(detAnual)}</td><td class="${dc(detDif,'dif-neg','dif-pos')}">${detDif>0?'+':''}${fmt(detDif)}</td></tr>`;
  zoneA+=`<tr><td class="rubro-name">(−) Impuesto Retenido <span style="color:var(--gray);font-size:12px">(Acumulado)</span></td><td class="num">${fmt(retDic)}</td><td class="num">${fmt(retAnual)}</td><td class="${dc(retDif,'dif-pos','dif-neg')}">${retDif>0?'+':''}${fmt(retDif)}</td></tr>`;
@@ -1172,7 +1189,7 @@ function buildCard(emp){
 
  // ── ZONE B: Resumen IG (collapsible) ──
  const zbId=cardId+'-zb';
- let zoneB=`<div class="group-header" onclick="toggleGroup('${zbId}')"><span class="gh-icon">📊</span>Resumen IG<span class="gh-chev">▼</span></div>`;
+ let zoneB=`<div class="group-header" onclick="toggleGroup('${zbId}')"><span class="gh-icon"><span class="ic ic-tabla" aria-hidden="true"></span></span>Resumen IG<span class="gh-chev">▼</span></div>`;
  zoneB+=`<div class="group-content" id="${zbId}">`;
 
  // Sub: Haberes
@@ -1232,7 +1249,7 @@ function buildCard(emp){
  let zoneC='';
  if(emp.siradigDiffs&&Object.keys(emp.siradigDiffs).length){
   const zcId=cardId+'-zc';
-  zoneC+=`<div class="group-header" onclick="toggleGroup('${zcId}')"><span class="gh-icon">📁</span>SIRADIG — Deducciones declaradas<span class="gh-chev">▼</span></div>`;
+  zoneC+=`<div class="group-header" onclick="toggleGroup('${zcId}')"><span class="gh-icon"><span class="ic ic-carpeta" aria-hidden="true"></span></span>SIRADIG — Deducciones declaradas<span class="gh-chev">▼</span></div>`;
   zoneC+=`<div class="group-content" id="${zcId}">`;
   zoneC+=`<table class="ded-table"><thead><tr><th>Rubro</th><th>Diciembre</th><th>Anual</th><th>Diferencia</th></tr></thead><tbody>`;
   let stDic=0,stAnu=0,stDif=0;
@@ -1249,8 +1266,8 @@ function buildCard(emp){
  // ── INSIGHTS ──
  let insSection='';
  if(emp.insights.length){
-  const icons={favorable:'✅',unfavorable:'❌',warning:'⚠️',info:'ℹ️'};
-  insSection=`<div class="insight-list">`+emp.insights.map(i=>`<div class="insight-card ${i.type}"><span class="ic-icon">${icons[i.type]||'ℹ️'}</span>${i.text}</div>`).join('')+`</div>`;
+  const icons={favorable:'<span class="ic ic-revisado" aria-hidden="true"></span>',unfavorable:'<span class="ic ic-error" aria-hidden="true"></span>',warning:'<span class="ic ic-aviso" aria-hidden="true"></span>',info:'<span class="ic ic-info" aria-hidden="true"></span>'};
+  insSection=`<div class="insight-list">`+emp.insights.map(i=>`<div class="insight-card ${i.type}"><span class="ic-icon">${icons[i.type]||'<span class="ic ic-info" aria-hidden="true"></span>'}</span>${i.text}</div>`).join('')+`</div>`;
  }
 
  return `<div class="emp-card${isBaja?' baja':''}" id="${cardId}">
@@ -1334,7 +1351,7 @@ function renderAudit(){
 
  // Inconsistencies
  const inconsistent=_APP.employees.filter(e=>e.coherencia==='inconsistente');
- h+=`<div class="audit-section"><h3>⚠️ Inconsistentes (${inconsistent.length})</h3>`;
+ h+=`<div class="audit-section"><h3><span class="ic ic-aviso" aria-hidden="true"></span> Inconsistentes (${inconsistent.length})</h3>`;
  if(inconsistent.length){
   h+=`<table class="audit-table"><thead><tr><th>Legajo</th><th>Empleado</th><th>Detalle</th></tr></thead><tbody>`;
   for(const e of inconsistent){
@@ -1348,7 +1365,7 @@ function renderAudit(){
  // Unmapped columns
  const unmapped=[..._APP.unmappedDic,..._APP.unmappedAnual].filter((v,i,a)=>a.indexOf(v)===i);
  if(unmapped.length){
-  h+=`<div class="audit-section"><h3>📋 Columnas no mapeadas (${unmapped.length})</h3>`;
+  h+=`<div class="audit-section"><h3><span class="ic ic-lista" aria-hidden="true"></span> Columnas no mapeadas (${unmapped.length})</h3>`;
   h+=`<div style="padding:12px;background:white;border:1.5px solid var(--border);border-radius:10px;font-size:12px;color:var(--gray);line-height:1.8">`;
   h+=unmapped.map(c=>`<span class="mpill">${c}</span>`).join(' ');
   h+=`</div></div>`;

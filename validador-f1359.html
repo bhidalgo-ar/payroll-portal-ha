@@ -437,7 +437,7 @@
   .detail-section details { margin-bottom:6px; }
   .detail-section details summary { cursor:pointer; font-weight:600; font-size:12px; color:var(--text2); padding:5px 0 4px 0; user-select:none; list-style:none; display:flex; align-items:center; gap:6px; border-bottom:1px solid var(--border); margin-bottom:6px; }
   .detail-section details summary::-webkit-details-marker { display:none; }
-  .detail-section details summary::before { content:'▶'; font-size:12px; color:var(--muted); transition:transform .15s; }
+  .detail-section details summary::before { content:'<span class="ic ic-reproducir" aria-hidden="true"></span>'; font-size:12px; color:var(--muted); transition:transform .15s; }
   .detail-section details[open] summary::before { transform:rotate(90deg); }
 
   .report-textarea {
@@ -712,7 +712,7 @@
 
   /* ── SIDEBAR CAMPO REFERENCE ────────────────────────── */
   .sb-reg-detail summary { cursor: pointer; font-size: 12px; color: var(--accent); padding: 4px 0; list-style: none; }
-  .sb-reg-detail summary::before { content: '▶ '; font-size: 12px; }
+  .sb-reg-detail summary::before { content: '<span class="ic ic-reproducir" aria-hidden="true"></span> '; font-size: 12px; }
   .sb-reg-detail[open] summary::before { content: '▼ '; }
   .sb-fields-table { width: 100%; border-collapse: collapse; font-size: 12px; margin: 4px 0 8px; }
   .sb-fields-table th { color: var(--muted); font-weight: 500; border-bottom: 1px solid var(--border); padding: 2px 4px; text-align: left; }
@@ -877,6 +877,22 @@
   .sb-link:hover { color:var(--hya-light); text-decoration:underline; }
   .sb-link:last-child { border-bottom:none; }
   .sb-tip { font-size:12px; color:var(--text2); background:var(--surface2); border-radius:6px; padding:8px 10px; line-height:1.6; margin-top:6px; border-left:2px solid var(--accent); }
+
+/* Íconos de línea (reemplazan a los emojis) */
+.ic{display:inline-block;flex:none;width:1.2em;height:1.2em;vertical-align:-.24em;background:currentColor;-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}
+.ic-aviso{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgNGw5IDE2SDN6Ii8+PHBhdGggZD0iTTEyIDEwdjRNMTIgMTd2LjUiLz48L3N2Zz4=")}
+.ic-ayuda{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI5Ii8+PHBhdGggZD0iTTkuNSA5LjVhMi41IDIuNSAwIDEgMSAzLjYgMi4yYy0uNy40LTEuMS45LTEuMSAxLjhNMTIgMTYuNXYuNSIvPjwvc3ZnPg==")}
+.ic-hoja{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTQgM0g3YTIgMiAwIDAgMC0yIDJ2MTRhMiAyIDAgMCAwIDIgMmgxMGEyIDIgMCAwIDAgMi0yVjh6Ii8+PHBhdGggZD0iTTE0IDN2NWg1TTkgMTNoNk05IDE3aDQiLz48L3N2Zz4=")}
+.ic-info{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI5Ii8+PHBhdGggZD0iTTEyIDExdjVNMTIgOHYuNSIvPjwvc3ZnPg==")}
+.ic-lista{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNOSA2aDExTTkgMTJoMTFNOSAxOGgxMU00IDZoLjVNNCAxMmguNU00IDE4aC41Ii8+PC9zdmc+")}
+.ic-luna{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjAgMTQuNUE4LjUgOC41IDAgMCAxIDkuNSA0YTguNSA4LjUgMCAxIDAgMTAuNSAxMC41eiIvPjwvc3ZnPg==")}
+.ic-organismo{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMyA5bDktNSA5IDV6TTUgOXY4TTEwIDl2OE0xNCA5djhNMTkgOXY4TTMgMjBoMTgiLz48L3N2Zz4=")}
+.ic-persona{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjgiIHI9IjQiLz48cGF0aCBkPSJNNCAyMWE4IDggMCAwIDEgMTYgMCIvPjwvc3ZnPg==")}
+.ic-personas{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSI5IiBjeT0iOCIgcj0iMy41Ii8+PHBhdGggZD0iTTIuNSAyMGE2LjUgNi41IDAgMCAxIDEzIDBNMTYgNC44YTMuNSAzLjUgMCAwIDEgMCA2LjRNMTggMTQuNGE2LjUgNi41IDAgMCAxIDMuNSA1LjYiLz48L3N2Zz4=")}
+.ic-rayo{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTMgM0w1IDE0aDZsLTEgNyA4LTExaC02eiIvPjwvc3ZnPg==")}
+.ic-reproducir{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIyLjUiIHk9IjUiIHdpZHRoPSIxOSIgaGVpZ2h0PSIxNCIgcng9IjQiLz48cGF0aCBkPSJNMTAgOWw1IDMtNSAzeiIvPjwvc3ZnPg==")}
+.ic-sol{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI0Ii8+PHBhdGggZD0iTTEyIDIuNXYyTTEyIDE5LjV2Mk0yLjUgMTJoMk0xOS41IDEyaDJNNS4zIDUuM2wxLjQgMS40TTE3LjMgMTcuM2wxLjQgMS40TTE4LjcgNS4zbC0xLjQgMS40TTYuNyAxNy4zbC0xLjQgMS40Ii8+PC9zdmc+")}
+.ic-tabla{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIzIiB5PSI0IiB3aWR0aD0iMTgiIGhlaWdodD0iMTYiIHJ4PSIyIi8+PHBhdGggZD0iTTMgMTBoMThNMyAxNWgxOE0xMCA0djE2Ii8+PC9zdmc+")}
 </style>
 </head>
 <body>
@@ -891,11 +907,11 @@
     </div>
   </div>
   <div class="header-actions">
-    <button class="btn-icon" id="btnTheme" onclick="toggleTheme()" title="Cambiar tema">☀️ Claro</button>
-    <button class="btn-icon" onclick="toggleAyuda()" title="Qué hace este control · Paso a paso">❓ Ayuda</button>
-    <button class="btn-icon" onclick="toggleSidebar()" title="Referencia rápida">📋 Referencia</button>
-    <button class="btn-icon" onclick="window.open('https://auth.afip.gob.ar/contribuyente_/login.xhtml','_blank')" title="Ir a ARCA (AFIP)">🏛 ARCA</button>
-    <button class="btn-icon" id="btnExportErrors" onclick="exportErrorsExcel()" title="Descargar errores en Excel" style="display:none">📊 Errores</button>
+    <button class="btn-icon" id="btnTheme" onclick="toggleTheme()" title="Cambiar tema"><span class="ic ic-sol" aria-hidden="true"></span> Claro</button>
+    <button class="btn-icon" onclick="toggleAyuda()" title="Qué hace este control · Paso a paso"><span class="ic ic-ayuda" aria-hidden="true"></span> Ayuda</button>
+    <button class="btn-icon" onclick="toggleSidebar()" title="Referencia rápida"><span class="ic ic-lista" aria-hidden="true"></span> Referencia</button>
+    <button class="btn-icon" onclick="window.open('https://auth.afip.gob.ar/contribuyente_/login.xhtml','_blank')" title="Ir a ARCA (AFIP)"><span class="ic ic-organismo" aria-hidden="true"></span> ARCA</button>
+    <button class="btn-icon" id="btnExportErrors" onclick="exportErrorsExcel()" title="Descargar errores en Excel" style="display:none"><span class="ic ic-tabla" aria-hidden="true"></span> Errores</button>
   </div>
 </div>
 
@@ -915,7 +931,7 @@
 <div class="sidebar-overlay" id="ayudaOverlay" onclick="toggleAyuda()"></div>
 <div class="sidebar" id="ayudaPanel">
   <div class="sidebar-head">
-    <h2>❓ Qué hace este control</h2>
+    <h2><span class="ic ic-ayuda" aria-hidden="true"></span> Qué hace este control</h2>
     <button class="sidebar-close" onclick="toggleAyuda()">✕</button>
   </div>
   <div class="sidebar-body" style="padding:16px;overflow-y:auto;flex:1;">
@@ -958,7 +974,7 @@
         <li>Hacé clic en <strong>Validar</strong>.</li>
         <li>Revisá el resumen: chips de totales, tabla por empleado, columnas <em>Error</em> (formato ARCA) y <em>Diferencia</em> (cruce con reporte).</li>
         <li>Usá el <strong>buscador</strong> para filtrar por legajo, nombre o CUIL.</li>
-        <li>Descargá el detalle en Excel con <strong>📊 Errores</strong> para compartirlo o archivarlo.</li>
+        <li>Descargá el detalle en Excel con <strong><span class="ic ic-tabla" aria-hidden="true"></span> Errores</strong> para compartirlo o archivarlo.</li>
       </ol>
     </div>
 
@@ -1068,7 +1084,7 @@
 
 <div id="configBar" class="config-bar" onclick="expandConfig()" title="Click para editar configuración">
   <div class="config-bar-info">
-    <span class="cb-icon">📄</span>
+    <span class="cb-icon"><span class="ic ic-hoja" aria-hidden="true"></span></span>
     <span id="cbFile">—</span>
     <span class="cb-sep">·</span>
     <span id="cbAnio">—</span>
@@ -1085,8 +1101,8 @@
     <div class="panel-title">Configuración</div>
 
     <div class="mode-toggle">
-      <button class="mode-btn active" id="btnModeInd" onclick="setMode('individual')">👤 Individual</button>
-      <button class="mode-btn"        id="btnModeMas" onclick="setMode('masiva')">👥 Nómina completa</button>
+      <button class="mode-btn active" id="btnModeInd" onclick="setMode('individual')"><span class="ic ic-persona" aria-hidden="true"></span> Individual</button>
+      <button class="mode-btn"        id="btnModeMas" onclick="setMode('masiva')"><span class="ic ic-personas" aria-hidden="true"></span> Nómina completa</button>
     </div>
 
     <div class="field-group">
@@ -1213,7 +1229,7 @@
       Validar
     </button>
     <button class="btn-validate" id="btnExportPdf" onclick="exportF1359Pdf()" style="display:none;margin-top:8px;background:var(--accent2,#2a6dd9);font-size:13px;padding:10px 18px;">
-      📄 PDF F.1359
+      <span class="ic ic-hoja" aria-hidden="true"></span> PDF F.1359
     </button>
   </div>
 
@@ -2573,7 +2589,7 @@ function buildCrossTableHTML(crossResults, opts) {
       txtCell = `<span style="color:var(--danger)">${fmt(r.txtExact)}</span>`
               + `<span class="note-inline">Valor no encontrado en ±30 col.</span>`;
     } else if (r.status === 'warn') {
-      icon = '<span class="cross-warn">⚠</span>'; rowCls = 'row-warn';
+      icon = '<span class="cross-warn"><span class="ic ic-aviso" aria-hidden="true"></span></span>'; rowCls = 'row-warn';
       txtCell = fmt(r.txtExact);
     } else if (r.status === 'txt-only') {
       icon = '<span class="cross-skip">●</span>'; rowCls = 'row-info';
@@ -2680,7 +2696,7 @@ function renderResults(errores, advertencias, oks, infos, lines, crossResults) {
     html += `<span>✓</span><span>Sin errores ni discrepancias</span>`;
   } else {
     if (grandErr > 0)  html += `<span>✗</span><span>${grandErr} error${grandErr !== 1 ? 'es' : ''} crítico${grandErr !== 1 ? 's' : ''}</span>`;
-    if (grandWarn > 0) html += `<span class="warn-icon">⚠</span><span class="banner-warn-text">${grandWarn} advertencia${grandWarn !== 1 ? 's' : ''}</span>`;
+    if (grandWarn > 0) html += `<span class="warn-icon"><span class="ic ic-aviso" aria-hidden="true"></span></span><span class="banner-warn-text">${grandWarn} advertencia${grandWarn !== 1 ? 's' : ''}</span>`;
     html += `<button class="banner-detail-btn" onclick="toggleErrorSidebar()">Ver detalle →</button>`;
   }
   html += `</div>`;
@@ -2695,9 +2711,9 @@ function renderResults(errores, advertencias, oks, infos, lines, crossResults) {
   html += `<div class="separator"></div>`;
   html += `<div class="summary-bar">`;
   if (totalErr > 0)  html += `<div class="summary-chip chip-err">✗ ${totalErr} error${totalErr !== 1 ? 'es' : ''} TXT</div>`;
-  if (totalWarn > 0) html += `<div class="summary-chip chip-warn">⚠ ${totalWarn} advertencia${totalWarn !== 1 ? 's' : ''}</div>`;
+  if (totalWarn > 0) html += `<div class="summary-chip chip-warn"><span class="ic ic-aviso" aria-hidden="true"></span> ${totalWarn} advertencia${totalWarn !== 1 ? 's' : ''}</div>`;
   html += `<div class="summary-chip chip-ok">✓ ${totalOk} correcto${totalOk !== 1 ? 's' : ''}</div>`;
-  html += `<div class="summary-chip chip-info">ℹ ${infos.length} info</div>`;
+  html += `<div class="summary-chip chip-info"><span class="ic ic-info" aria-hidden="true"></span> ${infos.length} info</div>`;
   html += `</div>`;
 
   if (totalErr === 0 && totalWarn === 0) {
@@ -2969,14 +2985,14 @@ function initTheme() {
 function applyLight() {
   document.body.classList.add('light-mode');
   const btn = document.getElementById('btnTheme');
-  if (btn) btn.innerHTML = '🌙 Oscuro';
+  if (btn) btn.innerHTML = '<span class="ic ic-luna" aria-hidden="true"></span> Oscuro';
   localStorage.setItem('hya-theme', 'light');
 }
 
 function applyDark() {
   document.body.classList.remove('light-mode');
   const btn = document.getElementById('btnTheme');
-  if (btn) btn.innerHTML = '☀️ Claro';
+  if (btn) btn.innerHTML = '<span class="ic ic-sol" aria-hidden="true"></span> Claro';
   localStorage.setItem('hya-theme', 'dark');
 }
 
@@ -3043,7 +3059,7 @@ function populateErrorSidebar(errores, advertencias, crossResults) {
   }
 
   if (advertencias.length > 0) {
-    h += `<div class="esb-section"><div class="esb-title chip-warn">⚠ Advertencias TXT (${advertencias.length})</div>`;
+    h += `<div class="esb-section"><div class="esb-title chip-warn"><span class="ic ic-aviso" aria-hidden="true"></span> Advertencias TXT (${advertencias.length})</div>`;
     for (const w of advertencias) {
       h += `<div class="esb-item item-warn">
         <div class="esb-msg">${w.msg}</div>
@@ -3549,7 +3565,7 @@ async function validarMasiva() {
   // Bloquear botón mientras procesa
   const btnVal = document.getElementById('btnValidar');
   const textoOriginal = btnVal ? btnVal.textContent.trim() : 'Validar nómina';
-  if (btnVal) { btnVal.disabled = true; btnVal.textContent = '⏳ Procesando...'; }
+  if (btnVal) { btnVal.disabled = true; btnVal.textContent = 'Procesando…'; }
 
   // Fase 1 — Dividir TXT en líneas
   showProgress('Leyendo archivo TXT…', '', null);
@@ -3685,13 +3701,13 @@ function renderResultsMasiva(resultados, errores, advertencias, oks, infos, exce
   const sinNominaCount = resultados.filter(r => r.sinNomina).length;
 
   let html = `<div class="masiva-filter-bar">`;
-  html += `<button class="summary-chip chip-info chip-filter" data-filter="all" onclick="applyChipFilter(this)">👥 ${total} empleado${total !== 1 ? 's' : ''}</button>`;
+  html += `<button class="summary-chip chip-info chip-filter" data-filter="all" onclick="applyChipFilter(this)"><span class="ic ic-personas" aria-hidden="true"></span> ${total} empleado${total !== 1 ? 's' : ''}</button>`;
   if (conErrTxt)  html += `<button class="summary-chip chip-err chip-filter" data-filter="errARCA" onclick="applyChipFilter(this)">✗ ${conErrTxt} con errores ARCA</button>`;
-  if (conErrDif)  html += `<button class="summary-chip chip-err chip-filter" data-filter="dif" onclick="applyChipFilter(this)">⚡ ${conErrDif} con diferencias</button>`;
-  if (conWarn)    html += `<button class="summary-chip chip-warn chip-filter" data-filter="adv" onclick="applyChipFilter(this)">⚠ ${conWarn} con advertencias</button>`;
+  if (conErrDif)  html += `<button class="summary-chip chip-err chip-filter" data-filter="dif" onclick="applyChipFilter(this)"><span class="ic ic-rayo" aria-hidden="true"></span> ${conErrDif} con diferencias</button>`;
+  if (conWarn)    html += `<button class="summary-chip chip-warn chip-filter" data-filter="adv" onclick="applyChipFilter(this)"><span class="ic ic-aviso" aria-hidden="true"></span> ${conWarn} con advertencias</button>`;
   html += `<button class="summary-chip chip-ok chip-filter" data-filter="ok" onclick="applyChipFilter(this)">✓ ${ok} sin problemas</button>`;
-  if (sinNominaCount) html += `<button class="summary-chip chip-not-found chip-filter" data-filter="sinNomina" onclick="applyChipFilter(this)">⚠ ${sinNominaCount} sin nómina</button>`;
-  if (sinTxt.length)  html += `<span class="summary-chip chip-not-found">⚠ ${sinTxt.length} en nómina sin TXT</span>`;
+  if (sinNominaCount) html += `<button class="summary-chip chip-not-found chip-filter" data-filter="sinNomina" onclick="applyChipFilter(this)"><span class="ic ic-aviso" aria-hidden="true"></span> ${sinNominaCount} sin nómina</button>`;
+  if (sinTxt.length)  html += `<span class="summary-chip chip-not-found"><span class="ic ic-aviso" aria-hidden="true"></span> ${sinTxt.length} en nómina sin TXT</span>`;
   html += `</div>`;
 
   if (excelMeta?.warning) {
@@ -3766,12 +3782,12 @@ function renderResultsMasiva(resultados, errores, advertencias, oks, infos, exce
 
     const difIcon = r.crossResults === null
       ? `<span class="cross-skip">—</span>`
-      : isDif       ? `<span class="cross-err" title="${r.crossErr} diferencia(s)">⚡ ${r.crossErr}</span>`
+      : isDif       ? `<span class="cross-err" title="${r.crossErr} diferencia(s)"><span class="ic ic-rayo" aria-hidden="true"></span> ${r.crossErr}</span>`
       : r.crossOk   ? `<span class="cross-ok">✓ ${r.crossOk}</span>`
       : `<span class="cross-skip">—</span>`;
 
     const advIcon = isAdv
-      ? `<span class="cross-warn" title="${r.tWarn.length + r.crossWarn} advertencia(s)">⚠ ${r.tWarn.length + r.crossWarn}</span>`
+      ? `<span class="cross-warn" title="${r.tWarn.length + r.crossWarn} advertencia(s)"><span class="ic ic-aviso" aria-hidden="true"></span> ${r.tWarn.length + r.crossWarn}</span>`
       : `<span class="cross-ok">✓</span>`;
 
     const nombreMostrar = r.nombreNomina || r.nombre || '';

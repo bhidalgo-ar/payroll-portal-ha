@@ -116,6 +116,30 @@
   /* Step indicator */
   .step-circle{transition:background .2s,box-shadow .2s}
   .step-circle-active{box-shadow:0 0 0 4px rgba(0,172,212,.22)}
+
+/* Íconos de línea (reemplazan a los emojis) */
+.ic{display:inline-block;flex:none;width:1.2em;height:1.2em;vertical-align:-.24em;background:currentColor;-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}
+.ic-aviso{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgNGw5IDE2SDN6Ii8+PHBhdGggZD0iTTEyIDEwdjRNMTIgMTd2LjUiLz48L3N2Zz4=")}
+.ic-bajar{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgNHYxMU03IDExbDUgNSA1LTVNNSAyMGgxNCIvPjwvc3ZnPg==")}
+.ic-borrar{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCA3aDE2TTkgN1Y0aDZ2M002IDdsMSAxM2gxMGwxLTEzTTEwIDExdjVNMTQgMTF2NSIvPjwvc3ZnPg==")}
+.ic-carpeta{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMyA3YTIgMiAwIDAgMSAyLTJoNGwyIDJoOGEyIDIgMCAwIDEgMiAydjhhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJ6Ii8+PC9zdmc+")}
+.ic-ciclo{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCAxMWE4IDggMCAwIDEgMTQtNC41TDIwIDlNMjAgNHY1aC01TTIwIDEzYTggOCAwIDAgMS0xNCA0LjVMNCAxNU00IDIwdi01aDUiLz48L3N2Zz4=")}
+.ic-empresa{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCAyMVY1YTEgMSAwIDAgMSAxLTFoOWExIDEgMCAwIDEgMSAxdjE2TTE1IDEwaDRhMSAxIDAgMCAxIDEgMXYxME0yLjUgMjFoMTlNOCA4aDNNOCAxMmgzTTggMTZoMyIvPjwvc3ZnPg==")}
+.ic-engranaje{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIzLjUiLz48cGF0aCBkPSJNMTIgMi41djRNMTIgMTcuNXY0TTIuNSAxMmg0TTE3LjUgMTJoNE01LjMgNS4zbDIuOCAyLjhNMTUuOSAxNS45bDIuOCAyLjhNMTguNyA1LjNsLTIuOCAyLjhNOC4xIDE1LjlsLTIuOCAyLjgiLz48L3N2Zz4=")}
+.ic-error{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI5Ii8+PHBhdGggZD0iTTkgOWw2IDZNMTUgOWwtNiA2Ii8+PC9zdmc+")}
+.ic-hoja{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTQgM0g3YTIgMiAwIDAgMC0yIDJ2MTRhMiAyIDAgMCAwIDIgMmgxMGEyIDIgMCAwIDAgMi0yVjh6Ii8+PHBhdGggZD0iTTE0IDN2NWg1TTkgMTNoNk05IDE3aDQiLz48L3N2Zz4=")}
+.ic-idea{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNOSAxOGg2TTEwIDIxaDRNOC41IDE1Yy0xLjUtMS4yLTIuNS0zLTIuNS01YTYgNiAwIDAgMSAxMiAwYzAgMi0xIDMuOC0yLjUgNXoiLz48L3N2Zz4=")}
+.ic-lapiz{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNNCAyMGwxLTRMMTYgNWwzIDNMOCAxOXoiLz48cGF0aCBkPSJNMTQgN2wzIDMiLz48L3N2Zz4=")}
+.ic-libro{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgNmMtMi0xLjUtNS0yLTktMnYxNGM0IDAgNyAuNSA5IDIgMi0xLjUgNS0yIDktMlY0Yy00IDAtNyAuNS05IDJ6TTEyIDZ2MTQiLz48L3N2Zz4=")}
+.ic-lista{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNOSA2aDExTTkgMTJoMTFNOSAxOGgxMU00IDZoLjVNNCAxMmguNU00IDE4aC41Ii8+PC9zdmc+")}
+.ic-luna{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMjAgMTQuNUE4LjUgOC41IDAgMCAxIDkuNSA0YTguNSA4LjUgMCAxIDAgMTAuNSAxMC41eiIvPjwvc3ZnPg==")}
+.ic-lupa{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMC41IiBjeT0iMTAuNSIgcj0iNi41Ii8+PHBhdGggZD0iTTE1LjUgMTUuNUwyMSAyMSIvPjwvc3ZnPg==")}
+.ic-personas{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSI5IiBjeT0iOCIgcj0iMy41Ii8+PHBhdGggZD0iTTIuNSAyMGE2LjUgNi41IDAgMCAxIDEzIDBNMTYgNC44YTMuNSAzLjUgMCAwIDEgMCA2LjRNMTggMTQuNGE2LjUgNi41IDAgMCAxIDMuNSA1LjYiLz48L3N2Zz4=")}
+.ic-reloj{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI5Ii8+PHBhdGggZD0iTTEyIDd2NWwzLjUgMiIvPjwvc3ZnPg==")}
+.ic-revisado{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI5Ii8+PHBhdGggZD0iTTggMTIuNWwzIDMgNS02Ii8+PC9zdmc+")}
+.ic-sol{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI0Ii8+PHBhdGggZD0iTTEyIDIuNXYyTTEyIDE5LjV2Mk0yLjUgMTJoMk0xOS41IDEyaDJNNS4zIDUuM2wxLjQgMS40TTE3LjMgMTcuM2wxLjQgMS40TTE4LjcgNS4zbC0xLjQgMS40TTYuNyAxNy4zbC0xLjQgMS40Ii8+PC9zdmc+")}
+.ic-subir{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgMTZWNU03IDlsNS01IDUgNU01IDIwaDE0Ii8+PC9zdmc+")}
+.ic-tabla{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIzIiB5PSI0IiB3aWR0aD0iMTgiIGhlaWdodD0iMTYiIHJ4PSIyIi8+PHBhdGggZD0iTTMgMTBoMThNMyAxNWgxOE0xMCA0djE2Ii8+PC9zdmc+")}
 </style>
 </head>
 <body>
@@ -166,7 +190,7 @@ const SOURCE_ERPS={
 function renderErpIcon(key){
   if(key==="axton")return(<span className="erp-icon-wrap"><img src="Axton_LOGO_ColorAzul-1-1536x293.png" alt="Axton IT" className="erp-icon"/></span>);
   if(key==="meta4")return(<span className="erp-icon-wrap"><img src="meta4_logo_orh.png" alt="Meta 4" className="erp-icon"/></span>);
-  return(<span style={{fontSize:32,display:"inline-block",lineHeight:1}}>📄</span>);
+  return(<span style={{fontSize:32,display:"inline-block",lineHeight:1}}><span className="ic ic-hoja" aria-hidden="true"/></span>);
 }
 
 /* Tipos de archivo de novedades — fuente única de verdad para claves, labels y colores.
@@ -474,7 +498,7 @@ function DropZone({onFile,onFiles,label,accept=".xlsx,.xls,.csv",multiple=false}
       onDrop={e=>{e.preventDefault();setDrag(false);handleFiles(e.dataTransfer.files);}}
       style={{border:`2px dashed ${drag?"var(--brand-primary)":"var(--border-strong)"}`,borderRadius:12,padding:"2rem",textAlign:"center",cursor:"pointer",transition:"all .2s",background:drag?"rgba(34,211,238,.06)":"transparent"}}>
       <input ref={ref} type="file" accept={accept} multiple={multiple} style={{display:"none"}} onChange={e=>{handleFiles(e.target.files);e.target.value=""}}/>
-      <div style={{fontSize:36,marginBottom:8}}>📂</div>
+      <div style={{fontSize:36,marginBottom:8}}><span className="ic ic-carpeta" aria-hidden="true"/></div>
       <p style={{color:"var(--text)",fontWeight:500,fontSize:14}}>{label}</p>
       <p style={{color:"var(--text-dim)",fontSize:12,marginTop:4}}>Arrastrá o hacé click {multiple?"— uno o más archivos":""} — .xlsx / .xls / .csv</p>
     </div>
@@ -512,7 +536,7 @@ function IssueBlock({label,color,bg,isErr,children,count}){
       <button onClick={()=>setOpen(o=>!o)}
         style={{display:"flex",alignItems:"center",gap:6,background:"none",border:"none",cursor:"pointer",padding:0,marginBottom:open?6:0,width:"100%",textAlign:"left"}}>
         <span style={{fontSize:12,color,minWidth:10}}>{open?"▾":"▸"}</span>
-        <span style={{fontSize:12,color,fontWeight:700}}>{isErr?"⛔":"⚠"} {label}</span>
+        <span style={{fontSize:12,color,fontWeight:700}}>{isErr?<span className="ic ic-error" aria-hidden="true"/>:<span className="ic ic-aviso" aria-hidden="true"/>} {label}</span>
         <span style={{fontSize:12,color:"var(--text-dim)",marginLeft:4}}>({count})</span>
       </button>
       {open&&<div>{children}</div>}
@@ -695,7 +719,7 @@ function GlobalValidationCard({files,period,onSelectFile}){
         ):(
           <div>
             <div style={{background:"rgba(251,146,60,.10)",border:"1px solid var(--accent-retro)",borderRadius:8,padding:"9px 14px",marginBottom:10}}>
-              <p style={{margin:0,fontSize:12,color:"var(--accent-retro)",fontWeight:700}}>⚠ {mergedRetros.length} {mergedRetros.length===1?"novedad":"novedades"} de períodos anteriores en todos los archivos</p>
+              <p style={{margin:0,fontSize:12,color:"var(--accent-retro)",fontWeight:700}}><span className="ic ic-aviso" aria-hidden="true"/> {mergedRetros.length} {mergedRetros.length===1?"novedad":"novedades"} de períodos anteriores en todos los archivos</p>
             </div>
             <div style={{maxHeight:320,overflowY:"auto",borderRadius:8,border:"1px solid var(--border)"}}>
               <table className="preview-table" style={{fontSize:12}}>
@@ -756,7 +780,7 @@ function ValidationPanel({validation,onDownload,period}){
       {/* Header */}
       <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:12}}>
         <h2 style={{...S.h2,margin:0}}>⑥ Validación</h2>
-        <button onClick={onDownload} style={{...S.btn,background:"var(--bg-select)",color:"var(--accent-info)",border:"1px solid var(--accent-info)",padding:"6px 14px",fontSize:12}}>📥 Descargar .xlsx</button>
+        <button onClick={onDownload} style={{...S.btn,background:"var(--bg-select)",color:"var(--accent-info)",border:"1px solid var(--accent-info)",padding:"6px 14px",fontSize:12}}><span className="ic ic-bajar" aria-hidden="true"/> Descargar .xlsx</button>
       </div>
       {/* Stat pills */}
       <div style={{display:"flex",gap:8,marginBottom:12,flexWrap:"wrap"}}>
@@ -829,7 +853,7 @@ function ValidationPanel({validation,onDownload,period}){
                 <div style={{background:"rgba(251,146,60,.10)",border:"1px solid var(--accent-retro)",borderRadius:8,padding:"10px 14px",marginTop:8}}>
                   <p style={{margin:0,fontSize:12,color:"var(--accent-retro)",fontWeight:600,cursor:"pointer"}}
                     onClick={()=>setActiveTab("retroactivos")}>
-                    ⚠ {retroCount} retroactivo{retroCount!==1?"s":""} detectados — ver pestaña Retroactivos →
+                    <span className="ic ic-aviso" aria-hidden="true"/> {retroCount} retroactivo{retroCount!==1?"s":""} detectados — ver pestaña Retroactivos →
                   </p>
                 </div>
               )}
@@ -1094,7 +1118,7 @@ function ValidationPanel({validation,onDownload,period}){
             <div>
               <div style={{background:"rgba(251,146,60,.10)",border:"1px solid var(--accent-retro)",borderRadius:8,padding:"12px 16px",marginBottom:12}}>
                 <p style={{margin:0,fontSize:13,color:"var(--accent-retro)",fontWeight:700}}>
-                  ⚠ {retroCount} {retroCount===1?"novedad corresponde":"novedades corresponden"} a un período distinto de {MONTHS_ES[period.month-1]} {period.year}
+                  <span className="ic ic-aviso" aria-hidden="true"/> {retroCount} {retroCount===1?"novedad corresponde":"novedades corresponden"} a un período distinto de {MONTHS_ES[period.month-1]} {period.year}
                 </p>
                 <p style={{margin:"4px 0 0",fontSize:12,color:"var(--text-muted)"}}>Estas novedades requieren tratamiento especial como retroactivos antes de importar.</p>
               </div>
@@ -1185,7 +1209,7 @@ function AnalysisPanel({analysis,detected}){
       {analysis.notes.length>0&&(
         <div style={{marginBottom:12}}>
           {analysis.notes.map((n,i)=>(
-            <div key={i} style={{fontSize:12,color:"var(--text-muted)",padding:"2px 0"}}>💡 {n}</div>
+            <div key={i} style={{fontSize:12,color:"var(--text-muted)",padding:"2px 0"}}><span className="ic ic-idea" aria-hidden="true"/> {n}</div>
           ))}
         </div>
       )}
@@ -1932,7 +1956,7 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
           </div>
           <div style={{fontSize:12,padding:"6px 12px",borderRadius:8,border:`1px solid ${nomina.length>0?"var(--brand-primary)":"var(--accent-warning)"}`,
             background:nomina.length>0?"rgba(0,172,212,.14)":"rgba(251,191,36,.14)",color:nomina.length>0?"var(--brand-primary)":"var(--accent-warning)"}}>
-            {nomina.length>0?`✓ Nómina: ${nomina.length} emp.`:"⚠ Sin nómina activa"}
+            {nomina.length>0?`✓ Nómina: ${nomina.length} emp.`:<><span className="ic ic-aviso" aria-hidden="true"/> Sin nómina activa</>}
           </div>
           <div style={{fontSize:12,padding:"6px 12px",borderRadius:8,border:`1px solid ${axtonMap?"var(--brand-secondary)":"var(--border)"}`,
             background:axtonMap?"rgba(30,58,95,.14)":"transparent",color:axtonMap?"var(--brand-secondary)":"var(--text-dim)"}}>
@@ -1940,15 +1964,15 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
           </div>
           <button className="theme-toggle" onClick={()=>setTheme(t=>t==="dark"?"light":"dark")}
             title={theme==="dark"?"Cambiar a modo claro":"Cambiar a modo oscuro"}>
-            {theme==="dark"?"☀ Claro":"🌙 Oscuro"}
+            {theme==="dark"?<><span className="ic ic-sol" aria-hidden="true"/> Claro</>:<><span className="ic ic-luna" aria-hidden="true"/> Oscuro</>}
           </button>
         </div>
       </div>
 
       {/* Tab Bar */}
       <div style={{display:"flex",background:"var(--bg-card)",borderBottom:"1px solid var(--border)",paddingLeft:24}}>
-        {[["procesar","📋 Procesar"],["clientes","🏢 Clientes"],["nomina","👥 Nómina"],["historial","📜 Historial"]].map(([id,label])=>(
-          <button key={id} className="tab-btn" onClick={()=>setTab(id)} style={tab===id?S.tabActive:S.tabInactive}>{label}</button>
+        {[["procesar","Procesar","lista"],["clientes","Clientes","empresa"],["nomina","Nómina","personas"],["historial","Historial","reloj"]].map(([id,label,ico])=>(
+          <button key={id} className="tab-btn" onClick={()=>setTab(id)} style={tab===id?S.tabActive:S.tabInactive}><span className={"ic ic-"+ico} aria-hidden="true"/> {label}</button>
         ))}
       </div>
 
@@ -1986,7 +2010,7 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
 
             {/* Aviso de privacidad obligatorio (H&A brand skill v2.0 — §5.7) */}
             <div className="privacy-notice">
-              <strong>⚠ Aviso de privacidad:</strong> Por seguridad, no subas información personal real de empleados o clientes a esta herramienta. Usá datos de prueba o anonimizados.
+              <strong><span className="ic ic-aviso" aria-hidden="true"/> Aviso de privacidad:</strong> Por seguridad, no subas información personal real de empleados o clientes a esta herramienta. Usá datos de prueba o anonimizados.
             </div>
 
             {/* Step indicators */}
@@ -2088,7 +2112,7 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                 {selCli?.system==="axton"?(
                   axtonMap?(
                     <div style={{display:"flex",alignItems:"center",gap:12,background:"rgba(0,172,212,.10)",border:"1px solid var(--brand-primary)",borderRadius:8,padding:"10px 14px"}}>
-                      <span style={{fontSize:18}}>✅</span>
+                      <span style={{fontSize:18}}><span className="ic ic-revisado" aria-hidden="true"/></span>
                       <div style={{flex:1}}>
                         <p style={{margin:0,fontSize:12,color:"var(--brand-primary)",fontWeight:500}}>{axtonMap.name}</p>
                         <p style={{margin:0,fontSize:12,color:"var(--text-muted)"}}>{axtonMap.concepts.length} conceptos cargados globalmente</p>
@@ -2097,13 +2121,13 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                     </div>
                   ):(
                     <div style={{background:"rgba(146,64,14,.12)",border:"1px solid var(--accent-warning)",borderRadius:8,padding:"10px 14px",fontSize:12,color:"var(--accent-warning)"}}>
-                      ⚠ No hay mapa Axton cargado. Subilo en la pestaña <strong>Nómina</strong> → Conceptos Axton.
+                      <span className="ic ic-aviso" aria-hidden="true"/> No hay mapa Axton cargado. Subilo en la pestaña <strong>Nómina</strong> → Conceptos Axton.
                     </div>
                   )
                 ):(
                   clientMap?(
                     <div style={{display:"flex",alignItems:"center",gap:12,background:"rgba(0,172,212,.10)",border:"1px solid var(--brand-primary)",borderRadius:8,padding:"10px 14px"}}>
-                      <span style={{fontSize:18}}>✅</span>
+                      <span style={{fontSize:18}}><span className="ic ic-revisado" aria-hidden="true"/></span>
                       <div style={{flex:1}}>
                         <p style={{margin:0,fontSize:12,color:"var(--brand-primary)",fontWeight:500}}>{clientMap.name}</p>
                         <p style={{margin:0,fontSize:12,color:"var(--text-muted)"}}>{clientMap.concepts.length} conceptos</p>
@@ -2114,7 +2138,7 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                     <label style={{display:"flex",alignItems:"center",gap:10,border:"1px dashed var(--brand-primary)",borderRadius:8,padding:"12px 14px",cursor:"pointer",background:"rgba(14,116,144,.06)"}}>
                       <input type="file" accept=".xlsx,.xls,.csv" style={{display:"none"}}
                         onChange={e=>{const f=e.target.files?.[0];if(f)handleMeta4MapFile(f);e.target.value="";}}/>
-                      <span style={{fontSize:24}}>📁</span>
+                      <span style={{fontSize:24}}><span className="ic ic-carpeta" aria-hidden="true"/></span>
                       <div>
                         <p style={{margin:0,fontSize:12,color:"var(--brand-primary)",fontWeight:500}}>Subir mapa de conceptos Meta 4</p>
                         <p style={{margin:0,fontSize:12,color:"var(--text-dim)"}}>Excel con hoja CONCEPTO_UNIDAD — auto-parseo + inferencia de tipo</p>
@@ -2172,7 +2196,7 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                   <div style={{marginTop:14,padding:14,borderRadius:10,background:"rgba(0,172,212,.06)",border:"1px solid var(--brand-primary)"}}>
                     <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:10}}>
                       <span style={{fontSize:12,fontWeight:700,color:"var(--brand-primary)"}}>
-                        ⚙ Procesando {procStatus.current+1} de {procStatus.total}
+                        <span className="ic ic-engranaje" aria-hidden="true"/> Procesando {procStatus.current+1} de {procStatus.total}
                       </span>
                       <span style={{fontSize:12,color:"var(--text-muted)"}}>{Math.round(procStatus.items.reduce((s,it)=>s+it.progress,0)/procStatus.total)}%</span>
                     </div>
@@ -2184,7 +2208,7 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                     <div style={{display:"flex",flexDirection:"column",gap:8,maxHeight:200,overflowY:"auto"}}>
                       {procStatus.items.map((it,idx)=>{
                         const phaseLbl={queued:"En cola",reading:"Leyendo…",analyzing:"Analizando…",validating:"Validando…",done:"Listo",error:"Error"}[it.phase]||it.phase;
-                        const phaseIcon={queued:"⏳",reading:"📖",analyzing:"🔍",validating:"✓",done:"✅",error:"⚠"}[it.phase]||"•";
+                        const phaseIcon={queued:<span className="ic ic-reloj" aria-hidden="true"/>,reading:<span className="ic ic-libro" aria-hidden="true"/>,analyzing:<span className="ic ic-lupa" aria-hidden="true"/>,validating:"✓",done:<span className="ic ic-revisado" aria-hidden="true"/>,error:<span className="ic ic-aviso" aria-hidden="true"/>}[it.phase]||"•";
                         return(
                           <div key={idx}>
                             <div style={{display:"flex",alignItems:"center",gap:8,fontSize:12}}>
@@ -2241,8 +2265,8 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                               <div style={{fontSize:12,color:"var(--text-muted)"}}>
                                 {f.type===FILE_TYPES.error.key?(<span style={{color:"var(--accent-error)"}}>{f.errorMsg}</span>):
                                   <>{filas} filas · {f.headers.length} cols
-                                    {f.hadFilter&&<span style={{marginLeft:6,color:"var(--accent-warning)"}}>🔍 filtros desactivados</span>}
-                                    {f.isRowFormat&&<span style={{marginLeft:6,color:"var(--brand-primary)"}}>🔁 formato fila</span>}
+                                    {f.hadFilter&&<span style={{marginLeft:6,color:"var(--accent-warning)"}}><span className="ic ic-lupa" aria-hidden="true"/> filtros desactivados</span>}
+                                    {f.isRowFormat&&<span style={{marginLeft:6,color:"var(--brand-primary)"}}><span className="ic ic-ciclo" aria-hidden="true"/> formato fila</span>}
                                     {v&&<span style={{marginLeft:8,color:v.errors.length>0?"var(--accent-error)":"var(--brand-primary)"}}>
                                       ✓ {v.errors.length} err · {v.warnings.length} adv
                                     </span>}
@@ -2267,7 +2291,7 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                     </div>
                     <div style={{marginTop:10,display:"flex",gap:8,flexWrap:"wrap"}}>
                       <button onClick={()=>{setFiles([]);setSelFileId(null);}}
-                        style={{...S.btn,...S.btnSecondary,fontSize:12,padding:"6px 12px"}}>🗑 Vaciar lista</button>
+                        style={{...S.btn,...S.btnSecondary,fontSize:12,padding:"6px 12px"}}><span className="ic ic-borrar" aria-hidden="true"/> Vaciar lista</button>
                       <button onClick={runValidationAll} disabled={!files.some(f=>f.type!==FILE_TYPES.error.key)}
                         style={{...S.btn,...S.btnPrimary,fontSize:12,padding:"6px 12px",opacity:files.some(f=>f.type!==FILE_TYPES.error.key)?1:.4}}>
                         ✓ Validar todos
@@ -2335,7 +2359,7 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                 {selFile.isRowFormat?(
                   <div>
                     <div style={{display:"inline-flex",alignItems:"center",gap:6,background:"rgba(34,211,238,.08)",border:"1px solid var(--brand-primary)",borderRadius:6,padding:"5px 12px",marginBottom:12,fontSize:12,color:"var(--brand-primary)"}}>
-                      🔁 Pass-through — confirmá las columnas clave
+                      <span className="ic ic-ciclo" aria-hidden="true"/> Pass-through — confirmá las columnas clave
                     </div>
                     <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:10}}>
                       {[["Legajo *","colLeg"],["Nombre","colNom"],
@@ -2450,28 +2474,28 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                     style={{padding:"14px 18px",borderRadius:10,border:"none",fontWeight:700,fontSize:14,color:"var(--brand-on-primary)",
                       background:FILE_TYPES.auto.color,cursor:fileGroups.auto.length?"pointer":"not-allowed",
                       display:"flex",alignItems:"center",justifyContent:"center",gap:8}}>
-                    ⬇ {FILE_TYPES.auto.label}
+                    <span className="ic ic-bajar" aria-hidden="true"/> {FILE_TYPES.auto.label}
                     <span style={{fontSize:12,fontWeight:400,opacity:.85}}>({fileGroups.auto.length} {fileGroups.auto.length===1?"archivo":"archivos"})</span>
                   </button>
                   <button className="export-btn" onClick={()=>doExportGrouped(FILE_TYPES.mutual.key)} disabled={!fileGroups.mutual.length}
                     style={{padding:"14px 18px",borderRadius:10,border:"none",fontWeight:700,fontSize:14,color:"var(--brand-on-primary)",
                       background:FILE_TYPES.mutual.color,cursor:fileGroups.mutual.length?"pointer":"not-allowed",
                       display:"flex",alignItems:"center",justifyContent:"center",gap:8}}>
-                    ⬇ {FILE_TYPES.mutual.label}
+                    <span className="ic ic-bajar" aria-hidden="true"/> {FILE_TYPES.mutual.label}
                     <span style={{fontSize:12,fontWeight:400,opacity:.85}}>({fileGroups.mutual.length} {fileGroups.mutual.length===1?"archivo":"archivos"})</span>
                   </button>
                   <button className="export-btn" onClick={()=>doExportGrouped(FILE_TYPES.axton.key)} disabled={!fileGroups.axton.length}
                     style={{padding:"14px 18px",borderRadius:10,border:"none",fontWeight:700,fontSize:14,color:"var(--brand-on-primary)",
                       background:FILE_TYPES.axton.color,cursor:fileGroups.axton.length?"pointer":"not-allowed",
                       display:"flex",alignItems:"center",justifyContent:"center",gap:8}}>
-                    ⬇ {FILE_TYPES.axton.label}
+                    <span className="ic ic-bajar" aria-hidden="true"/> {FILE_TYPES.axton.label}
                     <span style={{fontSize:12,fontWeight:400,opacity:.85}}>({fileGroups.axton.length} {fileGroups.axton.length===1?"archivo":"archivos"})</span>
                   </button>
                   <button className="export-btn" onClick={doDownloadReport}
                     style={{padding:"14px 18px",borderRadius:10,border:"none",fontWeight:700,fontSize:14,color:"var(--brand-on-primary)",
                       background:"var(--brand-secondary)",cursor:"pointer",
                       display:"flex",alignItems:"center",justifyContent:"center",gap:8}}>
-                    📊 Reporte de validación
+                    <span className="ic ic-tabla" aria-hidden="true"/> Reporte de validación
                   </button>
                 </div>
                 <p style={{fontSize:12,color:"var(--text-dim)",marginTop:6}}>
@@ -2483,7 +2507,7 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
             {/* Done */}
             {step===5&&(
               <div className="fade-in" style={{background:"rgba(0,172,212,.14)",border:"1px solid var(--brand-primary)",borderRadius:12,padding:24,textAlign:"center"}}>
-                <div style={{fontSize:44,marginBottom:10}}>🎉</div>
+                <div style={{fontSize:44,marginBottom:10}}><span className="ic ic-revisado" aria-hidden="true"/></div>
                 <p style={{color:"var(--brand-primary)",fontWeight:700,fontSize:18}}>¡Archivo(s) generado(s)!</p>
                 <p style={{color:"var(--text-muted)",fontSize:13,marginTop:4}}>La descarga debería iniciarse automáticamente.</p>
                 <button onClick={()=>{setStep(1);setSelId("");resetProcessing();setSourceErp("otro");}}
@@ -2504,7 +2528,7 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
               <h2 style={{fontSize:20,fontWeight:700,color:"var(--text-bright)",margin:0}}>Clientes <span style={{fontSize:13,fontWeight:400,color:"var(--text-dim)"}}>({clients.length})</span></h2>
               <div style={{display:"flex",gap:10}}>
                 <label style={{cursor:"pointer",fontSize:12,color:"var(--brand-primary)",display:"flex",alignItems:"center",gap:4,padding:"7px 12px",background:"var(--bg-card)",border:"1px solid var(--border)",borderRadius:8}}>
-                  📥 Importar JSON
+                  <span className="ic ic-bajar" aria-hidden="true"/> Importar JSON
                   <input type="file" accept=".json" style={{display:"none"}} onChange={e=>{
                     const f=e.target.files?.[0];if(!f)return;
                     const r=new FileReader();
@@ -2533,11 +2557,11 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                   </div>
                   <div style={{display:"flex",gap:6}}>
                     <button onClick={()=>{setEditCli({...c,concepts:[...(c.concepts||[])]});setModal(true);}}
-                      style={{...S.btn,...S.btnSecondary,flex:1,fontSize:12,padding:"5px 0"}}>✏️ Editar</button>
+                      style={{...S.btn,...S.btnSecondary,flex:1,fontSize:12,padding:"5px 0"}}><span className="ic ic-lapiz" aria-hidden="true"/> Editar</button>
                     <button onClick={()=>{const b=new Blob([JSON.stringify(c,null,2)],{type:"application/json"});const u=URL.createObjectURL(b);const a=document.createElement("a");a.href=u;a.download=`${c.shortName||c.name}.json`;a.click();URL.revokeObjectURL(u);}}
-                      style={{...S.btn,...S.btnSecondary,flex:1,fontSize:12,padding:"5px 0"}}>📤 Exportar</button>
+                      style={{...S.btn,...S.btnSecondary,flex:1,fontSize:12,padding:"5px 0"}}><span className="ic ic-subir" aria-hidden="true"/> Exportar</button>
                     <button onClick={()=>{if(confirm(`¿Eliminar ${c.name}?`))setClients(p=>p.filter(x=>x.id!==c.id));}}
-                      style={{...S.btn,background:"var(--border)",color:"var(--text-dim)",fontSize:12,padding:"5px 10px"}}>🗑</button>
+                      style={{...S.btn,background:"var(--border)",color:"var(--text-dim)",fontSize:12,padding:"5px 10px"}}><span className="ic ic-borrar" aria-hidden="true"/></button>
                   </div>
                 </div>
               ))}
@@ -2562,7 +2586,7 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
               <div style={{marginTop:20}}>
                 <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:10}}>
                   <h3 style={{fontSize:12,fontWeight:700,color:"var(--text-muted)",margin:0}}>Vista previa (primeros 20)</h3>
-                  <button onClick={()=>{if(confirm("¿Limpiar nómina?"))setNomina([]);}} style={{fontSize:12,color:"var(--accent-error)",background:"none",border:"none",cursor:"pointer"}}>🗑 Limpiar</button>
+                  <button onClick={()=>{if(confirm("¿Limpiar nómina?"))setNomina([]);}} style={{fontSize:12,color:"var(--accent-error)",background:"none",border:"none",cursor:"pointer"}}><span className="ic ic-borrar" aria-hidden="true"/> Limpiar</button>
                 </div>
                 <div style={{borderRadius:10,border:"1px solid var(--border)",overflow:"hidden"}}>
                   <table className="preview-table">
@@ -2582,19 +2606,19 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
             {/* Axton concept map — global */}
             <div style={{marginTop:32,paddingTop:24,borderTop:"1px solid var(--border)"}}>
               <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:4}}>
-                <h3 style={{fontSize:14,fontWeight:700,color:"var(--accent-info)",margin:0}}>📋 Mapa de Conceptos — Axton IT</h3>
+                <h3 style={{fontSize:14,fontWeight:700,color:"var(--accent-info)",margin:0}}><span className="ic ic-lista" aria-hidden="true"/> Mapa de Conceptos — Axton IT</h3>
                 <span style={{fontSize:12,color:"var(--text-dim)"}}>Global · persiste entre sesiones</span>
               </div>
               <p style={{color:"var(--text-dim)",fontSize:12,marginBottom:14}}>Subí el ReporteConceptos.xlsx de Axton. Se usa para todos los clientes Axton y se guarda permanentemente.</p>
               {axtonMap?(
                 <div style={{background:"var(--bg-card)",borderRadius:10,border:"1px solid var(--brand-primary)",padding:14}}>
                   <div style={{display:"flex",alignItems:"center",gap:10,marginBottom:12}}>
-                    <span style={{fontSize:18}}>✅</span>
+                    <span style={{fontSize:18}}><span className="ic ic-revisado" aria-hidden="true"/></span>
                     <div style={{flex:1}}>
                       <p style={{margin:0,color:"var(--brand-primary)",fontWeight:600,fontSize:12}}>{axtonMap.name}</p>
                       <p style={{margin:0,color:"var(--text-muted)",fontSize:12}}>{axtonMap.concepts.length} conceptos · Actualizado: {axtonMap.updated}</p>
                     </div>
-                    <button onClick={()=>{if(confirm("¿Limpiar mapa Axton?"))setAxtonMap(null);}} style={{fontSize:12,color:"var(--accent-error)",background:"none",border:"none",cursor:"pointer"}}>🗑 Limpiar</button>
+                    <button onClick={()=>{if(confirm("¿Limpiar mapa Axton?"))setAxtonMap(null);}} style={{fontSize:12,color:"var(--accent-error)",background:"none",border:"none",cursor:"pointer"}}><span className="ic ic-borrar" aria-hidden="true"/> Limpiar</button>
                   </div>
                   <div style={{maxHeight:200,overflow:"auto",borderRadius:6,border:"1px solid var(--border)"}}>
                     <table className="preview-table">
@@ -2624,7 +2648,7 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
                 <label style={{display:"flex",alignItems:"center",gap:12,border:"1px dashed var(--accent-info)",borderRadius:10,padding:14,cursor:"pointer",background:"rgba(37,99,235,.05)"}}>
                   <input type="file" accept=".xlsx,.xls,.csv" style={{display:"none"}}
                     onChange={e=>{const f=e.target.files?.[0];if(f)handleAxtonMapFile(f);e.target.value="";}}/>
-                  <span style={{fontSize:26}}>📁</span>
+                  <span style={{fontSize:26}}><span className="ic ic-carpeta" aria-hidden="true"/></span>
                   <div>
                     <p style={{margin:0,fontSize:12,color:"var(--accent-info)",fontWeight:500}}>Subir ReporteConceptos.xlsx (Axton)</p>
                     <p style={{margin:0,fontSize:12,color:"var(--text-dim)"}}>Auto-detecta columnas Numero/Concepto/Tipo/Grupo · Infiere tipo de valor por nombre</p>
@@ -2640,11 +2664,11 @@ function confirmNominaMap({data,hr,legajo,nombre,uo,fechaIngreso}){
           <div style={{maxWidth:1100,margin:"0 auto"}}>
             <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:20}}>
               <h2 style={{fontSize:20,fontWeight:700,color:"var(--text-bright)",margin:0}}>Historial</h2>
-              {history.length>0&&<button onClick={()=>{if(confirm("¿Borrar todo?"))setHistory([]);}} style={{fontSize:12,color:"var(--accent-error)",background:"none",border:"none",cursor:"pointer"}}>🗑 Borrar todo</button>}
+              {history.length>0&&<button onClick={()=>{if(confirm("¿Borrar todo?"))setHistory([]);}} style={{fontSize:12,color:"var(--accent-error)",background:"none",border:"none",cursor:"pointer"}}><span className="ic ic-borrar" aria-hidden="true"/> Borrar todo</button>}
             </div>
             {!history.length?(
               <div style={{textAlign:"center",padding:"80px 0",color:"var(--text-dim)"}}>
-                <div style={{fontSize:48,marginBottom:14}}>📜</div>
+                <div style={{fontSize:48,marginBottom:14}}><span className="ic ic-reloj" aria-hidden="true"/></div>
                 <p>Los archivos generados aparecerán acá</p>
               </div>
             ):(

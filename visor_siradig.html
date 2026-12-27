@@ -119,6 +119,13 @@ tbody td.zero { color: var(--text-muted); }
 ::-webkit-scrollbar-thumb:hover { background: var(--text-muted); }
 
 .no-data { display: none; }
+
+/* Íconos de línea (reemplazan a los emojis) */
+.ic{display:inline-block;flex:none;width:1.2em;height:1.2em;vertical-align:-.24em;background:currentColor;-webkit-mask:var(--i) center/contain no-repeat;mask:var(--i) center/contain no-repeat}
+.ic-bajar{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgNHYxMU03IDExbDUgNSA1LTVNNSAyMGgxNCIvPjwvc3ZnPg==")}
+.ic-hoja{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTQgM0g3YTIgMiAwIDAgMC0yIDJ2MTRhMiAyIDAgMCAwIDIgMmgxMGEyIDIgMCAwIDAgMi0yVjh6Ii8+PHBhdGggZD0iTTE0IDN2NWg1TTkgMTNoNk05IDE3aDQiLz48L3N2Zz4=")}
+.ic-lupa{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMC41IiBjeT0iMTAuNSIgcj0iNi41Ii8+PHBhdGggZD0iTTE1LjUgMTUuNUwyMSAyMSIvPjwvc3ZnPg==")}
+.ic-tabla{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIzIiB5PSI0IiB3aWR0aD0iMTgiIGhlaWdodD0iMTYiIHJ4PSIyIi8+PHBhdGggZD0iTTMgMTBoMThNMyAxNWgxOE0xMCA0djE2Ii8+PC9zdmc+")}
 </style>
 </head>
 <body>
@@ -142,14 +149,14 @@ tbody td.zero { color: var(--text-muted); }
 <div class="import-panel" id="importPanel">
   <div class="drop-zone" id="dropTxt" ondragover="ev.preventDefault();this.classList.add('drag-over')" ondragleave="this.classList.remove('drag-over')" ondrop="handleDropTxt(event)">
     <input type="file" accept=".txt" multiple onchange="handleFilesTxt(this.files)">
-    <div class="icon">📄</div>
+    <div class="icon"><span class="ic ic-hoja" aria-hidden="true"></span></div>
     <h3>Archivos F1359 (.txt)</h3>
     <p>Arrastrá uno o más archivos TXT del F1359<br>o hacé click para seleccionar</p>
     <div class="file-list" id="txtFileList"></div>
   </div>
   <div class="drop-zone" id="dropXls" ondragover="ev.preventDefault();this.classList.add('drag-over')" ondragleave="this.classList.remove('drag-over')" ondrop="handleDropXls(event)">
     <input type="file" accept=".xls,.xlsx,.csv" onchange="handleFileNomina(this.files[0])">
-    <div class="icon">📊</div>
+    <div class="icon"><span class="ic ic-tabla" aria-hidden="true"></span></div>
     <h3>Nómina de Empleados (.xls / .xlsx)</h3>
     <p>Debe contener columnas: CUIL, Legajo, Nombre<br>(con o sin guiones en el CUIL)</p>
     <div class="file-list" id="xlsFileList"></div>
@@ -182,11 +189,11 @@ tbody td.zero { color: var(--text-muted); }
 <div id="mainView" style="display:none">
   <div class="controls">
     <div class="search-box">
-      <span class="ico">🔍</span>
+      <span class="ico"><span class="ic ic-lupa" aria-hidden="true"></span></span>
       <input type="text" id="searchInput" placeholder="Buscar por Legajo, CUIL o Nombre…" oninput="applyFilters()">
     </div>
     <div class="spacer"></div>
-    <button class="btn btn-success" onclick="exportExcel()">⬇ Exportar Excel</button>
+    <button class="btn btn-success" onclick="exportExcel()"><span class="ic ic-bajar" aria-hidden="true"></span> Exportar Excel</button>
   </div>
 
   <div class="tabs" id="tabsBar"></div>
@@ -197,7 +204,7 @@ tbody td.zero { color: var(--text-muted); }
       <tbody id="tableBody"></tbody>
     </table>
     <div class="empty-state" id="emptyState" style="display:none">
-      <div class="ico">🔎</div>
+      <div class="ico"><span class="ic ic-lupa" aria-hidden="true"></span></div>
       <p>Sin resultados para la búsqueda actual</p>
     </div>
   </div>

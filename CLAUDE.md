@@ -31,7 +31,7 @@ cambiar el catálogo alcanza con editar `apps.json` y pushear** — no hay build
   "nombre": "Validador de Recibos",
   "descripcion": "...",         // una línea, qué hace y sobre qué archivos
   "url": "https://bhidalgo-ar.github.io/validadorrecibos/",
-  "icono": "🧾",
+  "icono": "🧾",               // el portal lo cambia por un ícono de línea (ICO_APP en index.html)
   "version": "1.0",             // ver §3
   "cambios": 12,                // cambios funcionales acumulados (lo escribe revisar-catalogo.mjs); ordena el portal
   "versionPropia": true,        // sólo si la app lleva su propia numeración entera (vN en los commits): no se auto-incrementa
