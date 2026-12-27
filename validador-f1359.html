@@ -42,29 +42,27 @@
   }
 
   .header {
-    padding: 28px 36px;
-    border-bottom: 2px solid var(--accent);
+    padding: 10px 32px;
+    border-bottom: 1px solid var(--border);
     display: flex;
-    align-items: flex-start;
+    align-items: center;
     justify-content: space-between;
     flex-wrap: wrap;
-    gap: 16px;
-    background: linear-gradient(135deg, rgba(0,153,204,0.03) 0%, rgba(0,180,216,0.01) 100%);
+    gap: 10px 16px;
+    background: var(--surface);
   }
 
-  .header-left h1 {
-    font-size: 24px;
-    font-weight: 700;
-    letter-spacing: -0.8px;
-    color: var(--text);
-    margin: 0;
-  }
+  .header p { color: var(--text2); font-size: 13px; margin: 0; }
 
-  .header-left p {
-    color: var(--muted);
-    font-size: 12px;
-    margin: 4px 0 0 0;
-  }
+  .faltan { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 6px; font-size: 13px; color: var(--text2); }
+  .faltan li { display: flex; gap: 8px; align-items: flex-start; line-height: 1.45; }
+  .faltan li::before { content: '○'; flex: none; width: 14px; text-align: center; }
+  .faltan .ok { color: var(--ok-tx); }
+  .faltan .ok::before { content: '✓'; }
+  .faltan .falta { color: var(--warn-tx); font-weight: 600; }
+  .faltan .falta::before { content: '⚠'; }
+  .cuando { margin: 8px 0 0; font-size: 13px; color: var(--text2); text-align: center; }
+  .cuando[hidden] { display: none; }
 
   .badge {
     display: inline-block;
@@ -793,7 +791,6 @@
   }
   body.light-mode .dropzone { background: var(--surface2); }
   body.light-mode .raw-preview { color: #4A6080; }
-  body.light-mode .header { background: linear-gradient(135deg, rgba(0,119,170,0.06) 0%, rgba(0,144,192,0.03) 100%); }
 
   /* ── BOTONES HEADER ──────────────────────────────────── */
   .header-actions { display:flex; align-items:center; gap:8px; }
@@ -836,9 +833,8 @@
     overflow-y: auto;
     transform: translateX(100%);
     transition: transform 0.25s cubic-bezier(0.4,0,0.2,1);
-    box-shadow: -8px 0 32px rgba(0,0,0,0.3);
   }
-  .sidebar.open { transform: translateX(0); }
+  .sidebar.open { box-shadow: -8px 0 32px rgba(0,0,0,0.3); transform: translateX(0); }
   .sidebar::-webkit-scrollbar { width: 4px; }
   .sidebar::-webkit-scrollbar-thumb { background: var(--border); border-radius: 4px; }
   .sidebar-head {
@@ -893,22 +889,55 @@
 .ic-reproducir{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIyLjUiIHk9IjUiIHdpZHRoPSIxOSIgaGVpZ2h0PSIxNCIgcng9IjQiLz48cGF0aCBkPSJNMTAgOWw1IDMtNSAzeiIvPjwvc3ZnPg==")}
 .ic-sol{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSI0Ii8+PHBhdGggZD0iTTEyIDIuNXYyTTEyIDE5LjV2Mk0yLjUgMTJoMk0xOS41IDEyaDJNNS4zIDUuM2wxLjQgMS40TTE3LjMgMTcuM2wxLjQgMS40TTE4LjcgNS4zbC0xLjQgMS40TTYuNyAxNy4zbC0xLjQgMS40Ii8+PC9zdmc+")}
 .ic-tabla{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIzIiB5PSI0IiB3aWR0aD0iMTgiIGhlaWdodD0iMTYiIHJ4PSIyIi8+PHBhdGggZD0iTTMgMTBoMThNMyAxNWgxOE0xMCA0djE2Ii8+PC9zdmc+")}
+
+  /* En el celular el panel no empuja la página: la tabla se desliza sola */
+  .panel { min-width: 0; }
+  #resultsContainer { overflow-x: auto; }
+
+/* ── Barra común de las herramientas (igual en las cinco) ── */
+.hb{--hb-f:#fff;--hb-b:#DDE5EF;--hb-t:#15263D;--hb-g:#4A6080;--hb-s:#F0F4F8;--hb-a:#007896;position:sticky;top:0;z-index:90;display:flex;align-items:center;gap:10px;min-height:56px;padding:8px 20px;background:var(--hb-f);border-bottom:1px solid var(--hb-b);color:var(--hb-t);font:500 14px 'Plus Jakarta Sans',system-ui,Arial,sans-serif}
+[data-theme="dark"] .hb,[data-theme="dark"] .hb-ay{--hb-f:#062A40;--hb-b:#1D4258;--hb-t:#E8ECF6;--hb-g:#A9BCCD;--hb-s:#0A3149;--hb-a:#5AD2EE}
+.hb img{width:34px;height:34px;flex:none;display:block}
+.hb h1{font-size:17px;font-weight:700;line-height:1.25;margin:0;color:var(--hb-t);letter-spacing:0}
+.hb .hb-v{color:var(--hb-g);font-size:12px;font-weight:500;white-space:nowrap}
+.hb .hb-e{flex:1}
+.hb a.hb-c,.hb button.hb-c{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;min-width:40px;padding:0 12px;border:1px solid var(--hb-b);border-radius:8px;background:var(--hb-f);color:var(--hb-t);font:600 13px 'Plus Jakarta Sans',system-ui,Arial,sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}
+.hb .hb-c:hover{background:var(--hb-s);border-color:var(--hb-a)}
+.hb .hb-c:focus-visible,.hb-ay button:focus-visible{outline:2px solid var(--hb-a);outline-offset:2px}
+@media(max-width:600px){.hb{padding:8px 12px;gap:8px}.hb .hb-l,.hb .hb-v{display:none}.hb a.hb-c,.hb button.hb-c{padding:0}.hb h1{font-size:15px}}
+@media print{.hb{display:none}}
 </style>
 </head>
 <body>
 
+<div class="hb" role="banner">
+  <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgLTggMjQ1NSAyNDU1Ij48cGF0aCBkPSJNMTIyNyAtOCBMMTIyNyAtOCBDNTQ5IC04IDAgNTQxIDAgMTIxOSBDMCAxODk3IDU0OSAyNDQ3IDEyMjcgMjQ0NyBDMTkwNSAyNDQ3IDI0NTUgMTg5NyAyNDU1IDEyMTkgQzI0NTUgNTQxIDE5MDUgLTggMTIyNyAtOCBaIiBmaWxsPSIjMDBBQ0Q0Ii8+PHBhdGggZD0iTTg3MCAxNTg0IEw4NzAgMTU4NCBMNzA0IDE1ODQgTDczNyAxMjU4IEw1NDUgMTI1OCBMNTExIDE1ODQgTDM0NiAxNTg0IEw0MjUgODI1IEw1OTAgODI1IEw1NTkgMTEyMSBMNzUyIDExMjEgTDc4MyA4MjUgTDk0OSA4MjUgTDg3MCAxNTg0IFoiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNMTIxMiAxMDA3IEwxMjEyIDEwMDcgQzEyMTggOTU2IDEyNDcgOTI5IDEzMDIgOTI5IEMxMzQ3IDkyOSAxMzY4IDk0NCAxMzY4IDk3NiBDMTM2OCA5ODAgMTM2OCA5OTUgMTM2NyAxMDAyIEMxMzU5IDEwNDUgMTMzNCAxMDUzIDEyNzAgMTA3OCBMMTIwMCAxMTAzIEwxMjEyIDEwMDcgWiBNMTk3NiA4MTUgTDE5NzYgODE1IEwxNzkzIDgxNSBMMTY3MiAxMTQyIEwxMzQ4IDEyMzMgQzEyNDEgMTI2NSAxMjMxIDEyODggMTIyNSAxMzUzIEwxMjI0IDEzOTIgTDEzNDIgMTM1OCBMMTM0MCAxMzc3IEMxMzMzIDE0NDYgMTI5OCAxNDY2IDEyMjcgMTQ2NiBDMTE1NCAxNDY2IDExMjggMTQ0MCAxMTMxIDEzNzMgTDExMzIgMTM1MyBDMTE0MCAxMjYwIDExNTggMTIzNSAxMjc5IDExOTYgQzE0NDEgMTE0MiAxNTI2IDExMzAgMTUyNiA5NjggQzE1MjYgODQ4IDE0MTggODE1IDEzMDYgODE1IEMxMTcxIDgxNSAxMDY3IDg2NCAxMDU0IDEwMDMgTDEwMzUgMTE3MyBDOTc2IDEyMTkgOTU4IDEyOTkgOTU4IDE0MDQgQzk1OCAxNTQwIDEwNDggMTU5NCAxMjI0IDE1OTQgQzEzNzEgMTU5NCAxNDg0IDE1MzUgMTQ5OCAxMzk5IEwxNTA3IDEzMTggQzE1NTcgMTMwMiAxNTk4IDEyODcgMTYyNiAxMjY3IEwxNTEyIDE1NzQgTDE2ODMgMTU3NCBMMTg2MyAxMDI3IEwxODY4IDEwMjcgTDE5MzMgMTU3NCBMMjA5OSAxNTc0IEwxOTc2IDgxNSBaIiBmaWxsPSIjZmZmIi8+PC9zdmc+Cg==" alt="Hidalgo &amp; Asociados">
+  <h1>Validador F. 1359</h1><span class="hb-v" id="appVersion">v2.5.2</span>
+  <span class="hb-e"></span>
+  <a class="hb-c" href="./index.html" aria-label="Volver al portal"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-5 5 5 5M4 11h10a6 6 0 0 1 6 6v2"/></svg><span class="hb-l">Portal</span></a>
+  <button class="hb-c" type="button" onclick="toggleAyuda()" aria-label="Ayuda"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1.9-1.1 1.8M12 16.5v.5"/></svg><span class="hb-l">Ayuda</span></button>
+  <button class="hb-c" type="button" id="hbTema" onclick="HyaTema.cambiar()"></button>
+</div>
+<script>
+/* Tema claro u oscuro: el mismo del portal, compartido por todas las herramientas */
+const HyaTema={
+  actual(){return document.documentElement.dataset.theme},
+  poner(t,guardar){
+    document.documentElement.dataset.theme=t;
+    document.body.classList.toggle('light-mode',t==='light');
+    if(guardar){try{localStorage.setItem('hyaPortalTheme',t)}catch(e){}}
+    const b=document.getElementById('hbTema');
+    if(b){const o=t==='light'?'oscuro':'claro';b.innerHTML=t==='light'?'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg>':'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M18.700 5.300l-1.400 1.400M6.700 17.300l-1.400 1.400"/></svg>';b.setAttribute('aria-label','Pasar a tema '+o);b.title='Pasar a tema '+o}
+    document.dispatchEvent(new CustomEvent('hya-tema',{detail:t}));
+  },
+  cambiar(){this.poner(this.actual()==='light'?'dark':'light',true)}
+};
+(()=>{let t=null;try{t=localStorage.getItem('hyaPortalTheme')}catch(e){}HyaTema.poner(t==='dark'?'dark':'light')})();
+</script>
+
 <div class="header">
-  <div class="header-left" style="display:flex;align-items:center;gap:16px;">
-    <img src='data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgLTggMjQ1NSAyNDU1Ij48cGF0aCBkPSJNMTIyNyAtOCBMMTIyNyAtOCBDNTQ5IC04IDAgNTQxIDAgMTIxOSBDMCAxODk3IDU0OSAyNDQ3IDEyMjcgMjQ0NyBDMTkwNSAyNDQ3IDI0NTUgMTg5NyAyNDU1IDEyMTkgQzI0NTUgNTQxIDE5MDUgLTggMTIyNyAtOCBaIiBmaWxsPSIjMDBBQ0Q0Ii8+PHBhdGggZD0iTTg3MCAxNTg0IEw4NzAgMTU4NCBMNzA0IDE1ODQgTDczNyAxMjU4IEw1NDUgMTI1OCBMNTExIDE1ODQgTDM0NiAxNTg0IEw0MjUgODI1IEw1OTAgODI1IEw1NTkgMTEyMSBMNzUyIDExMjEgTDc4MyA4MjUgTDk0OSA4MjUgTDg3MCAxNTg0IFoiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNMTIxMiAxMDA3IEwxMjEyIDEwMDcgQzEyMTggOTU2IDEyNDcgOTI5IDEzMDIgOTI5IEMxMzQ3IDkyOSAxMzY4IDk0NCAxMzY4IDk3NiBDMTM2OCA5ODAgMTM2OCA5OTUgMTM2NyAxMDAyIEMxMzU5IDEwNDUgMTMzNCAxMDUzIDEyNzAgMTA3OCBMMTIwMCAxMTAzIEwxMjEyIDEwMDcgWiBNMTk3NiA4MTUgTDE5NzYgODE1IEwxNzkzIDgxNSBMMTY3MiAxMTQyIEwxMzQ4IDEyMzMgQzEyNDEgMTI2NSAxMjMxIDEyODggMTIyNSAxMzUzIEwxMjI0IDEzOTIgTDEzNDIgMTM1OCBMMTM0MCAxMzc3IEMxMzMzIDE0NDYgMTI5OCAxNDY2IDEyMjcgMTQ2NiBDMTE1NCAxNDY2IDExMjggMTQ0MCAxMTMxIDEzNzMgTDExMzIgMTM1MyBDMTE0MCAxMjYwIDExNTggMTIzNSAxMjc5IDExOTYgQzE0NDEgMTE0MiAxNTI2IDExMzAgMTUyNiA5NjggQzE1MjYgODQ4IDE0MTggODE1IDEzMDYgODE1IEMxMTcxIDgxNSAxMDY3IDg2NCAxMDU0IDEwMDMgTDEwMzUgMTE3MyBDOTc2IDEyMTkgOTU4IDEyOTkgOTU4IDE0MDQgQzk1OCAxNTQwIDEwNDggMTU5NCAxMjI0IDE1OTQgQzEzNzEgMTU5NCAxNDg0IDE1MzUgMTQ5OCAxMzk5IEwxNTA3IDEzMTggQzE1NTcgMTMwMiAxNTk4IDEyODcgMTYyNiAxMjY3IEwxNTEyIDE1NzQgTDE2ODMgMTU3NCBMMTg2MyAxMDI3IEwxODY4IDEwMjcgTDE5MzMgMTU3NCBMMjA5OSAxNTc0IEwxOTc2IDgxNSBaIiBmaWxsPSIjZmZmIi8+PC9zdmc+Cg==' alt="Hidalgo y Asociados" style="width:48px;height:48px;border-radius:50%;flex-shrink:0;">
-    <div>
-      <h1 style="margin:0;">Validador F.1359 <span class="badge" id="appVersion">v2.5.2</span></h1>
-      <p style="margin:4px 0 0 0;">Impuesto a las Ganancias — 4ta. Categoría Relación de Dependencia · ARCA · Formulario v2.0</p>
-      <p style="margin:2px 0 0 0;font-size:12px;color:var(--hya-blue);">Hidalgo y Asociados · Sistema de Validación</p>
-    </div>
-  </div>
+  <p>Impuesto a las Ganancias, 4ta. Categoría. Relación de Dependencia · Formulario v2.0</p>
   <div class="header-actions">
-    <button class="btn-icon" id="btnTheme" onclick="toggleTheme()" title="Cambiar tema"><span class="ic ic-sol" aria-hidden="true"></span> Claro</button>
-    <button class="btn-icon" onclick="toggleAyuda()" title="Qué hace este control · Paso a paso"><span class="ic ic-ayuda" aria-hidden="true"></span> Ayuda</button>
     <button class="btn-icon" onclick="toggleSidebar()" title="Referencia rápida"><span class="ic ic-lista" aria-hidden="true"></span> Referencia</button>
     <button class="btn-icon" onclick="window.open('https://auth.afip.gob.ar/contribuyente_/login.xhtml','_blank')" title="Ir a ARCA (AFIP)"><span class="ic ic-organismo" aria-hidden="true"></span> ARCA</button>
     <button class="btn-icon" id="btnExportErrors" onclick="exportErrorsExcel()" title="Descargar errores en Excel" style="display:none"><span class="ic ic-tabla" aria-hidden="true"></span> Errores</button>
@@ -1207,7 +1236,7 @@
       </div>
 
       <div class="field-group" style="margin-top:16px;">
-        <label>Nómina de empleados <span class="badge" style="background:rgba(16,185,129,.15);color:var(--ok);">legajo</span></label>
+        <label>Nómina de empleados <span class="badge" style="background:rgba(16,185,129,.08);color:var(--ok);">legajo</span></label>
         <div id="dropzoneNomina" class="dropzone" style="border-color:rgba(16,185,129,0.4);">
           <input type="file" id="fileNomina" accept=".xlsx,.xls,.csv" />
           <div class="dropzone-icon" style="background:rgba(16,185,129,0.08)">
@@ -1225,9 +1254,11 @@
 
     </div><!-- /secMasiva -->
 
-    <button class="btn-validate" id="btnValidar" onclick="validar()" disabled>
+    <ul class="faltan" id="faltan" aria-label="Qué hace falta para validar"></ul>
+    <button class="btn-validate" id="btnValidar" onclick="validar()" aria-describedby="cuandoValidar" disabled>
       Validar
     </button>
+    <p class="cuando" id="cuandoValidar">Se activa cuando cargues el TXT.</p>
     <button class="btn-validate" id="btnExportPdf" onclick="exportF1359Pdf()" style="display:none;margin-top:8px;background:var(--accent2,#2a6dd9);font-size:13px;padding:10px 18px;">
       <span class="ic ic-hoja" aria-hidden="true"></span> PDF F.1359
     </button>
@@ -1325,6 +1356,7 @@ function loadFile(file) {
   document.getElementById('fileInfo').style.display = 'flex';
   document.getElementById('fileName').textContent = file.name + ' (' + Math.round(file.size / 1024) + ' KB)';
   document.getElementById('btnValidar').disabled = false;
+  pintarFaltantes();
 
   const reader = new FileReader();
   reader.onload = function(e) { fileContent = e.target.result; };
@@ -1337,6 +1369,7 @@ function clearFile() {
   document.getElementById('fileInfo').style.display = 'none';
   document.getElementById('fileTxt').value = '';
   document.getElementById('btnValidar').disabled = true;
+  pintarFaltantes();
   document.getElementById('resultsContainer').innerHTML = `<div class="results-empty"><svg viewBox="0 0 24 24" stroke-width="1"><circle cx="12" cy="12" r="10"/><path d="M12 8v4m0 4h.01"/></svg><span>Cargá un archivo para comenzar la validación</span></div>`;
 }
 
@@ -2967,39 +3000,13 @@ function buildSidebarFieldRef() {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
+  pintarFaltantes();
   document.getElementById('appVersion').textContent = APP_VERSION;
   const sbv = document.getElementById('sbVersion');
   if (sbv) sbv.textContent = APP_VERSION;
-  initTheme();
   updateSidebarTopes();
   buildSidebarFieldRef();
 });
-
-// ── TEMA ──────────────────────────────────────────────────
-function initTheme() {
-  const saved = localStorage.getItem('hya-theme');
-  if (saved === 'light') applyLight();
-  else applyDark();
-}
-
-function applyLight() {
-  document.body.classList.add('light-mode');
-  const btn = document.getElementById('btnTheme');
-  if (btn) btn.innerHTML = '<span class="ic ic-luna" aria-hidden="true"></span> Oscuro';
-  localStorage.setItem('hya-theme', 'light');
-}
-
-function applyDark() {
-  document.body.classList.remove('light-mode');
-  const btn = document.getElementById('btnTheme');
-  if (btn) btn.innerHTML = '<span class="ic ic-sol" aria-hidden="true"></span> Claro';
-  localStorage.setItem('hya-theme', 'dark');
-}
-
-function toggleTheme() {
-  if (document.body.classList.contains('light-mode')) applyDark();
-  else applyLight();
-}
 
 // ── ERROR SIDEBAR — v2.4 ──────────────────────────────────
 function toggleErrorSidebar() {
@@ -3210,7 +3217,24 @@ function setMode(mode) {
 function checkEnableButton() {
   const hasTxt = !!fileContent;
   document.getElementById('btnValidar').disabled = !hasTxt;
+  pintarFaltantes();
 }
+
+// Dice al lado del botón qué falta para validar y qué es opcional
+function pintarFaltantes() {
+  const cargado = id => document.getElementById(id).style.display !== 'none';
+  const txt = cargado('fileInfo');
+  const filas = [txt ? ['ok', 'TXT del F.1359 cargado.'] : ['falta', 'Falta el TXT del F.1359.']];
+  if (currentMode === 'masiva') {
+    filas.push(cargado('fileInfoExcel') ? ['ok', 'Excel de ganancias cargado.'] : ['', 'Excel de ganancias: opcional. Sin él se revisa sólo el formato.']);
+    filas.push(cargado('fileInfoNomina') ? ['ok', 'Nómina de empleados cargada.'] : ['', 'Nómina de empleados: opcional. Sin ella no se ve el legajo.']);
+  } else {
+    filas.push(document.getElementById('reporteTexto').value.trim() ? ['ok', 'Reporte de ganancias pegado.'] : ['', 'Reporte de ganancias: opcional. Sin él se revisa sólo el formato.']);
+  }
+  document.getElementById('faltan').innerHTML = filas.map(([c, t]) => `<li class="${c}">${t}</li>`).join('');
+  document.getElementById('cuandoValidar').hidden = txt;
+}
+document.getElementById('reporteTexto').addEventListener('input', pintarFaltantes);
 
 // Override del listener original para usar checkEnableButton
 document.addEventListener('DOMContentLoaded', () => {
@@ -3241,6 +3265,7 @@ document.addEventListener('DOMContentLoaded', () => {
 function loadExcel(file) {
   document.getElementById('dropzoneExcel').style.display = 'none';
   document.getElementById('fileInfoExcel').style.display = 'flex';
+  pintarFaltantes();
   document.getElementById('fileNameExcel').textContent = file.name + ' (' + Math.round(file.size / 1024) + ' KB)';
   const reader = new FileReader();
   reader.onload = e => { excelContent = e.target.result; };
@@ -3251,6 +3276,7 @@ function clearExcel() {
   excelContent = null;
   document.getElementById('dropzoneExcel').style.display = 'block';
   document.getElementById('fileInfoExcel').style.display = 'none';
+  pintarFaltantes();
   document.getElementById('fileExcel').value = '';
 }
 
@@ -3269,6 +3295,7 @@ document.addEventListener('DOMContentLoaded', () => {
 function loadNomina(file) {
   document.getElementById('dropzoneNomina').style.display = 'none';
   document.getElementById('fileInfoNomina').style.display = 'flex';
+  pintarFaltantes();
   document.getElementById('fileNameNomina').textContent = file.name + ' (' + Math.round(file.size / 1024) + ' KB)';
   const reader = new FileReader();
   reader.onload = e => {
@@ -3283,6 +3310,7 @@ function clearNomina() {
   nominaContent = null; window._nominaData = null;
   document.getElementById('dropzoneNomina').style.display = 'block';
   document.getElementById('fileInfoNomina').style.display = 'none';
+  pintarFaltantes();
   document.getElementById('fileNomina').value = '';
 }
 

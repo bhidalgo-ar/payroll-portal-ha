@@ -19,18 +19,35 @@
   --success: #51CF66;
   --warning: #f59e0b;
   --danger: #FF8A6B;
-  --header-h: 60px;
+  --accent-tx: #06212B;
+  --accent-hover: #5AD2EE;
+ }
+[data-theme="light"] {
+  --bg: #F5F7F8;
+  --surface: #FFFFFF;
+  --surface2: #F0F4F8;
+  --border: #DDE5EF;
+  --text: #15263D;
+  --text-muted: #4A6080;
+  --accent: #007896;
+  --accent2: #006079;
+  --accent-tx: #FFFFFF;
+  --accent-hover: #006079;
+  --success: #177A50;
+  --warning: #9A5A0B;
+  --danger: #B23B0C;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { font-family: 'Plus Jakarta Sans',system-ui,Arial,sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; font-size: 14px; }
 
-/* ── Header ── */
-.app-header { height: var(--header-h); background: var(--surface); border-bottom: 1px solid var(--border); display: flex; align-items: center; padding: 0 20px; gap: 12px; position: sticky; top: 0; z-index: 100; }
-.app-header h1 { font-size: 18px; font-weight: 700; color: var(--text); letter-spacing: -.3px; }
-.app-header .badge { background: var(--accent); color: #06212B; font-size: 12px; font-weight: 700; padding: 2px 8px; border-radius: 20px; }
-.app-header .spacer { flex: 1; }
-.stats-bar { display: flex; gap: 16px; font-size: 12px; color: var(--text-muted); }
-.stats-bar span strong { color: var(--text); }
+/* ── Franja del archivo cargado ── */
+.franja { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 18px; margin: 16px 20px; padding: 10px 16px; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; font-size: 13px; color: var(--text-muted); }
+.franja[hidden] { display: none; }
+.franja strong { color: var(--text); font-weight: 600; }
+.franja .arch { color: var(--success); font-weight: 600; overflow-wrap: anywhere; }
+.franja .spacer { flex: 1; }
+.franja .btn { min-height: 40px; }
+.aviso-carga { margin: 0 20px 4px; font-size: 13px; color: var(--text-muted); }
 
 /* ── Import Panel ── */
 .import-panel { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; padding: 20px; }
@@ -41,7 +58,7 @@ body { font-family: 'Plus Jakarta Sans',system-ui,Arial,sans-serif; background: 
 .drop-zone .icon { font-size: 36px; margin-bottom: 8px; }
 .drop-zone h3 { font-size: 14px; font-weight: 600; margin-bottom: 4px; }
 .drop-zone p { font-size: 12px; color: var(--text-muted); }
-.drop-zone .file-list { margin-top: 10px; font-size: 12px; color: var(--success); text-align: left; max-height: 60px; overflow-y: auto; }
+.drop-zone .file-list { white-space: pre-line; margin-top: 10px; font-size: 12px; color: var(--success); text-align: left; max-height: 60px; overflow-y: auto; }
 
 /* ── Controls ── */
 .controls { display: flex; gap: 10px; padding: 0 20px 12px; align-items: center; flex-wrap: wrap; }
@@ -52,10 +69,10 @@ body { font-family: 'Plus Jakarta Sans',system-ui,Arial,sans-serif; background: 
 select { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 8px 12px; color: var(--text); font-size: 13px; outline: none; cursor: pointer; }
 select:focus { border-color: var(--accent); }
 .btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 8px; font-size: 13px; font-weight: 600; cursor: pointer; border: none; transition: background .15s; }
-.btn-primary { background: var(--accent); color: #06212B; }
-.btn-primary:hover { background: #5AD2EE; }
-.btn-success { background: var(--accent); color: #06212B; }
-.btn-success:hover { background: #5AD2EE; }
+.btn-primary { background: var(--accent); color: var(--accent-tx); }
+.btn-primary:hover { background: var(--accent-hover); }
+.btn-success { background: var(--accent); color: var(--accent-tx); }
+.btn-success:hover { background: var(--accent-hover); }
 .btn-outline { background: transparent; border: 1px solid var(--border); color: var(--text); }
 .btn-outline:hover { background: var(--surface2); }
 .controls .spacer { flex: 1; }
@@ -126,35 +143,90 @@ tbody td.zero { color: var(--text-muted); }
 .ic-hoja{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTQgM0g3YTIgMiAwIDAgMC0yIDJ2MTRhMiAyIDAgMCAwIDIgMmgxMGEyIDIgMCAwIDAgMi0yVjh6Ii8+PHBhdGggZD0iTTE0IDN2NWg1TTkgMTNoNk05IDE3aDQiLz48L3N2Zz4=")}
 .ic-lupa{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48Y2lyY2xlIGN4PSIxMC41IiBjeT0iMTAuNSIgcj0iNi41Ii8+PHBhdGggZD0iTTE1LjUgMTUuNUwyMSAyMSIvPjwvc3ZnPg==")}
 .ic-tabla{--i:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIzIiB5PSI0IiB3aWR0aD0iMTgiIGhlaWdodD0iMTYiIHJ4PSIyIi8+PHBhdGggZD0iTTMgMTBoMThNMyAxNWgxOE0xMCA0djE2Ii8+PC9zdmc+")}
+
+/* ── Barra común de las herramientas (igual en las cinco) ── */
+.hb{--hb-f:#fff;--hb-b:#DDE5EF;--hb-t:#15263D;--hb-g:#4A6080;--hb-s:#F0F4F8;--hb-a:#007896;position:sticky;top:0;z-index:100;display:flex;align-items:center;gap:10px;min-height:56px;padding:8px 20px;background:var(--hb-f);border-bottom:1px solid var(--hb-b);color:var(--hb-t);font:500 14px 'Plus Jakarta Sans',system-ui,Arial,sans-serif}
+[data-theme="dark"] .hb,[data-theme="dark"] .hb-ay{--hb-f:#062A40;--hb-b:#1D4258;--hb-t:#E8ECF6;--hb-g:#A9BCCD;--hb-s:#0A3149;--hb-a:#5AD2EE}
+.hb img{width:34px;height:34px;flex:none;display:block}
+.hb h1{font-size:17px;font-weight:700;line-height:1.25;margin:0;color:var(--hb-t);letter-spacing:0}
+.hb .hb-v{color:var(--hb-g);font-size:12px;font-weight:500;white-space:nowrap}
+.hb .hb-e{flex:1}
+.hb a.hb-c,.hb button.hb-c{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;min-width:40px;padding:0 12px;border:1px solid var(--hb-b);border-radius:8px;background:var(--hb-f);color:var(--hb-t);font:600 13px 'Plus Jakarta Sans',system-ui,Arial,sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap}
+.hb .hb-c:hover{background:var(--hb-s);border-color:var(--hb-a)}
+.hb .hb-c:focus-visible,.hb-ay button:focus-visible{outline:2px solid var(--hb-a);outline-offset:2px}
+@media(max-width:600px){.hb{padding:8px 12px;gap:8px}.hb .hb-l,.hb .hb-v{display:none}.hb a.hb-c,.hb button.hb-c{padding:0}.hb h1{font-size:15px}}
+@media print{.hb{display:none}}
+.hb-ay{--hb-f:#fff;--hb-b:#DDE5EF;--hb-t:#15263D;--hb-g:#4A6080;--hb-s:#F0F4F8;--hb-a:#007896;position:fixed;inset:0 0 0 auto;margin:0;width:min(400px,100vw);height:100dvh;max-height:none;max-width:none;padding:20px 24px;border:0;border-left:1px solid var(--hb-b);background:var(--hb-f);color:var(--hb-t);font:400 14px/1.6 'Plus Jakarta Sans',system-ui,Arial,sans-serif;overflow-y:auto}
+.hb-ay::backdrop{background:rgba(1,27,47,.55)}
+.hb-ay .hb-at{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:8px}
+.hb-ay h2{font-size:17px;font-weight:700;margin:0;color:var(--hb-t)}
+.hb-ay h3{font-size:14px;font-weight:700;margin:18px 0 6px;color:var(--hb-t)}
+.hb-ay p{margin:0 0 8px;color:var(--hb-t)}
+.hb-ay ol{margin:0;padding-left:20px;list-style:decimal}
+.hb-ay li{margin-bottom:8px}
+.hb-ay .hb-n{color:var(--hb-g);font-size:13px}
+.hb-ay button{min-width:40px;min-height:40px;border:1px solid var(--hb-b);border-radius:8px;background:var(--hb-f);color:var(--hb-t);font-size:16px;cursor:pointer}
 </style>
 </head>
 <body>
+<div class="hb" role="banner">
+  <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgLTggMjQ1NSAyNDU1Ij48cGF0aCBkPSJNMTIyNyAtOCBMMTIyNyAtOCBDNTQ5IC04IDAgNTQxIDAgMTIxOSBDMCAxODk3IDU0OSAyNDQ3IDEyMjcgMjQ0NyBDMTkwNSAyNDQ3IDI0NTUgMTg5NyAyNDU1IDEyMTkgQzI0NTUgNTQxIDE5MDUgLTggMTIyNyAtOCBaIiBmaWxsPSIjMDBBQ0Q0Ii8+PHBhdGggZD0iTTg3MCAxNTg0IEw4NzAgMTU4NCBMNzA0IDE1ODQgTDczNyAxMjU4IEw1NDUgMTI1OCBMNTExIDE1ODQgTDM0NiAxNTg0IEw0MjUgODI1IEw1OTAgODI1IEw1NTkgMTEyMSBMNzUyIDExMjEgTDc4MyA4MjUgTDk0OSA4MjUgTDg3MCAxNTg0IFoiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNMTIxMiAxMDA3IEwxMjEyIDEwMDcgQzEyMTggOTU2IDEyNDcgOTI5IDEzMDIgOTI5IEMxMzQ3IDkyOSAxMzY4IDk0NCAxMzY4IDk3NiBDMTM2OCA5ODAgMTM2OCA5OTUgMTM2NyAxMDAyIEMxMzU5IDEwNDUgMTMzNCAxMDUzIDEyNzAgMTA3OCBMMTIwMCAxMTAzIEwxMjEyIDEwMDcgWiBNMTk3NiA4MTUgTDE5NzYgODE1IEwxNzkzIDgxNSBMMTY3MiAxMTQyIEwxMzQ4IDEyMzMgQzEyNDEgMTI2NSAxMjMxIDEyODggMTIyNSAxMzUzIEwxMjI0IDEzOTIgTDEzNDIgMTM1OCBMMTM0MCAxMzc3IEMxMzMzIDE0NDYgMTI5OCAxNDY2IDEyMjcgMTQ2NiBDMTE1NCAxNDY2IDExMjggMTQ0MCAxMTMxIDEzNzMgTDExMzIgMTM1MyBDMTE0MCAxMjYwIDExNTggMTIzNSAxMjc5IDExOTYgQzE0NDEgMTE0MiAxNTI2IDExMzAgMTUyNiA5NjggQzE1MjYgODQ4IDE0MTggODE1IDEzMDYgODE1IEMxMTcxIDgxNSAxMDY3IDg2NCAxMDU0IDEwMDMgTDEwMzUgMTE3MyBDOTc2IDEyMTkgOTU4IDEyOTkgOTU4IDE0MDQgQzk1OCAxNTQwIDEwNDggMTU5NCAxMjI0IDE1OTQgQzEzNzEgMTU5NCAxNDg0IDE1MzUgMTQ5OCAxMzk5IEwxNTA3IDEzMTggQzE1NTcgMTMwMiAxNTk4IDEyODcgMTYyNiAxMjY3IEwxNTEyIDE1NzQgTDE2ODMgMTU3NCBMMTg2MyAxMDI3IEwxODY4IDEwMjcgTDE5MzMgMTU3NCBMMjA5OSAxNTc0IEwxOTc2IDgxNSBaIiBmaWxsPSIjZmZmIi8+PC9zdmc+Cg==" alt="Hidalgo &amp; Asociados">
+  <h1>Visor F. 1359</h1><span class="hb-v">Formulario v2.0</span>
+  <span class="hb-e"></span>
+  <a class="hb-c" href="./index.html" aria-label="Volver al portal"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l-5 5 5 5M4 11h10a6 6 0 0 1 6 6v2"/></svg><span class="hb-l">Portal</span></a>
+  <button class="hb-c" type="button" onclick="document.getElementById('hbAyuda').showModal()" aria-label="Ayuda"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.6 2.2c-.7.4-1.1.9-1.1 1.8M12 16.5v.5"/></svg><span class="hb-l">Ayuda</span></button>
+  <button class="hb-c" type="button" id="hbTema" onclick="HyaTema.cambiar()"></button>
+</div>
+<dialog class="hb-ay" id="hbAyuda" aria-labelledby="hbAyudaT" onclick="if(event.target===this)this.close()">
+  <div class="hb-at"><h2 id="hbAyudaT">Ayuda</h2><button type="button" onclick="this.closest('dialog').close()" aria-label="Cerrar la ayuda">✕</button></div>
+  <p>Muestra en tablas lo que trae el TXT del F.1359, con legajo y nombre si sumás la nómina.</p>
+  <h3>Paso a paso</h3>
+  <ol><li>Cargá uno o más TXT del F.1359.</li><li>Si la tenés, sumá la nómina con CUIL, Legajo y Nombre. Si no reconoce las columnas, te pide que las elijas.</li><li>Buscá por legajo, CUIL o nombre y tocá una fila para ver todos los registros de ese empleado.</li><li>Con <b>Exportar Excel</b> bajás lo que quedó en pantalla después de buscar.</li></ol>
+  <h3>Tus archivos</h3>
+  <p>Los archivos se procesan en tu computadora: no se suben a ningún lado.</p>
+</dialog>
+<script>
+/* Tema claro u oscuro: el mismo del portal, compartido por todas las herramientas */
+const HyaTema={
+  actual(){return document.documentElement.dataset.theme},
+  poner(t,guardar){
+    document.documentElement.dataset.theme=t;
+    document.body.classList.toggle('light-mode',t==='light');
+    if(guardar){try{localStorage.setItem('hyaPortalTheme',t)}catch(e){}}
+    const b=document.getElementById('hbTema');
+    if(b){const o=t==='light'?'oscuro':'claro';b.innerHTML=t==='light'?'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></svg>':'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M18.700 5.300l-1.400 1.400M6.700 17.300l-1.400 1.400"/></svg>';b.setAttribute('aria-label','Pasar a tema '+o);b.title='Pasar a tema '+o}
+    document.dispatchEvent(new CustomEvent('hya-tema',{detail:t}));
+  },
+  cambiar(){this.poner(this.actual()==='light'?'dark':'light',true)}
+};
+(()=>{let t=null;try{t=localStorage.getItem('hyaPortalTheme')}catch(e){}HyaTema.poner(t==='dark'?'dark':'light')})();
+</script>
 
-<header class="app-header">
-  <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgLTggMjQ1NSAyNDU1Ij48cGF0aCBkPSJNMTIyNyAtOCBMMTIyNyAtOCBDNTQ5IC04IDAgNTQxIDAgMTIxOSBDMCAxODk3IDU0OSAyNDQ3IDEyMjcgMjQ0NyBDMTkwNSAyNDQ3IDI0NTUgMTg5NyAyNDU1IDEyMTkgQzI0NTUgNTQxIDE5MDUgLTggMTIyNyAtOCBaIiBmaWxsPSIjMDBBQ0Q0Ii8+PHBhdGggZD0iTTg3MCAxNTg0IEw4NzAgMTU4NCBMNzA0IDE1ODQgTDczNyAxMjU4IEw1NDUgMTI1OCBMNTExIDE1ODQgTDM0NiAxNTg0IEw0MjUgODI1IEw1OTAgODI1IEw1NTkgMTEyMSBMNzUyIDExMjEgTDc4MyA4MjUgTDk0OSA4MjUgTDg3MCAxNTg0IFoiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNMTIxMiAxMDA3IEwxMjEyIDEwMDcgQzEyMTggOTU2IDEyNDcgOTI5IDEzMDIgOTI5IEMxMzQ3IDkyOSAxMzY4IDk0NCAxMzY4IDk3NiBDMTM2OCA5ODAgMTM2OCA5OTUgMTM2NyAxMDAyIEMxMzU5IDEwNDUgMTMzNCAxMDUzIDEyNzAgMTA3OCBMMTIwMCAxMTAzIEwxMjEyIDEwMDcgWiBNMTk3NiA4MTUgTDE5NzYgODE1IEwxNzkzIDgxNSBMMTY3MiAxMTQyIEwxMzQ4IDEyMzMgQzEyNDEgMTI2NSAxMjMxIDEyODggMTIyNSAxMzUzIEwxMjI0IDEzOTIgTDEzNDIgMTM1OCBMMTM0MCAxMzc3IEMxMzMzIDE0NDYgMTI5OCAxNDY2IDEyMjcgMTQ2NiBDMTE1NCAxNDY2IDExMjggMTQ0MCAxMTMxIDEzNzMgTDExMzIgMTM1MyBDMTE0MCAxMjYwIDExNTggMTIzNSAxMjc5IDExOTYgQzE0NDEgMTE0MiAxNTI2IDExMzAgMTUyNiA5NjggQzE1MjYgODQ4IDE0MTggODE1IDEzMDYgODE1IEMxMTcxIDgxNSAxMDY3IDg2NCAxMDU0IDEwMDMgTDEwMzUgMTE3MyBDOTc2IDEyMTkgOTU4IDEyOTkgOTU4IDE0MDQgQzk1OCAxNTQwIDEwNDggMTU5NCAxMjI0IDE1OTQgQzEzNzEgMTU5NCAxNDg0IDE1MzUgMTQ5OCAxMzk5IEwxNTA3IDEzMTggQzE1NTcgMTMwMiAxNTk4IDEyODcgMTYyNiAxMjY3IEwxNTEyIDE1NzQgTDE2ODMgMTU3NCBMMTg2MyAxMDI3IEwxODY4IDEwMjcgTDE5MzMgMTU3NCBMMjA5OSAxNTc0IEwxOTc2IDgxNSBaIiBmaWxsPSIjZmZmIi8+PC9zdmc+Cg==" alt="H&amp;A" width="34" height="34">
-  <div>
-    <h1>Visor SIRADIG</h1>
-  </div>
-  <span class="badge">F1359 v2.0</span>
-  <div class="spacer"></div>
-  <div class="stats-bar" id="statsBar" style="display:none">
-    <span>Empleados: <strong id="statEmp">0</strong></span>
-    <span>Archivos TXT: <strong id="statFiles">0</strong></span>
-    <span>Período: <strong id="statPeriod">—</strong></span>
-    <span>CUIT Agente: <strong id="statCuit">—</strong></span>
-  </div>
-</header>
+
+<!-- Archivo cargado: reemplaza a la zona de carga, que queda plegada -->
+<div class="franja" id="franja" hidden>
+  <span class="arch" id="franjaTxt"></span>
+  <span>Empleados: <strong id="statEmp">0</strong></span>
+  <span>Archivos TXT: <strong id="statFiles">0</strong></span>
+  <span>Período: <strong id="statPeriod">—</strong></span>
+  <span>CUIT Agente: <strong id="statCuit">—</strong></span>
+  <span>Nómina: <strong id="franjaNom">sin cargar</strong></span>
+  <span class="spacer"></span>
+  <button class="btn btn-outline" id="btnSumar" onclick="abrirCarga(false)">Sumar TXT o nómina</button>
+  <button class="btn btn-outline" id="btnCambiar" onclick="abrirCarga(true)">Cambiar archivo</button>
+</div>
+<p class="aviso-carga" id="avisoCarga" role="status" hidden></p>
 
 <!-- Import Panel -->
 <div class="import-panel" id="importPanel">
-  <div class="drop-zone" id="dropTxt" ondragover="ev.preventDefault();this.classList.add('drag-over')" ondragleave="this.classList.remove('drag-over')" ondrop="handleDropTxt(event)">
+  <div class="drop-zone" id="dropTxt" ondragover="event.preventDefault();this.classList.add('drag-over')" ondragleave="this.classList.remove('drag-over')" ondrop="handleDropTxt(event)">
     <input type="file" accept=".txt" multiple onchange="handleFilesTxt(this.files)">
     <div class="icon"><span class="ic ic-hoja" aria-hidden="true"></span></div>
     <h3>Archivos F1359 (.txt)</h3>
     <p>Arrastrá uno o más archivos TXT del F1359<br>o hacé click para seleccionar</p>
     <div class="file-list" id="txtFileList"></div>
   </div>
-  <div class="drop-zone" id="dropXls" ondragover="ev.preventDefault();this.classList.add('drag-over')" ondragleave="this.classList.remove('drag-over')" ondrop="handleDropXls(event)">
+  <div class="drop-zone" id="dropXls" ondragover="event.preventDefault();this.classList.add('drag-over')" ondragleave="this.classList.remove('drag-over')" ondrop="handleDropXls(event)">
     <input type="file" accept=".xls,.xlsx,.csv" onchange="handleFileNomina(this.files[0])">
     <div class="icon"><span class="ic ic-tabla" aria-hidden="true"></span></div>
     <h3>Nómina de Empleados (.xls / .xlsx)</h3>
@@ -427,6 +499,8 @@ let state = {
   sortCol: null,
   sortDir: 1,
   txtFileCount: 0,
+  txtNombres: [],
+  reemplazar: false,       // el próximo TXT reemplaza a lo cargado en lugar de sumarse
 };
 
 // ═══════════════════════════════════════════════════════════════════
@@ -458,7 +532,7 @@ function parseCents(str) {
 function formatAmount(cents, hideZero = false) {
   if (hideZero && cents === 0) return '';
   const val = cents / 100;
-  return '$ ' + val.toLocaleString('es-AR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  return (val < 0 ? '-$ ' : '$ ') + Math.abs(val).toLocaleString('es-AR', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 }
 
 function formatAmountRaw(cents) {
@@ -536,8 +610,40 @@ function handleDropTxt(ev) {
   if (files.length) handleFilesTxt(files);
 }
 
+// Vuelve a mostrar la zona de carga. reemplazar=true: el próximo TXT pisa a lo cargado.
+function abrirCarga(reemplazar) {
+  const panel = document.getElementById('importPanel');
+  const aviso = document.getElementById('avisoCarga');
+  const abierta = panel.style.display !== 'none';
+  if (abierta && state.reemplazar === reemplazar) { cerrarCarga(); return; }
+  state.reemplazar = reemplazar;
+  panel.style.display = '';
+  aviso.hidden = false;
+  aviso.textContent = reemplazar
+    ? 'El TXT que cargues reemplaza al actual. La nómina queda como está.'
+    : 'El TXT que cargues se suma al actual.';
+  document.getElementById('btnSumar').textContent = reemplazar ? 'Sumar TXT o nómina' : 'Cerrar';
+  document.getElementById('btnCambiar').textContent = reemplazar ? 'Cerrar' : 'Cambiar archivo';
+}
+
+function cerrarCarga() {
+  state.reemplazar = false;
+  document.getElementById('importPanel').style.display = 'none';
+  document.getElementById('avisoCarga').hidden = true;
+  document.getElementById('btnSumar').textContent = 'Sumar TXT o nómina';
+  document.getElementById('btnCambiar').textContent = 'Cambiar archivo';
+}
+
 function handleFilesTxt(files) {
   const arr = [...files];
+  if (!arr.length) return;
+  if (state.reemplazar) {
+    state.employees = {};
+    state.cabecera = null;
+    state.txtFileCount = 0;
+    state.txtNombres = [];
+    state.reemplazar = false;
+  }
   state.txtFileCount += arr.length;
   let pending = arr.length;
   arr.forEach(file => {
@@ -553,7 +659,10 @@ function handleFilesTxt(files) {
 
 function finalizeTxtLoad(files) {
   const listEl = document.getElementById('txtFileList');
-  listEl.innerHTML = files.map(f => `✓ ${f.name}`).join('<br>');
+  state.txtNombres.push(...files.map(f => f.name));
+  listEl.textContent = state.txtNombres.map(n => '✓ ' + n).join('\n');
+  document.getElementById('franjaTxt').textContent = '✓ ' + state.txtNombres[0] + (state.txtNombres.length > 1 ? ` y ${state.txtNombres.length - 1} más` : '');
+  document.querySelector('#dropTxt input').value = '';
   document.getElementById('dropTxt').classList.add('loaded');
   document.getElementById('statFiles').textContent = state.txtFileCount;
   document.getElementById('statEmp').textContent = Object.keys(state.employees).length;
@@ -563,6 +672,7 @@ function finalizeTxtLoad(files) {
     document.getElementById('statCuit').textContent = formatCuil(state.cabecera.cuit_agente);
   }
   renderApp();
+  if (Object.keys(state.employees).length) cerrarCarga();
 }
 
 function handleDropXls(ev) {
@@ -584,6 +694,7 @@ function handleFileNomina(file) {
     state.nominaCols = Object.keys(rows[0]);
     document.getElementById('xlsFileList').innerHTML = `✓ ${file.name} (${rows.length} filas)`;
     document.getElementById('dropXls').classList.add('loaded');
+    document.getElementById('franjaNom').textContent = `${file.name} (${rows.length} filas)`;
     // Try auto-detect
     autoDetectNomina();
   };
@@ -681,6 +792,7 @@ function buildNomina() {
     };
   }
   renderApp();
+  if (Object.keys(state.employees).length) cerrarCarga();
 }
 
 // ═══════════════════════════════════════════════════════════════════
@@ -700,7 +812,7 @@ const TAB_DEFS = [
 
 function renderApp() {
   if (!Object.keys(state.employees).length) return;
-  document.getElementById('statsBar').style.display = 'flex';
+  document.getElementById('franja').hidden = false;
   document.getElementById('mainView').style.display = 'block';
   document.getElementById('statEmp').textContent = Object.keys(state.employees).length;
 
