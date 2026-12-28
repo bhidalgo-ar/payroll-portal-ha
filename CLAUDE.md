@@ -19,7 +19,7 @@ Publicado con GitHub Pages en **https://bhidalgo-ar.github.io/payroll-portal-ha/
 | `musica.json` | Listas de YouTube y Spotify de "Música del equipo". Cada una lleva `nombre` (vacío = "Lista de YouTube/Spotify"), `url` (el link normal que se comparte; el portal arma el reproductor) y `recomendadaPor` (vacío si no se sabe, nunca inventarlo). Las recomendaciones llegan por mail a gesposito@bhidalgo.com.ar (botón "Recomendar una lista") y se cargan a mano. |
 | `fondos.json` y `fondos/` | Fondos H&A para Teams y escritorio. Los PNG y la guía de uso viven en SharePoint (Payroll, General/Branding) y el portal los enlaza con `download.aspx`; en `fondos/` sólo están las miniaturas. Un fondo nuevo respeta los nombres de `meta.nota`. |
 | `normativa.json` | Normas recientes del Boletín Oficial ya filtradas, que el portal lee en runtime para "Normativa reciente". Ver §10. |
-| `iconos/` | SVG de los accesos rápidos (monday, Outlook, Teams) y los logos de la tarjeta de cumpleaños (`hya.png`, `global-finder.png`). El portal los pide con la misma base que los JSON (`BASE` + fallback relativo). |
+| `iconos/` | Logos oficiales de los accesos rápidos (monday, Axton, Outlook, Teams, SharePoint y ARCA, que también va en Padrón DGISI; ANSES queda con ícono de línea) y los logos de la tarjeta de cumpleaños (`hya.png`, `global-finder.png`). El portal los pide con la misma base que los JSON (`BASE` + fallback relativo). |
 | `*.html` (resto) | Las herramientas en sí. Cada una es un HTML autónomo, sin backend. |
 | `scripts/validar-catalogo.mjs` | Valida `apps.json`. Corre solo vía hook al editarlo. |
 | `scripts/revisar-catalogo.mjs` | Recalcula `cambios`, `actualizado` y `version` de cada app desde su historial git y reordena el catálogo. Ver §3. |
