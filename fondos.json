@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "actualizado": "2026-12-28",
+    "carpeta": "https://bhidalgo.sharepoint.com/sites/Payroll/Documentos%20compartidos/General/Branding",
+    "guia": "https://bhidalgo.sharepoint.com/sites/Payroll/Documentos%20compartidos/General/Branding/HyA-Fondos-Guia-de-uso.pdf",
+    "nota": "Los archivos grandes viven en SharePoint (sitio Payroll, General/Branding): Teams/HyA-Teams-<archivo>.png y Escritorio/HyA-Escritorio-<archivo>-<tamaño>.png. En fondos/ sólo están las miniaturas (.jpg)."
+  },
+  "tamanos": [
+    "1920x1080",
+    "1920x1200",
+    "2560x1440",
+    "2560x1600"
+  ],
+  "fondos": [
+    {
+      "archivo": "1-Mar",
+      "nombre": "Mar"
+    },
+    {
+      "archivo": "2-Mar-profundo",
+      "nombre": "Mar profundo"
+    },
+    {
+      "archivo": "3-Blanco",
+      "nombre": "Blanco"
+    },
+    {
+      "archivo": "4-Blanco-lineas",
+      "nombre": "Blanco con líneas"
+    },
+    {
+      "archivo": "5-Areas",
+      "nombre": "Áreas"
+    },
+    {
+      "archivo": "6-Aniversario-39",
+      "nombre": "39 años"
+    }
+  ]
+}
