@@ -10,7 +10,7 @@ Publicado con GitHub Pages en **https://bhidalgo-ar.github.io/payroll-portal-ha/
 | `index.html` | El portal. **Es un bundle**: una de las líneas del `<head>` externo es un string JSON con todo el template. Ver §5. |
 | `apps.json` | Catálogo de herramientas. Fuente de verdad de versión, estado y fechas. |
 | `frases.json`, `vencimientos.json` | Datos que el portal lee en runtime. `vencimientos.json` alimenta las fichas F.931 del calendario laboral. Ver §9. |
-| `cumpleanios.json` y `cumpleanios/` | Cada persona lleva `nombre`, `fecha` (MM-DD), `iniciales` y, si se saben, `area` y `foto` (ruta en `cumpleanios/`). Sin foto, o si no carga, se ven las iniciales. El logo sale del `area`: "Global Finder" lleva el suyo, el resto el de H&A. El repo es público: fotos y nombres nuevos, sólo con el visto bueno del responsable. |
+| `cumpleanios.json` y `cumpleanios/` | Cada persona lleva `nombre`, `fecha` (MM-DD), `iniciales` y, si se saben, `area` y `foto` (ruta en `cumpleanios/`). Sin foto, o si no carga, se ven las iniciales. El logo sale del `area` (`LOGO_AREA` en index.html): Payroll verde, Selección violeta, Eventuales naranja, "Global Finder" el suyo; Administración, Soporte y el resto, el celeste de H&A. El repo es público: fotos y nombres nuevos, sólo con el visto bueno del responsable. |
 | `aviso.json` | Franja de aviso urgente arriba de todo: `texto`, `link` (https, opcional), `linkTexto`, `desde` y `hasta` (AAAA-MM-DD). Se ve sólo entre esas fechas, inclusive; con `texto` vacío no aparece. |
 | `convenios.json` | Convenios que liquida el equipo, para destacarlos en "Normativa reciente". Sin nombres de clientes. Ver §10. |
 | `legales.json` | "Actualizaciones legales". `titulo` es lo que se ve en el portal; `nombre`, el nombre real del archivo o carpeta en SharePoint. |
@@ -484,14 +484,22 @@ literal.
   designaciones).
 - El `resumen` se copia tal cual de InfoLEG (argentina.gob.ar/normativa); **no se redacta**.
   Si no hay resumen oficial, se omite el campo.
+- **Convenios: nunca se cargan sin decir quién firma.** Si InfoLEG todavía no tiene el
+  `resumen`, se agrega `articulo`: el artículo 1° copiado literal del PDF del Boletín
+  (`otslist`, `pdftotext -layout`, renglones unidos, sin corregir nada). Cuando sale el
+  `resumen`, manda ese. En cada corrida se completan las normas de convenios que hayan quedado
+  sin `resumen` ni `articulo`.
+- **Los convenios de un mismo día se cargan todos** y cuentan como una sola norma para el tope
+  de la lista, porque el portal los muestra en una sola fila. No se elige "los más altos".
 - Los acuerdos de "Convenciones colectivas de trabajo" del mismo día y organismo se agrupan en
-  una fila, con quién firma cada uno. Los nombres los lee `partesAcuerdo()` del `resumen`
-  oficial ("CELEBRADO ENTRE … POR LA PARTE SINDICAL, Y … POR LA PARTE EMPLEADORA"); si el texto
-  no sigue esa fórmula, la norma va sola con su resumen completo. No se cargan a mano.
+  una fila, en bloques: "Convenios que liquidamos", "Otros convenios" (plegado) y "Sin datos de
+  quién firma" (plegado). Los nombres los lee `partesAcuerdo()` del `resumen` o del `articulo`
+  ("CELEBRADO ENTRE … POR LA PARTE SINDICAL, Y … POR LA PARTE EMPLEADORA"); si el texto no sigue
+  esa fórmula, la norma va a "Sin datos de quién firma". No se adivina ni se cargan a mano.
 - Los acuerdos de convenios que liquidamos van primero y con su etiqueta; el resto queda
   plegado. La lista sale de `convenios.json` (`nombre` y `sindicato`: textos que identifican al
   firmante en el resumen oficial, en minúscula y sin tildes). Un acuerdo de esos gremios
-  firmado con una sola empresa se ve igual, con la etiqueta "una sola empresa": sólo importa si es cliente. **Nunca poner nombres de
+  firmado con una sola empresa se ve igual, con la etiqueta "por empresa": sólo importa si es cliente. **Nunca poner nombres de
   clientes en ese archivo: el repo es público.** Si falta o está roto, se ven todos sin marcar.
 - El portal resalta con "HOY" las normas con `fecha` igual a la fecha real del día. Si el
   archivo falta o está roto, la sección muestra "No hay normativa cargada por ahora".
