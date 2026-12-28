@@ -2,9 +2,9 @@
   "meta": {
     "titulo": "Portal Hidalgo & Asociados",
     "subtitulo": "Herramientas internas del equipo",
-    "version": "2.6",
-    "ultimaActualizacion": "2026-12-22",
-    "ultimaRevision": "2026-12-21",
+    "version": "2.7",
+    "ultimaActualizacion": "2026-12-28",
+    "ultimaRevision": "2026-12-28",
     "diasReciente": 7,
     "repoDefecto": "bhidalgo-ar/payroll-portal-ha"
   },
@@ -15,13 +15,13 @@
       "descripcion": "Valida la nómina mensual del cliente contra sus archivos de control",
       "url": "https://bhidalgo-ar.github.io/Controles-Varios/",
       "icono": "🔎",
-      "version": "11.3",
+      "version": "19.5",
       "categoria": "Nómina",
       "estado": "productivo",
       "repo": "bhidalgo-ar/Controles-Varios",
       "agregado": "2026-08-04",
-      "actualizado": "2026-12-15",
-      "cambios": 238
+      "actualizado": "2026-12-27",
+      "cambios": 320
     },
     {
       "id": 6,
@@ -35,7 +35,7 @@
       "agregado": "2026-04-16",
       "actualizado": "2026-12-22",
       "versionPropia": true,
-      "cambios": 32
+      "cambios": 33
     },
     {
       "id": 7,
@@ -58,12 +58,12 @@
       "descripcion": "Cruza txt de 1359 contra Impgan y reglas de ARCA",
       "url": "https://bhidalgo-ar.github.io/payroll-portal-ha/validador-f1359.html",
       "icono": "📊",
-      "version": "2.5.2",
+      "version": "2.5.3",
       "categoria": "Reportes",
       "estado": "productivo",
       "agregado": "2026-04-09",
-      "actualizado": "2026-04-28",
-      "cambios": 6
+      "actualizado": "2026-12-27",
+      "cambios": 7
     },
     {
       "id": 1,
@@ -71,12 +71,12 @@
       "descripcion": "Comparador de SIRADIG entre períodos",
       "url": "https://bhidalgo-ar.github.io/payroll-portal-ha/siradig_engine_hya.html",
       "icono": "🧮",
-      "version": "2.2",
+      "version": "2.3",
       "categoria": "Nómina",
       "estado": "productivo",
       "agregado": "2026-04-09",
-      "actualizado": "2026-09-22",
-      "cambios": 5
+      "actualizado": "2026-12-27",
+      "cambios": 6
     },
     {
       "id": 5,
@@ -84,12 +84,12 @@
       "descripcion": "Valida las novedades subidas por el cliente y baja el importador",
       "url": "https://bhidalgo-ar.github.io/payroll-portal-ha/GestorNovedades_HyA.html",
       "icono": "✅",
-      "version": "1.4",
+      "version": "1.5",
       "categoria": "Nómina",
       "estado": "productivo",
       "agregado": "2026-04-16",
-      "actualizado": "2026-06-18",
-      "cambios": 4
+      "actualizado": "2026-12-27",
+      "cambios": 5
     },
     {
       "id": 3,
@@ -97,12 +97,12 @@
       "descripcion": "Revisión de IMPGAN y SIRADIG",
       "url": "https://bhidalgo-ar.github.io/payroll-portal-ha/analisis_ig_anual_hya.html",
       "icono": "🚀",
-      "version": "4.1",
+      "version": "4.2",
       "categoria": "Nómina",
       "estado": "productivo",
       "agregado": "2026-04-09",
-      "actualizado": "2026-06-18",
-      "cambios": 2
+      "actualizado": "2026-12-27",
+      "cambios": 3
     },
     {
       "id": 4,
@@ -110,12 +110,12 @@
       "descripcion": "Descarga la información de los TXT en Excel",
       "url": "https://bhidalgo-ar.github.io/payroll-portal-ha/visor_siradig.html",
       "icono": "📥",
-      "version": "2.1",
+      "version": "2.2",
       "categoria": "Reportes",
       "estado": "productivo",
       "agregado": "2026-04-16",
-      "actualizado": "2026-04-16",
-      "cambios": 1
+      "actualizado": "2026-12-27",
+      "cambios": 2
     },
     {
       "id": 9,
