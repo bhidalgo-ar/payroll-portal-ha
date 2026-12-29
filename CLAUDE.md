@@ -518,7 +518,7 @@ y bloquea las ráfagas. Hay tres vías, todas oficiales; se prueban en este orde
    lista lo publicado ese día y cada norma tiene `/texto`. Anda bien, pero carga el boletín
    con uno o dos días de atraso: el del día casi nunca está.
 2. **`www.boletinoficial.gob.ar`** (`/seccion/primera/AAAAMMDD` y `detalleAviso`): ver el
-   límite de requests más abajo (máximo 5 por corrida, espaciadas 10 s).
+   límite de requests más abajo (máximo 8 por corrida, espaciadas 10 s).
 3. **`otslist.boletinoficial.gob.ar`**: el listado oficial de PDF de cada edición. Receta
    que anda (2 requests): (a) pedir `https://otslist.boletinoficial.gob.ar/ots/` **sin
    filtro**: lista primero la edición más reciente, cada edición bajo un
@@ -529,8 +529,10 @@ y bloquea las ráfagas. Hay tres vías, todas oficiales; se prueban en este orde
    sirve no está verificado. Para una edición de otro día, paginar con `?page=N`, de a
    un pedido. Tiene la edición del día.
 
-**Límite de requests al Boletín: máximo 5 por corrida, entre `www.` y `otslist.`
-(es el mismo organismo), espaciadas 10 s.** Una request por comando: nunca bucles
+**Límite de requests al Boletín: máximo 8 por corrida, entre `www.` y `otslist.`
+(es el mismo organismo), de a una y espaciadas 10 s; las que fallan también cuentan.**
+Se reserva una para `www.` antes de dar algo por pendiente. Si una persona pide en vivo
+insistir, hasta 5 más. Ante dos cortes seguidos, se para. Una request por comando: nunca bucles
 `for` ni varias fechas o formatos probados en la misma llamada, y llevar la cuenta de
 las que ya se gastaron. El 2026-11-26 un bucle de 4 pedidos con formatos de fecha a
 ojo fue bloqueado por el clasificador de permisos de la sesión. InfoLEG
