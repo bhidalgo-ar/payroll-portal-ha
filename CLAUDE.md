@@ -28,6 +28,10 @@ Publicado con GitHub Pages en **https://bhidalgo-ar.github.io/payroll-portal-ha/
 El portal lee `apps.json` en cada carga (`BASE` + fallback relativo), así que **para
 cambiar el catálogo alcanza con editar `apps.json` y pushear** — no hay build.
 
+**Datos que no cargan**: un archivo que no se pudo leer nunca se muestra como vacío, cero o
+"pendiente", ni hace desaparecer su bloque. Cada bloque lo avisa (`.pp-fallo`, estado `fallo` en
+`loadData`). Un bloque nuevo que lea un JSON tiene que hacer lo mismo.
+
 ## 2. Esquema de `apps.json`
 
 ```jsonc
@@ -294,7 +298,7 @@ actual; sábado y domingo, desde el lunes siguiente), junto con los feriados de
 (aunque no entren en las dos semanas; si coinciden en días y terminaciones, en un solo
 bloque) y una línea con el próximo feriado fuera de la vista. SICORE se reconoce por el `id`
 (`sicore-q1-AAAA-MM`, `sicore-q2-AAAA-MM`): respetarlo al cargar. Si el archivo falta o está roto, el calendario se muestra sin
-fichas de vencimiento.
+fichas de vencimiento y lo avisa arriba (ver "Datos que no cargan").
 
 ```jsonc
 {
@@ -369,7 +373,7 @@ que ARCA había corrido el F.931 y la 2ª quincena de SICORE de octubre del 10-1
 Lo lee el portal: marca los feriados y días no laborables en el calendario de 2 semanas y
 calcula los días hábiles del mes del masthead (`inamovible`, `trasladable` y `puntual` hacen
 inhábil el día; `no_laborable` cuenta como hábil). Si falta o está roto, el calendario sale
-sin feriados y no se muestran los días hábiles. Además sirve para que el validador rechace
+sin feriados, lo avisa y no se muestran los días hábiles. Además sirve para que el validador rechace
 un vencimiento que caiga en día no hábil.
 
 ```jsonc
@@ -450,7 +454,7 @@ el día 10 del mes siguiente**; recién después se puede sacar. Los `id` establ
 literal. Si no se pudo verificar, no se carga: la celda muestra "—" con "Pendiente de
 publicación oficial" al dejar el mouse encima y la aclaración "— todavía sin publicar" abajo (las filas base SMVM, base mínima y máxima SIPA e IPC salen siempre). El mes
 siguiente se completa a medida que sale cada norma; no se copia el valor del mes anterior.
-Si el archivo falta o está roto, todo sale en "—".
+Si el archivo falta o está roto, todo sale en "—" con el aviso de que no se pudo leer.
 
 **IPC** (`id: "ipc"`, `unidad: "%"`): variación mensual del nivel general del IPC nacional
 del INDEC. En la columna de un mes va **el IPC del mes anterior**, que es el último dato
@@ -500,9 +504,10 @@ literal.
   plegado. La lista sale de `convenios.json` (`nombre` y `sindicato`: textos que identifican al
   firmante en el resumen oficial, en minúscula y sin tildes). Un acuerdo de esos gremios
   firmado con una sola empresa se ve igual, con la etiqueta "por empresa": sólo importa si es cliente. **Nunca poner nombres de
-  clientes en ese archivo: el repo es público.** Si falta o está roto, se ven todos sin marcar.
+  clientes en ese archivo: el repo es público.** Si falta o está roto, se ven todos sin marcar, con un aviso.
 - El portal resalta con "HOY" las normas con `fecha` igual a la fecha real del día. Si el
-  archivo falta o está roto, la sección muestra "No hay normativa cargada por ahora".
+  archivo falta o está roto, la sección muestra "No se pudo leer la normativa"; "No hay normativa
+  cargada por ahora" queda para una lista que se leyó y vino vacía.
 
 ### Cómo llegar al Boletín Oficial
 
