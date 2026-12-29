@@ -1,6 +1,6 @@
 {
  "meta": {
-  "consultado": "2026-12-28",
+  "consultado": "2026-12-29",
   "fuente": "Boletín Oficial de la República Argentina, listado de la primera sección",
   "nota": "Organismo, norma y detalle copiados del sumario de cada edición. Las ediciones del 29-10-2026 (BO Nº 36.023), del 30-10-2026 (BO Nº 36.024), del 02-11-2026 (BO Nº 36.025), del 03-11-2026 (BO Nº 36.026), del 05-11-2026 (BO Nº 36.028), del 06-11-2026 (BO Nº 36.029), del 12-11-2026 (BO Nº 36.031), del 14-12-2026 (BO Nº 36.050) y del 24-12-2026 (BO Nº 36.058) se tomaron del PDF oficial de la primera sección (otslist.boletinoficial.gob.ar) porque el listado web cortó la conexión o rechazó la consulta; por eso el enlace de esas normas es el PDF de la edición. \"articulo\": texto literal del artículo 1° (y de los siguientes si suman otra empresa) tomado del PDF del Boletín, mientras InfoLEG no publique el resumen.",
   "filtro": "Se muestran ARCA, ANSES, salario mínimo, feriados, SRT (montos y prestaciones) y homologaciones de convenios. Se excluyen estatutos y altas de asociaciones sindicales, concursos y designaciones."
@@ -12,7 +12,9 @@
    "detalle": "RESOG-2026-5942-E-ARCA-ARCA - Publicación anual de los montos correspondientes al Título I y al Capítulo I del Título II de la Ley N° 27.799, ajustados conforme a las previsiones de su artículo 43. Importes aplicables a partir del 1° de enero de 2027.",
    "fecha": "2026-12-28",
    "tema": "Procedimiento tributario",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352401/20261228"
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352401/20261228",
+   "resumen": "PUBLICACION ANUAL DE LOS MONTOS CORRESPONDIENTES AL TITULO I Y AL CAPITULO I DEL TITULO II DE LA LEY N° 27.799, AJUSTADOS CONFORME A LAS PREVISIONES DE SU ARTICULO 43. IMPORTES APLICABLES A PARTIR DEL 1° DE ENERO DE 2027.",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433772"
   },
   {
    "organismo": "SUPERINTENDENCIA DE RIESGOS DEL TRABAJO - GERENCIA DE CONTROL PRESTACIONAL",
@@ -20,7 +22,9 @@
    "detalle": "DI-2026-12-APN-GCP#SRT",
    "fecha": "2026-12-28",
    "tema": "Riesgos del trabajo",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352405/20261228"
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352405/20261228",
+   "resumen": "ESTABLECESE QUE EL VALOR DE LA SUMA FIJA PREVISTA EN EL ARTICULO 5° DEL DECRETO N° 590 DE FECHA 30 DE JUNIO DE 1997 Y SUS NORMAS MODIFICATORIAS Y COMPLEMENTARIAS, CALCULADA CONFORME LO DISPUESTO EN EL ARTICULO 2° DE LA RESOLUCION DEL ENTONCES MINISTERIO DE TRABAJO, EMPLEO Y SEGURIDAD SOCIAL (M.T.E. Y S.S.) N° 649 DE FECHA 13 DE JUNIO DE 2022, SERA DE PESOS DOS MIL SESENTA Y TRES ($ 2.063) PARA EL DEVENGADO DEL MES DE DICIEMBRE DE 2026 RESPECTO DEL REGIMEN GENERAL.",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433776"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
@@ -29,7 +33,8 @@
    "fecha": "2026-12-24",
    "tema": "Convenciones colectivas de trabajo",
    "url": "https://otslist.boletinoficial.gob.ar/ots/download/8c377964592c16c6b19ac1ad33981c63d346f93e8876431c140ec91c3a7621a6/0/",
-   "articulo": "ARTÍCULO 1º.- Declárase homologado el acuerdo celebrado entre la firma CURTIEMBRE ARLEI SOCIEDAD ANÓNIMA, por la parte empleadora y el SINDICATO DE TRABAJADORES DE LA INDUSTRIA DEL CUERO por la parte sindical, obrante en las páginas 1/5 del Documento N° RE-2025-39067715-APN-DGDTEYSS#MCH de autos, en el marco del Artículo 223 bis de la Ley N° 20.744 (t.o.1976), con los alcances y limitaciones del considerando séptimo de la presente."
+   "resumen": "DECLARASE HOMOLOGADO EL ACUERDO CELEBRADO ENTRE LA FIRMA CURTIEMBRE ARLEI SOCIEDAD ANONIMA, POR LA PARTE EMPLEADORA Y EL SINDICATO DE TRABAJADORES DE LA INDUSTRIA DEL CUERO POR LA PARTE SINDICAL, OBRANTE EN LAS PAGINAS 1/5 DEL DOCUMENTO N° RE-2025-39067715-APN-DGDTEYSS#MCH DE AUTOS, EN EL MARCO DEL ARTICULO 223 BIS DE LA LEY N° 20.744 (T.O.1976), CON LOS ALCANCES Y LIMITACIONES DEL CONSIDERANDO SEPTIMO DE LA PRESENTE.",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433812"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
@@ -38,7 +43,8 @@
    "fecha": "2026-12-24",
    "tema": "Convenciones colectivas de trabajo",
    "url": "https://otslist.boletinoficial.gob.ar/ots/download/8c377964592c16c6b19ac1ad33981c63d346f93e8876431c140ec91c3a7621a6/0/",
-   "articulo": "ARTÍCULO 1º.- Declárase homologado el acuerdo celebrado entre la empresa RIZO SOCIEDAD ANÓNIMA, por la parte empleadora, y la delegación San Miguel de la ASOCIACIÓN OBRERA TEXTIL (A.O.T.), por la parte sindical, obrante en páginas 1/3 del documento N° RE-2026-17925746-APN-DGDTEYSS#MCH, ratificado por la entidad gremial central en el Acta de Audiencia del documento N° IF-2026-48208618-APN-DNC#MCH, en el marco del artículo 223 bis de la Ley N° 20.744 (t.o.1976), con los alcances y limitaciones del considerando séptimo de la presente."
+   "resumen": "DECLARASE HOMOLOGADO EL ACUERDO CELEBRADO ENTRE LA EMPRESA RIZO SOCIEDAD ANONIMA, POR LA PARTE EMPLEADORA, Y LA DELEGACION SAN MIGUEL DE LA ASOCIACION OBRERA TEXTIL (A.O.T.), POR LA PARTE SINDICAL, OBRANTE EN PAGINAS 1/3 DEL DOCUMENTO N° RE-2026-17925746-APN-DGDTEYSS#MCH, RATIFICADO POR LA ENTIDAD GREMIAL CENTRAL EN EL ACTA DE AUDIENCIA DEL DOCUMENTO N° IF-2026-48208618-APN-DNC#MCH, EN EL MARCO DEL ARTICULO 223 BIS DE LA LEY N° 20.744 (T.O.1976), CON LOS ALCANCES Y LIMITACIONES DEL CONSIDERANDO SEPTIMO DE LA PRESENTE.",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433813"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
@@ -47,6 +53,8 @@
    "fecha": "2026-12-24",
    "tema": "Convenciones colectivas de trabajo",
    "url": "https://otslist.boletinoficial.gob.ar/ots/download/8c377964592c16c6b19ac1ad33981c63d346f93e8876431c140ec91c3a7621a6/0/",
+   "resumen": "DECLARESE HOMOLOGADO EL ACUERDO CELEBRADO ENTRE LA EMPRESA NATION SOCIEDAD ANONIMA, POR LA PARTE EMPLEADORA, Y EL SINDICATO DE MECANICOS Y AFINES DEL TRANSPORTE AUTOMOTOR DE LA REPUBLICA ARGENTINA, POR LA PARTE SINDICAL, OBRANTE EN PAGINAS NROS. 1/3 DEL DOCUMENTO Nº RE-2026-77888852-APN-DTD#JGM DE LOS AUTOS DE REFERENCIA, EN EL MARCO DEL ARTICULO 4° DEL DECRETO N° 633/2018, CON LOS ALCANCES Y LIMITACIONES DEL CONSIDERANDO NOVENO DE LA PRESENTE.",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433809",
    "articulo": "ARTÍCULO 1º.- Declárese homologado el acuerdo celebrado entre la empresa NATION SOCIEDAD ANÓNIMA, por la parte empleadora, y el SINDICATO DE MECÁNICOS Y AFINES DEL TRANSPORTE AUTOMOTOR DE LA REPÚBLICA ARGENTINA, por la parte sindical, obrante en páginas Nros. 1/3 del documento Nº RE-2026-77888852-APN-DTD#JGM de los autos de referencia, en el marco del artículo 4° del Decreto N° 633/2018, con los alcances y limitaciones del considerando noveno de la presente. ARTÍCULO 2º.- Declárese homologado el acuerdo celebrado entre la empresa NATION MOTORS SOCIEDAD ANÓNIMA, por la parte empleadora, y el SINDICATO DE MECÁNICOS Y AFINES DEL TRANSPORTE AUTOMOTOR DE LA REPÚBLICA ARGENTINA, por la parte sindical, obrante en las páginas Nros. 4/5 del documento N° RE-2026-77888852-APN-DTD#JGM de los autos de referencia, en el marco del artículo 4° del Decreto Nros. 633/2018, con los alcances y limitaciones del considerando noveno de la presente. ARTÍCULO 3.- Declárese homologado el acuerdo celebrado entre la empresa NATION LITORAL SOCIEDAD ANÓNIMA, por la parte empleadora, y el SINDICATO DE MECÁNICOS Y AFINES DEL TRANSPORTE AUTOMOTOR DE LA REPÚBLICA ARGENTINA, por la parte sindical, obrante en las páginas Nros. 6/7 del documento N° RE-2026-77888852-APN-DTD#JGM de los autos de referencia, en el marco del artículo 4° del Decreto N° 633/2018, con los alcances y limitaciones del considerando noveno de la presente."
   },
   {
@@ -56,7 +64,8 @@
    "fecha": "2026-12-24",
    "tema": "Convenciones colectivas de trabajo",
    "url": "https://otslist.boletinoficial.gob.ar/ots/download/8c377964592c16c6b19ac1ad33981c63d346f93e8876431c140ec91c3a7621a6/0/",
-   "articulo": "ARTICULO 1º.- Declárese homologado el acuerdo obrante en el documento Nº RE-2026-73592045-APN-CGDTEYS#MCH del Expediente Nº EX-2026-73594511- -APN-CGDTEYS#MCH celebrado entre el SINDICATO DE PETROLEO Y GAS PRIVADO DE TIERRA DEL FUEGO, el SINDICATO DE TRABAJADORES DE LA INDUSTRIALIZACION PRIVADA DEL PETROLEO Y DEL GAS DE SALTA Y JUJUY (S.T.I.P.P. Y G.S.J.), el SINDICATO PETROLEO Y GAS PRIVADO DE CUYO, la FEDERACION ARGENTINA SINDICAL DEL PETROLEO, GAS Y BIOCOMBUSTIBLES, por la parte sindical, y la CAMARA DE EXPLORACION Y PRODUCClÓN DE HIDROCARBUROS, y la CAMARA DE SERVICIOS PETROLEROS (CASEPE), por la parte empleadora, conforme a lo establecido en la Ley N° 14.250 (t.o. 2004)."
+   "resumen": "DECLARESE HOMOLOGADO EL ACUERDO OBRANTE EN EL DOCUMENTO Nº RE-2026-73592045-APN-CGDTEYS#MCH DEL EXPEDIENTE Nº EX-2026-73594511- -APN-CGDTEYS#MCH CELEBRADO ENTRE EL SINDICATO DE PETROLEO Y GAS PRIVADO DE TIERRA DEL FUEGO, EL SINDICATO DE TRABAJADORES DE LA INDUSTRIALIZACION PRIVADA DEL PETROLEO Y DEL GAS DE SALTA Y JUJUY (S.T.I.P.P. Y G.S.J.), EL SINDICATO PETROLEO Y GAS PRIVADO DE CUYO, LA FEDERACION ARGENTINA SINDICAL DEL PETROLEO, GAS Y BIOCOMBUSTIBLES, POR LA PARTE SINDICAL, Y LA CAMARA DE EXPLORACION Y PRODUCCION DE HIDROCARBUROS, Y LA CAMARA DE SERVICIOS PETROLEROS (CASEPE), POR LA PARTE EMPLEADORA, CONFORME A LO ESTABLECIDO EN LA LEY N° 14.250 (T.O. 2004).",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433808"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
@@ -65,7 +74,8 @@
    "fecha": "2026-12-24",
    "tema": "Convenciones colectivas de trabajo",
    "url": "https://otslist.boletinoficial.gob.ar/ots/download/8c377964592c16c6b19ac1ad33981c63d346f93e8876431c140ec91c3a7621a6/0/",
-   "articulo": "ARTICULO 1º.- Declárense homologados el acuerdo y anexos celebrados entre la UNIÓN OBRERA DE LA CONSTRUCCIÓN DE LA REPÚBLICA ARGENTINA, por la parte sindical, y la CÁMARA ARGENTINA DE LA CONSTRUCCIÓN (CAMARCO) y la FEDERACIÓN ARGENTINA DE ENTIDADES DE LA CONSTRUCCIÓN (FAEC), por la parte empleadora, obrantes en el documento N° RE-2026-92530721-APN-CGDTEYS#MCH del Expediente N° EX-2026-92531010- -APN-CGDTEYS#MCH, con los alcances y limitaciones que surgen de los Considerandos Tercero y Cuarto de la presente, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004)."
+   "resumen": "DECLARENSE HOMOLOGADOS EL ACUERDO Y ANEXOS CELEBRADOS ENTRE LA UNION OBRERA DE LA CONSTRUCCION DE LA REPUBLICA ARGENTINA, POR LA PARTE SINDICAL, Y LA CAMARA ARGENTINA DE LA CONSTRUCCION (CAMARCO) Y LA FEDERACION ARGENTINA DE ENTIDADES DE LA CONSTRUCCION (FAEC), POR LA PARTE EMPLEADORA, OBRANTES EN EL DOCUMENTO N° RE-2026-92530721-APN-CGDTEYS#MCH DEL EXPEDIENTE N° EX-2026-92531010- -APN-CGDTEYS#MCH, CON LOS ALCANCES Y LIMITACIONES QUE SURGEN DE LOS CONSIDERANDOS TERCERO Y CUARTO DE LA PRESENTE, CONFORME A LO DISPUESTO EN LA LEY DE NEGOCIACION COLECTIVA Nº 14.250 (T.O 2004).",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433807"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
@@ -74,7 +84,8 @@
    "fecha": "2026-12-24",
    "tema": "Convenciones colectivas de trabajo",
    "url": "https://otslist.boletinoficial.gob.ar/ots/download/8c377964592c16c6b19ac1ad33981c63d346f93e8876431c140ec91c3a7621a6/0/",
-   "articulo": "ARTICULO 1º.- Declárense homologados el acuerdo y escalas salariales obrantes en el documento Nº RE-2026-44202504-APN-DGDTEYSS#MCH del Expediente Nº EX-2026-44202626- -APN-DGDTEYSS#MCH con los alcances y limitaciones que surgen de los considerandos tercero y cuarto celebrados entre el SINDICATO DE EMPLEADOS DEL CAUCHO Y AFINES, por la parte sindical, y la FEDERACION ARGENTINA DEL NEUMATICO, por la parte empleadora, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004)."
+   "resumen": "DECLARENSE HOMOLOGADOS EL ACUERDO Y ESCALAS SALARIALES OBRANTES EN EL DOCUMENTO Nº RE-2026-44202504-APN-DGDTEYSS#MCH DEL EXPEDIENTE Nº EX-2026-44202626- -APN-DGDTEYSS#MCH CON LOS ALCANCES Y LIMITACIONES QUE SURGEN DE LOS CONSIDERANDOS TERCERO Y CUARTO CELEBRADOS ENTRE EL SINDICATO DE EMPLEADOS DEL CAUCHO Y AFINES, POR LA PARTE SINDICAL, Y LA FEDERACION ARGENTINA DEL NEUMATICO, POR LA PARTE EMPLEADORA, CONFORME A LO DISPUESTO EN LA LEY DE NEGOCIACION COLECTIVA Nº 14.250 (T.O 2004).",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433814"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
@@ -83,7 +94,8 @@
    "fecha": "2026-12-24",
    "tema": "Convenciones colectivas de trabajo",
    "url": "https://otslist.boletinoficial.gob.ar/ots/download/8c377964592c16c6b19ac1ad33981c63d346f93e8876431c140ec91c3a7621a6/0/",
-   "articulo": "ARTICULO 1º.- Declárense homologados el acuerdo y escalas salariales obrantes en el documento Nº RE-2025-118359334-APN-DGDYD#JGM del Expediente N° EX-2025-118359675- -APN-DGDYD#JGM, celebrados entre el CENTRO DE JEFES Y OFICIALES MAQUINISTAS NAVALES, el CENTRO DE PATRONES Y OFCIALES FLUVIALES DE PESCA Y DE CABOTAJE MARITIMO, la ASOCIACION PROFESIONAL DE CAPITANES Y BAQUEANOS FLUVIALES DE LA MARINA MERCANTE, el SINDICATO CONDUCTORES NAVALES DE LA REPUBLICA ARGENTINA (SI.CO.NA.RA.) y el SINDICATO DE OBREROS MARITIMOS UNIDOS, por la parte sindical, y la CAMARA ARMADORES DE REMOLCADORES, por la parte empleadora, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004)."
+   "resumen": "DECLARENSE HOMOLOGADOS EL ACUERDO Y ESCALAS SALARIALES OBRANTES EN EL DOCUMENTO Nº RE-2025-118359334-APN-DGDYD#JGM DEL EXPEDIENTE N° EX-2025-118359675- -APN-DGDYD#JGM, CELEBRADOS ENTRE EL CENTRO DE JEFES Y OFICIALES MAQUINISTAS NAVALES, EL CENTRO DE PATRONES Y OFCIALES FLUVIALES DE PESCA Y DE CABOTAJE MARITIMO, LA ASOCIACION PROFESIONAL DE CAPITANES Y BAQUEANOS FLUVIALES DE LA MARINA MERCANTE, EL SINDICATO CONDUCTORES NAVALES DE LA REPUBLICA ARGENTINA (SI.CO.NA.RA.) Y EL SINDICATO DE OBREROS MARITIMOS UNIDOS, POR LA PARTE SINDICAL, Y LA CAMARA ARMADORES DE REMOLCADORES, POR LA PARTE EMPLEADORA, CONFORME A LO DISPUESTO EN LA LEY DE NEGOCIACION COLECTIVA Nº 14.250 (T.O 2004).",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433816"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
@@ -92,7 +104,8 @@
    "fecha": "2026-12-24",
    "tema": "Convenciones colectivas de trabajo",
    "url": "https://otslist.boletinoficial.gob.ar/ots/download/8c377964592c16c6b19ac1ad33981c63d346f93e8876431c140ec91c3a7621a6/0/",
-   "articulo": "ARTICULO 1º.- Declárense homologados el acuerdo y escalas salariales obrantes en las páginas 2/5 del documento Nº RE-2025-80200848-APN-DGDTEYSS#MCH del Expediente N° EX-2025-80200883- -APN-DGDTEYSS#MCH celebrados entre el SINDICATO DE MECANICOS Y AFINES DEL TRANSPORTE AUTOMOTOR DE LA REPUBLICA ARGENTINA, por la parte sindical, y la FEDERACION ARGENTINA DE ASOCIACIONES DE TALLERES REPARACION AUTOMOTORES Y AFINES, por la parte empleadora, conjuntamente con los actas complementarias obrantes en la página 1 del documento Nº RE-2025-101562764-APN-DGDTEYSS#MCH y en el documento Nº RE-2025-101554870-APN-DTD#JGM, con los alcances y limitaciones que surgen del considerando cuarto de la presente conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004)."
+   "resumen": "DECLARENSE HOMOLOGADOS EL ACUERDO Y ESCALAS SALARIALES OBRANTES EN LAS PAGINAS 2/5 DEL DOCUMENTO Nº RE-2025-80200848-APN-DGDTEYSS#MCH DEL EXPEDIENTE N° EX-2025-80200883- -APN-DGDTEYSS#MCH CELEBRADOS ENTRE EL SINDICATO DE MECANICOS Y AFINES DEL TRANSPORTE AUTOMOTOR DE LA REPUBLICA ARGENTINA, POR LA PARTE SINDICAL, Y LA FEDERACION ARGENTINA DE ASOCIACIONES DE TALLERES REPARACION AUTOMOTORES Y AFINES, POR LA PARTE EMPLEADORA, CONJUNTAMENTE CON LOS ACTAS COMPLEMENTARIAS OBRANTES EN LA PAGINA 1 DEL DOCUMENTO Nº RE-2025-101562764-APN-DGDTEYSS#MCH Y EN EL DOCUMENTO Nº RE-2025-101554870-APN-DTD#JGM, CON LOS ALCANCES Y LIMITACIONES QUE SURGEN DEL CONSIDERANDO CUARTO DE LA PRESENTE CONFORME A LO DISPUESTO EN LA LEY DE NEGOCIACION COLECTIVA Nº 14.250 (T.O 2004).",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433815"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
@@ -101,7 +114,8 @@
    "fecha": "2026-12-24",
    "tema": "Convenciones colectivas de trabajo",
    "url": "https://otslist.boletinoficial.gob.ar/ots/download/8c377964592c16c6b19ac1ad33981c63d346f93e8876431c140ec91c3a7621a6/0/",
-   "articulo": "ARTICULO 1º.- Procédase al registro del acuerdo obrante en el documento Nº RE-2026-38431189-APN-DGDTEYSS#MCH del Expediente Nº EX-2026-38431234- -APN-DGDTEYSS#MCH celebrado entre el SINDICATO DE TRABAJADORES DE JUEGOS DE AZAR, ENTRETENIMIENTO, ESPARCIMIENTO, RECREACION Y AFINES DE LA REPUBLICA ARGENTINA, por la parte sindical, y la empresa ARGENBINGO SOCIEDAD ANONIMA, por la parte empresaria, con los alcances y limitaciones que surgen de los considerandos tercero y cuarto de la presente, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004)."
+   "resumen": "PROCEDASE AL REGISTRO DEL ACUERDO OBRANTE EN EL DOCUMENTO Nº RE-2026-38431189-APN-DGDTEYSS#MCH DEL EXPEDIENTE Nº EX-2026-38431234- -APN-DGDTEYSS#MCH CELEBRADO ENTRE EL SINDICATO DE TRABAJADORES DE JUEGOS DE AZAR, ENTRETENIMIENTO, ESPARCIMIENTO, RECREACION Y AFINES DE LA REPUBLICA ARGENTINA, POR LA PARTE SINDICAL, Y LA EMPRESA ARGENBINGO SOCIEDAD ANONIMA, POR LA PARTE EMPRESARIA, CON LOS ALCANCES Y LIMITACIONES QUE SURGEN DE LOS CONSIDERANDOS TERCERO Y CUARTO DE LA PRESENTE, CONFORME A LO DISPUESTO EN LA LEY DE NEGOCIACION COLECTIVA Nº 14.250 (T.O 2004).",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433820"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
@@ -110,7 +124,8 @@
    "fecha": "2026-12-24",
    "tema": "Convenciones colectivas de trabajo",
    "url": "https://otslist.boletinoficial.gob.ar/ots/download/8c377964592c16c6b19ac1ad33981c63d346f93e8876431c140ec91c3a7621a6/0/",
-   "articulo": "ARTICULO 1º.- Declárese homologado el acuerdo obrante en el documento N° RE-2024-132004881-APN-DGDYD#JGM del Expediente N° EX-2024-132005331- -APN-DGDYD#JGM, celebrado entre la UNION TRABAJADORES DE ENTIDADES DEPORTIVAS Y CIVILES (UTEDyC), por la parte sindical, y la CONFEDERACION ARGENTINA DE MUTUALIDADES (CAM) y la CONFEDERACION NACIONAL DE MUTUALIDADES DE LA REPUBLICA ARGENTINA (CONAM), por el sector empleador, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004)."
+   "resumen": "DECLARESE HOMOLOGADO EL ACUERDO OBRANTE EN EL DOCUMENTO N° RE-2024-132004881-APN-DGDYD#JGM DEL EXPEDIENTE N° EX-2024-132005331- -APN-DGDYD#JGM, CELEBRADO ENTRE LA UNION TRABAJADORES DE ENTIDADES DEPORTIVAS Y CIVILES (UTEDYC), POR LA PARTE SINDICAL, Y LA CONFEDERACION ARGENTINA DE MUTUALIDADES (CAM) Y LA CONFEDERACION NACIONAL DE MUTUALIDADES DE LA REPUBLICA ARGENTINA (CONAM), POR EL SECTOR EMPLEADOR, CONFORME A LO DISPUESTO EN LA LEY DE NEGOCIACION COLECTIVA Nº 14.250 (T.O 2004).",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433817"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
@@ -119,7 +134,8 @@
    "fecha": "2026-12-24",
    "tema": "Convenciones colectivas de trabajo",
    "url": "https://otslist.boletinoficial.gob.ar/ots/download/8c377964592c16c6b19ac1ad33981c63d346f93e8876431c140ec91c3a7621a6/0/",
-   "articulo": "ARTICULO 1º.- Procédase al registro del acuerdo obrante en el documento Nº IF-2026-53406905-APN-ATF#MCH del Expediente Nº EX-2026-53405534- -APN-ATF#MCH celebrado entre el SINDICATO DE OBRAS SANITARIAS DE FORMOSA (SOSF), por la parte sindical, y la empresa AGUAS DE FORMOSA SOCIEDAD ANÓNIMA, por la parte empresaria, ratificado en el documento N° RE-2026-90102020-APN-CGDTEYS#MCH del Expediente Nº EX-2026-53405534- -APN-ATF#MCH por la FEDERACIÓN NACIONAL DE TRABAJADORES DE OBRAS SANITARIAS (FENTOS), conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004)."
+   "resumen": "PROCEDASE AL REGISTRO DEL ACUERDO OBRANTE EN EL DOCUMENTO Nº IF-2026-53406905-APN-ATF#MCH DEL EXPEDIENTE Nº EX-2026-53405534- -APN-ATF#MCH CELEBRADO ENTRE EL SINDICATO DE OBRAS SANITARIAS DE FORMOSA (SOSF), POR LA PARTE SINDICAL, Y LA EMPRESA AGUAS DE FORMOSA SOCIEDAD ANONIMA, POR LA PARTE EMPRESARIA, RATIFICADO EN EL DOCUMENTO N° RE-2026-90102020-APN-CGDTEYS#MCH DEL EXPEDIENTE Nº EX-2026-53405534- -APN-ATF#MCH POR LA FEDERACION NACIONAL DE TRABAJADORES DE OBRAS SANITARIAS (FENTOS), CONFORME A LO DISPUESTO EN LA LEY DE NEGOCIACION COLECTIVA Nº 14.250 (T.O 2004).",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433811"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
@@ -128,7 +144,8 @@
    "fecha": "2026-12-24",
    "tema": "Convenciones colectivas de trabajo",
    "url": "https://otslist.boletinoficial.gob.ar/ots/download/8c377964592c16c6b19ac1ad33981c63d346f93e8876431c140ec91c3a7621a6/0/",
-   "articulo": "ARTICULO 1º.- Declárense homologados el acuerdo y las actas complementarias obrantes en los documentos Nros. RE-2026-34038151-APN-DGDTEYSS#MCH, RE-2026-83046150-APN-CGDTEYS#MCH y RE-2026-83026555-APN-CGDTEYS#MCH del Expediente Nº EX-2026-01677857- -APN-DGDTEYSS#MCH celebrados entre el SINDICATO DE PRENSA DE LA CIUDAD DE BUENOS AIRES (SIPREBA), por la parte sindical, y la ASOCIACIÓN DE TELERADIODIFUSORAS ARGENTINAS (ATA), por la parte empresaria, con los alcances y limitaciones que surgen de los considerandos cuarto y quinto de la presente, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004)."
+   "resumen": "DECLARENSE HOMOLOGADOS EL ACUERDO Y LAS ACTAS COMPLEMENTARIAS OBRANTES EN LOS DOCUMENTOS NROS. RE-2026-34038151-APN-DGDTEYSS#MCH, RE-2026-83046150-APN-CGDTEYS#MCH Y RE-2026-83026555-APN-CGDTEYS#MCH DEL EXPEDIENTE Nº EX-2026-01677857- -APN-DGDTEYSS#MCH CELEBRADOS ENTRE EL SINDICATO DE PRENSA DE LA CIUDAD DE BUENOS AIRES (SIPREBA), POR LA PARTE SINDICAL, Y LA ASOCIACION DE TELERADIODIFUSORAS ARGENTINAS (ATA), POR LA PARTE EMPRESARIA, CON LOS ALCANCES Y LIMITACIONES QUE SURGEN DE LOS CONSIDERANDOS CUARTO Y QUINTO DE LA PRESENTE, CONFORME A LO DISPUESTO EN LA LEY DE NEGOCIACION COLECTIVA Nº 14.250 (T.O 2004).",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433810"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
@@ -137,7 +154,8 @@
    "fecha": "2026-12-24",
    "tema": "Convenciones colectivas de trabajo",
    "url": "https://otslist.boletinoficial.gob.ar/ots/download/8c377964592c16c6b19ac1ad33981c63d346f93e8876431c140ec91c3a7621a6/0/",
-   "articulo": "ARTÍCULO 1º.- Procédase al registro del acuerdo y escalas salariales obrantes en el documento N° RE-2026-63678077-APN-CGDTEYS#MCH del Expediente Nº EX-2026-63678975- -APN-CGDTEYS#MCH, celebrado entre la ASOCIACION DE PROFESIONALES UNIVERSITARIOS DEL AGUA Y ENERGIA ELECTRICA, por el sector sindical, y la empresa HIDROELECTRICA TUCUMAN SOCIEDAD ANONIMA, por la parte empresaria, con los alcances y limitaciones que surgen del considerando tercero de la presente, conforme lo dispuesto en la Ley de Negociación Colectiva N° 14.250 (t.o. 2004)."
+   "resumen": "PROCEDASE AL REGISTRO DEL ACUERDO Y ESCALAS SALARIALES OBRANTES EN EL DOCUMENTO N° RE-2026-63678077-APN-CGDTEYS#MCH DEL EXPEDIENTE Nº EX-2026-63678975- -APN-CGDTEYS#MCH, CELEBRADO ENTRE LA ASOCIACION DE PROFESIONALES UNIVERSITARIOS DEL AGUA Y ENERGIA ELECTRICA, POR EL SECTOR SINDICAL, Y LA EMPRESA HIDROELECTRICA TUCUMAN SOCIEDAD ANONIMA, POR LA PARTE EMPRESARIA, CON LOS ALCANCES Y LIMITACIONES QUE SURGEN DEL CONSIDERANDO TERCERO DE LA PRESENTE, CONFORME LO DISPUESTO EN LA LEY DE NEGOCIACION COLECTIVA N° 14.250 (T.O. 2004).",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433822"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
@@ -146,7 +164,8 @@
    "fecha": "2026-12-24",
    "tema": "Convenciones colectivas de trabajo",
    "url": "https://otslist.boletinoficial.gob.ar/ots/download/8c377964592c16c6b19ac1ad33981c63d346f93e8876431c140ec91c3a7621a6/0/",
-   "articulo": "ARTICULO 1º.- Procédase al registro del acuerdo que luce en el documento N° RE-2024-138899540-APN-DGDTEYSS#MCH del Expediente N° EX-2024-138899815- -APN-DGDTEYSS#MCH, celebrado entre FOETRA SINDICATO BUENOS AIRES, por la parte sindical, y la empresa TELECOM ARGENTINA SOCIEDAD ANONIMA, por la parte empleadora, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004)."
+   "resumen": "PROCEDASE AL REGISTRO DEL ACUERDO QUE LUCE EN EL DOCUMENTO N° RE-2024-138899540-APN-DGDTEYSS#MCH DEL EXPEDIENTE N° EX-2024-138899815- -APN-DGDTEYSS#MCH, CELEBRADO ENTRE FOETRA SINDICATO BUENOS AIRES, POR LA PARTE SINDICAL, Y LA EMPRESA TELECOM ARGENTINA SOCIEDAD ANONIMA, POR LA PARTE EMPLEADORA, CONFORME A LO DISPUESTO EN LA LEY DE NEGOCIACION COLECTIVA Nº 14.250 (T.O 2004).",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433806"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
@@ -164,7 +183,8 @@
    "fecha": "2026-12-24",
    "tema": "Convenciones colectivas de trabajo",
    "url": "https://otslist.boletinoficial.gob.ar/ots/download/8c377964592c16c6b19ac1ad33981c63d346f93e8876431c140ec91c3a7621a6/0/",
-   "articulo": "ARTICULO 1º.- Declárese homologado el acuerdo obrante en el documento Nº RE-2026-88435019-APN-CGDTEYS#MCH del Expediente Nº EX-2026-88435770- -APN-CGDTEYS#MCH celebrado entre el SINDICATO DEL PETROLEO Y GAS PRIVADO DE RIO NEGRO NEUQUEN Y LA PAMPA, por la parte sindical, y la CAMARA DE EXPLORACION Y PRODUCCION DE HIDROCARBUROS (CEPH) y la CAMARA DE SERVICIOS PETROLEROS (CASEPE), por la parte empresaria, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004)."
+   "resumen": "DECLARESE HOMOLOGADO EL ACUERDO OBRANTE EN EL DOCUMENTO Nº RE-2026-88435019-APN-CGDTEYS#MCH DEL EXPEDIENTE Nº EX-2026-88435770- -APN-CGDTEYS#MCH CELEBRADO ENTRE EL SINDICATO DEL PETROLEO Y GAS PRIVADO DE RIO NEGRO NEUQUEN Y LA PAMPA, POR LA PARTE SINDICAL, Y LA CAMARA DE EXPLORACION Y PRODUCCION DE HIDROCARBUROS (CEPH) Y LA CAMARA DE SERVICIOS PETROLEROS (CASEPE), POR LA PARTE EMPRESARIA, CONFORME A LO DISPUESTO EN LA LEY DE NEGOCIACION COLECTIVA Nº 14.250 (T.O 2004).",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433804"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
@@ -173,7 +193,8 @@
    "fecha": "2026-12-24",
    "tema": "Convenciones colectivas de trabajo",
    "url": "https://otslist.boletinoficial.gob.ar/ots/download/8c377964592c16c6b19ac1ad33981c63d346f93e8876431c140ec91c3a7621a6/0/",
-   "articulo": "ARTICULO 1º.- Procédase al registro del acuerdo obrante en el documento Nº RE-2026-12659817-APN-DGDTEYSS#MCH del Expediente Nº EX-2026-12659901- -APN-DGDTEYSS#MCH celebrado entre la UNION FERROVIARIA, por la parte sindical, y la empresa FERROVIAS SOCIEDAD ANONIMA CONCESIONARIA, por la parte empleadora, conjuntamente con las actas complementarias obrantes en los documentos Nros. RE-2026-70620255-APN-DTD#JGM y RE-2026-70805902-APN-CGDTEYS#MCH de autos, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004)."
+   "resumen": "PROCEDASE AL REGISTRO DEL ACUERDO OBRANTE EN EL DOCUMENTO Nº RE-2026-12659817-APN-DGDTEYSS#MCH DEL EXPEDIENTE Nº EX-2026-12659901- -APN-DGDTEYSS#MCH CELEBRADO ENTRE LA UNION FERROVIARIA, POR LA PARTE SINDICAL, Y LA EMPRESA FERROVIAS SOCIEDAD ANONIMA CONCESIONARIA, POR LA PARTE EMPLEADORA, CONJUNTAMENTE CON LAS ACTAS COMPLEMENTARIAS OBRANTES EN LOS DOCUMENTOS NROS. RE-2026-70620255-APN-DTD#JGM Y RE-2026-70805902-APN-CGDTEYS#MCH DE AUTOS, CONFORME A LO DISPUESTO EN LA LEY DE NEGOCIACION COLECTIVA Nº 14.250 (T.O 2004).",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433821"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
@@ -182,7 +203,8 @@
    "fecha": "2026-12-24",
    "tema": "Convenciones colectivas de trabajo",
    "url": "https://otslist.boletinoficial.gob.ar/ots/download/8c377964592c16c6b19ac1ad33981c63d346f93e8876431c140ec91c3a7621a6/0/",
-   "articulo": "ARTÍCULO 1º.- Declárese homologado el acuerdo obrante en el documento N° RE-2026-65812218-APN-DGDYD#JGM del Expediente N° EX-2026-65812233- -APN-DGDYD#JGM celebrado entre la UNION ARGENTINA DE TRABAJADORES RURALES Y ESTIBADORES (UATRE), SOCIEDADA RURAL ARGENTINA (SRA), CONFEDERACIONES RURALES ARGENTINAS (CRA), y CONFEDERACION ARGENTINA DE LA MEDIANA EMPRESA (CAME), conjuntamente con las actas complementarias de ratificación y adhesión de la FEDERACION AGRARIA ARGENTINA, y la CONFEDERACIÓN INTERCOOPERATIVA AGROPECUARIA (CONINAGRO) obrantes en los documentos N° RE-2026-80152805-APN-CGDTEYS#MCH y RE-2026-80172960-APN-DGDYD#JGM, conforme lo dispuesto en la Ley de Negociación Colectiva N° 14.250 (t.o. 2004)."
+   "resumen": "DECLARESE HOMOLOGADO EL ACUERDO OBRANTE EN EL DOCUMENTO N° RE-2026-65812218-APN-DGDYD#JGM DEL EXPEDIENTE N° EX-2026-65812233- -APN-DGDYD#JGM CELEBRADO ENTRE LA UNION ARGENTINA DE TRABAJADORES RURALES Y ESTIBADORES (UATRE), SOCIEDADA RURAL ARGENTINA (SRA), CONFEDERACIONES RURALES ARGENTINAS (CRA), Y CONFEDERACION ARGENTINA DE LA MEDIANA EMPRESA (CAME), CONJUNTAMENTE CON LAS ACTAS COMPLEMENTARIAS DE RATIFICACION Y ADHESION DE LA FEDERACION AGRARIA ARGENTINA, Y LA CONFEDERACION INTERCOOPERATIVA AGROPECUARIA (CONINAGRO) OBRANTES EN LOS DOCUMENTOS N° RE-2026-80152805-APN-CGDTEYS#MCH Y RE-2026-80172960-APN-DGDYD#JGM, CONFORME LO DISPUESTO EN LA LEY DE NEGOCIACION COLECTIVA N° 14.250 (T.O. 2004).",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433819"
   },
   {
    "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
@@ -191,7 +213,8 @@
    "fecha": "2026-12-24",
    "tema": "Convenciones colectivas de trabajo",
    "url": "https://otslist.boletinoficial.gob.ar/ots/download/8c377964592c16c6b19ac1ad33981c63d346f93e8876431c140ec91c3a7621a6/0/",
-   "articulo": "ARTÍCULO 1º.- Declárase homologado el acuerdo celebrado entre la firma ABRINCO SOCIEDAD ANONIMA, por la parte empleadora, y el SINDICATO OBRERO DE LA INDUSTRIA DEL VESTIDO Y AFINES (SOIVA) por la parte sindical, obrante en las páginas 01/02 del documento Nº RE-2026-35035011-APN-DGDTEYSS#MCH de autos, en el marco del artículo 223 bis de la Ley N° 20.744 (T.O.1976), con los alcances y limitaciones del considerando séptimo de la presente."
+   "resumen": "DECLARASE HOMOLOGADO EL ACUERDO CELEBRADO ENTRE LA FIRMA ABRINCO SOCIEDAD ANONIMA, POR LA PARTE EMPLEADORA, Y EL SINDICATO OBRERO DE LA INDUSTRIA DEL VESTIDO Y AFINES (SOIVA) POR LA PARTE SINDICAL, OBRANTE EN LAS PAGINAS 01/02 DEL DOCUMENTO Nº RE-2026-35035011-APN-DGDTEYSS#MCH DE AUTOS, EN EL MARCO DEL ARTICULO 223 BIS DE LA LEY N° 20.744 (T.O.1976), CON LOS ALCANCES Y LIMITACIONES DEL CONSIDERANDO SEPTIMO DE LA PRESENTE.",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433818"
   },
   {
    "organismo": "PODER EJECUTIVO",
