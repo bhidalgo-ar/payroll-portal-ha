@@ -29,7 +29,7 @@ const CLONES = iC >= 0 ? resolve(args[iC + 1]) : dirname(RAIZ);
 /* Un commit cuenta como cambio funcional si el asunto no es de los excluidos Y toca al menos
    un archivo de código de la app que no sea sólo estilo. */
 const ASUNTO_NO_FUNCIONAL =
-  /^(docs|style|chore|test|ci|build)(\(|:|!)|cat[aá]logo|revisi[oó]n semanal|revisi[oó]n de versiones|favicon|branding|readme|\bbump\b|^merge\b/i;
+  /^(docs|style|chore|test|ci|build)(\(|:|!)|cat[aá]logo|revisi[oó]n semanal|revisi[oó]n de versiones|favicon|branding|^(aplicar la )?marca H&A\b|readme|\bbump\b|^merge\b/i;
 const ES_CODIGO = /\.(html|js|mjs|json)$/i;
 const NO_ES_CODIGO =
   /(^|\/)(tests?|specs?|\.claude|\.github|node_modules|vendor|reportes|config|scripts|iconos)\/|package(-lock)?\.json$|seed\.json$|^(apps|cumpleanios|frases|vencimientos|feriados|indicadores|normativa|legales)\.json$/i;
