@@ -218,7 +218,8 @@ de una herramienta. Es un dato que envejece solo y no cambia cómo se usa.
 
 ## 7. Ultracode
 
-No es un modelo, es un modo que se activa sobre Sonnet 5.5, Opus 5.5 o Fable 5.1. Reparte una tarea
+No es un modelo, es un modo de Claude Code que se activa sobre el modelo que esté en uso (no está disponible en
+los modelos sin esfuerzo Extra high). Reparte una tarea
 grande entre varios agentes en paralelo y después cruza los resultados. Hay que pedirlo
 explícitamente. Sirve para auditar todo el repo, para un cambio que se repite en muchas páginas,
 o para una revisión previa a publicar. No sirve para un fix puntual, y consume bastante más cupo
@@ -279,6 +280,9 @@ El 22 de diciembre de 2026 se volvió a contrastar la tabla de modelos vigentes 
 5.5; Haiku 5.5 y Fable 5.2 siguen), se leyó completo el anuncio de Opus 5.6 y Sonnet 5.6, y se abrieron las cuatro
 guías de prompting, la página de niveles de esfuerzo y la de modelos de Claude Code. También se reabrieron los anuncios de
 Haiku 5.5 y Fable 5.2 y las fuentes de Claude Duet y de Proyectos.
+El 25 de diciembre de 2026 se volvió a contrastar la tabla de modelos vigentes (sin cambios) y se abrió la página de
+configuración de modelos de Claude Code (<https://code.claude.com/docs/en/model-config>) para el §7: no lista modelos
+para Ultracode, solo dice que no está disponible en los que no tienen esfuerzo Extra high.
 
 ---
 
