@@ -207,7 +207,7 @@ de variables CSS, no de valores fijos, para que anden los dos temas.
 
 ## 6. Inventario de repos de la organización
 
-Estado al 2026-12-28. Actualizar en cada revisión semanal.
+Estado al 2026-12-29. Actualizar en cada revisión semanal.
 
 ### Publicados en el portal
 
@@ -232,8 +232,9 @@ No proponer estos repos en la revisión semanal:
 
 ### Sin decidir — preguntar en la revisión semanal
 
-- `bhidalgo-ar/intranet-portada` (visto el 2026-12-28, último push 2026-12-18): la sesión de la
-  revisión no tiene acceso; falta saber qué es y si tiene GitHub Pages. Pendiente de respuesta de Willy.
+- `bhidalgo-ar/intranet-portada` (revisado el 2026-12-29, último push 2026-12-18): web part de
+  SharePoint (SPFx) para la portada del sitio Intranet H&A. Repo privado, sin GitHub Pages. Se
+  sugiere no publicarlo en el portal; pendiente de respuesta de Willy.
 
 Antes de sumar cualquier repo hay que verificar que **GitHub Pages esté publicado**:
 en este entorno las URLs `*.github.io` suelen estar bloqueadas, así que se comprueba
