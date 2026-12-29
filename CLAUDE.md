@@ -229,12 +229,12 @@ No proponer estos repos en la revisión semanal:
 - `bhidalgo-ar/toyota-kpis` (2026-08-04)
 - `bhidalgo-ar/planmigracion` (2026-08-10 — no es para compartir con todo el equipo)
 - `bhidalgo-ar/distribucion-cuentas-10062026` (2026-08-10 — ídem)
+- `bhidalgo-ar/intranet-portada` (2026-12-29 — web part de SharePoint para la portada de la
+  Intranet, no es una app del portal)
 
 ### Sin decidir — preguntar en la revisión semanal
 
-- `bhidalgo-ar/intranet-portada` (revisado el 2026-12-29, último push 2026-12-18): web part de
-  SharePoint (SPFx) para la portada del sitio Intranet H&A. Repo privado, sin GitHub Pages. Se
-  sugiere no publicarlo en el portal; pendiente de respuesta de Willy.
+Ninguno por ahora.
 
 Antes de sumar cualquier repo hay que verificar que **GitHub Pages esté publicado**:
 en este entorno las URLs `*.github.io` suelen estar bloqueadas, así que se comprueba
@@ -258,7 +258,7 @@ Corre los lunes por una tarea programada. Checklist:
 4. Subir `meta.version` si algo cambió; el script ya fija `ultimaActualizacion` y
    `ultimaRevision`. Correr `node scripts/validar-catalogo.mjs` y dejarlo en verde.
 5. Repos nuevos o "sin decidir": **no publicar nada sin confirmación** y respetar la lista
-   de "NO publicar" de §6 (los seis). La tarea corre sin nadie delante: no hay
+   de "NO publicar" de §6 (los siete). La tarea corre sin nadie delante: no hay
    `AskUserQuestion`; las preguntas van en el resumen final y en la notificación.
 6. Si no cambió nada y no hay nada que preguntar, no abrir PR ni notificar. Si cambió algo:
    rama de la sesión, commit y PR según §8 (listo para mergear, squash). Si el PR es sólo de
