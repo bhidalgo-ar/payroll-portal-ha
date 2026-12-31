@@ -1,11 +1,229 @@
 {
  "meta": {
-  "consultado": "2026-12-29",
+  "consultado": "2026-12-31",
   "fuente": "Boletín Oficial de la República Argentina, listado de la primera sección",
-  "nota": "Organismo, norma y detalle copiados del sumario de cada edición. Las ediciones del 29-10-2026 (BO Nº 36.023), del 30-10-2026 (BO Nº 36.024), del 02-11-2026 (BO Nº 36.025), del 03-11-2026 (BO Nº 36.026), del 05-11-2026 (BO Nº 36.028), del 06-11-2026 (BO Nº 36.029), del 12-11-2026 (BO Nº 36.031), del 14-12-2026 (BO Nº 36.050) y del 24-12-2026 (BO Nº 36.058) se tomaron del PDF oficial de la primera sección (otslist.boletinoficial.gob.ar) porque el listado web cortó la conexión o rechazó la consulta; por eso el enlace de esas normas es el PDF de la edición. \"articulo\": texto literal del artículo 1° (y de los siguientes si suman otra empresa) tomado del PDF del Boletín, mientras InfoLEG no publique el resumen.",
+  "nota": "Organismo, norma y detalle copiados del sumario de cada edición. Las ediciones del 29-10-2026 (BO Nº 36.023), del 30-10-2026 (BO Nº 36.024), del 02-11-2026 (BO Nº 36.025), del 03-11-2026 (BO Nº 36.026), del 05-11-2026 (BO Nº 36.028), del 06-11-2026 (BO Nº 36.029), del 12-11-2026 (BO Nº 36.031), del 14-12-2026 (BO Nº 36.050), del 24-12-2026 (BO Nº 36.058), del 30-12-2026 (BO Nº 36.061) y las convenciones colectivas del 31-12-2026 (BO Nº 36.062) se tomaron del PDF oficial de la primera sección (otslist.boletinoficial.gob.ar) porque el listado web cortó la conexión, rechazó la consulta o no trajo la edición completa; por eso el enlace de esas normas es el PDF de la edición. \"articulo\": texto literal del artículo 1° (y de los siguientes si suman otra empresa) tomado del PDF del Boletín, mientras InfoLEG no publique el resumen.",
   "filtro": "Se muestran ARCA, ANSES, salario mínimo, feriados, SRT (montos y prestaciones) y homologaciones de convenios. Se excluyen estatutos y altas de asociaciones sindicales, concursos y designaciones."
  },
  "items": [
+  {
+   "organismo": "ADMINISTRACIÓN NACIONAL DE LA SEGURIDAD SOCIAL",
+   "norma": "Resolución 351/2026",
+   "detalle": "RESOL-2026-351-ANSES-ANSES",
+   "fecha": "2026-12-31",
+   "tema": "Seguridad social",
+   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352570/20261231"
+  },
+  {
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1272/2026",
+   "detalle": "DI-2026-1272-APN-DNRYRT#MCH",
+   "fecha": "2026-12-31",
+   "tema": "Convenciones colectivas de trabajo",
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/2de1e51af13a6fe8a7013ce8f9321187c21095e68c65d9230f981a59d9632f5b/0/",
+   "articulo": "ARTICULO 1º.- Procédase al registro del acuerdo obrante en las páginas 3/6 del documento Nº RE-2026-84544378-APN-CGDTEYS#MCH del Expediente Nº EX-2026-84544626- -APN-CGDTEYS#MCH celebrado entre el SINDICATO DE TRABAJADORES DE LA INDUSTRIA DEL GAS CAPITAL Y GRAN BUENOS AIRES, por la parte sindical, y la empresa ROWING SOCIEDAD ANONIMA, por la parte empleadora, conforme a lo establecido en la Ley N° 14.250 (t.o. 2004)."
+  },
+  {
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1271/2026",
+   "detalle": "DI-2026-1271-APN-DNRYRT#MCH",
+   "fecha": "2026-12-31",
+   "tema": "Convenciones colectivas de trabajo",
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/2de1e51af13a6fe8a7013ce8f9321187c21095e68c65d9230f981a59d9632f5b/0/",
+   "articulo": "ARTICULO 1º.- Declárense homologados el acuerdo y escalas salariales celebrados entre el SINDICATO OBREROS Y EMPLEADOS DE LOS CEMENTERIOS DE LA REPUBLICA ARGENTINA, por la parte sindical, y la CONGREGACION EVANGELICA ALEMANA EN BUENOS AIRES y la ASOCIACION CIVIL CORPORACIÓN DEL CEMENTERIO BRITÁNICO DE BUENOS AIRES, por la parte empleadora, obrantes en el documento N° RE-2026-17950398-APN-DTD#JGM del Expediente N° EX-2026-14587697- -APN-DGDTEYSS#MCH, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004)."
+  },
+  {
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1270/2026",
+   "detalle": "DI-2026-1270-APN-DNRYRT#MCH",
+   "fecha": "2026-12-31",
+   "tema": "Convenciones colectivas de trabajo",
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/2de1e51af13a6fe8a7013ce8f9321187c21095e68c65d9230f981a59d9632f5b/0/",
+   "articulo": "ARTICULO 1º.- Declárense homologados el acuerdo y anexos celebrados entre la UNIÓN ARGENTINA DE TRABAJADORES RURALES Y ESTIBADORES (UATRE), por la parte sindical, y la SOCIEDAD RURAL ARGENTINA (SRA), CONFEDERACIONES RURALES ARGENTINAS (CRA), la CONFEDERACIÓN INTERCOOPERATIVA AGROPECUARIA (CONINAGRO), la CONFEDERACIÓN ARGENTINA DE LA MEDIANA EMPRESA (CAME) y la FEDERACION AGRARIA ARGENTINA (FAA), por la parte empresaria, obrantes en el documento Nº RE-2026-78748100-APN-DGDYD#JGM del Expediente N° EX-2026-78749801- -APN-DGDYD#JGM, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004)."
+  },
+  {
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1269/2026",
+   "detalle": "DI-2026-1269-APN-DNRYRT#MCH",
+   "fecha": "2026-12-31",
+   "tema": "Convenciones colectivas de trabajo",
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/2de1e51af13a6fe8a7013ce8f9321187c21095e68c65d9230f981a59d9632f5b/0/",
+   "articulo": "ARTÍCULO 1º.- Procédase al registro del acuerdo escalas salariales y actas complementarias obrantes en los documentos N° RE-2026-46331173-APN-DGDTEYSS#MCH, RE-2026-81568864-APN-DTD#JGM y RE-2026-90646406-APN-CGDTEYS#MCH del Expediente Nº EX-2026-46332093- -APN-DGDTEYSS#MCH celebrado entre la UNION TRABAJADORES DE CARGA Y DESCARGA DE LA REPUBLICA ARGENTINA, por la parte sindical, y la empresa MELI LOG SOCIEDAD DE RESPONSABILIDAD LIMITADA, por la parte empleadora, con los alcances y limitaciones que surgen de los considerandos tercero y cuarto de la presente conforme lo dispuesto en la Ley de Negociación Colectiva N° 14.250 (t.o. 2004)."
+  },
+  {
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1268/2026",
+   "detalle": "DI-2026-1268-APN-DNRYRT#MCH",
+   "fecha": "2026-12-31",
+   "tema": "Convenciones colectivas de trabajo",
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/2de1e51af13a6fe8a7013ce8f9321187c21095e68c65d9230f981a59d9632f5b/0/",
+   "articulo": "ARTICULO 1º.- Declárense homologados el acuerdo y anexos obrantes en el documento N° RE-2026-77404603-APN-DGDYD#JGM del Expediente N° EX-2026-77404970- -APN-DGDYD#JGM celebrados entre la UNIÓN ARGENTINA DE TRABAJADORES RURALES Y ESTIBADORES (UATRE), por la parte sindical, y la SOCIEDAD RURAL ARGENTINA (SRA), CONFEDERACIONES RURALES ARGENTINAS (CRA), la CONFEDERACIÓN ARGENTINA DE LA MEDIANA EMPRESA (CAME), la FEDERACION AGRARIA ARGENTINA (FAA) y la CONFEDERACIÓN INTERCOOPERATIVA AGROPECUARIA (CONINAGRO), por la parte empresaria, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004)."
+  },
+  {
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1267/2026",
+   "detalle": "DI-2026-1267-APN-DNRYRT#MCH",
+   "fecha": "2026-12-31",
+   "tema": "Convenciones colectivas de trabajo",
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/2de1e51af13a6fe8a7013ce8f9321187c21095e68c65d9230f981a59d9632f5b/0/",
+   "articulo": "ARTICULO 1º.- Procédase al registro del acuerdo y las escalas salariales obrantes en las páginas 1/2 del documento N° RE-2025-79131701-APN-DGDTEYSS#MCH y en el archivo embebido en el documento N° IF-2026-74347671-APN-CGDTEYS#MCH del Expediente Nº EX-2025-79131835- -APN-DGDTEYSS#MCH, respectivamente, celebrados entre la ASOCIACION DEL PERSONAL JERARQUICO DEL AGUA Y LA ENERGIA (APJAE), por la parte sindical, y la firma EMPRESA DISTRIBUIDORA DE ELECTRICIDAD DEL ESTE SOCIEDAD ANÓNIMA, por la parte empresaria, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004)."
+  },
+  {
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1266/2026",
+   "detalle": "DI-2026-1266-APN-DNRYRT#MCH",
+   "fecha": "2026-12-31",
+   "tema": "Convenciones colectivas de trabajo",
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/2de1e51af13a6fe8a7013ce8f9321187c21095e68c65d9230f981a59d9632f5b/0/",
+   "articulo": "ARTICULO 1º.- Declárese homologado el acuerdo celebrado entre la FEDERACIÓN ARGENTINA DE TRABAJADORES DE EDIFICIOS DE RENTA Y HORIZONTAL (FATERYH.), por la parte sindical, y la ASOCIACIÓN INMOBILIARIA DE EDIFICIOS DE RENTA Y HORIZONTAL, la CÁMARA ARGENTINA DE LA PROPIEDAD HORIZONTAL Y ACTIVIDADES INMOBILIARIAS y la UNIÓN ADMINISTRADORES DE INMUEBLES (UADI), por la parte empleadora, obrante en el documento N° RE-2026-73194235-APN-DGDYD#JGM del Expediente N° EX-2026-73195508- -APN-DGDYD#JGM, con los alcances y limitaciones que surgen del considerando Cuarto de la presente conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004)."
+  },
+  {
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1265/2026",
+   "detalle": "DI-2026-1265-APN-DNRYRT#MCH",
+   "fecha": "2026-12-31",
+   "tema": "Convenciones colectivas de trabajo",
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/2de1e51af13a6fe8a7013ce8f9321187c21095e68c65d9230f981a59d9632f5b/0/",
+   "articulo": "ARTÍCULO 1º.- Declárase homologado el acuerdo celebrado entre la empresa TECNOLOGÍA ARGENTINA EN CINTAS SOCIEDAD ANÓNIMA por la parte empleadora y el SINDICATO OBRERO DEL CAUCHO ANEXOS Y AFINES (SOCAYA), por la parte sindical, obrante en el documento N° RE-2026-77906650-APN-CGDTEYS#MCH de los autos de referencia, en el marco del artículo 4° del Decreto N° 633/2018, con los alcances y limitaciones del considerando séptimo de la presente."
+  },
+  {
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1264/2026",
+   "detalle": "DI-2026-1264-APN-DNRYRT#MCH",
+   "fecha": "2026-12-31",
+   "tema": "Convenciones colectivas de trabajo",
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/2de1e51af13a6fe8a7013ce8f9321187c21095e68c65d9230f981a59d9632f5b/0/",
+   "articulo": "ARTÍCULO 1º.- Decláranse homologados el acuerdo y actas complementarias celebrados entre la empresa YKK ARGENTINA SOCIEDAD ANÓNIMA por la parte empleadora y la FEDERACIÓN OBRERA DE LA INDUSTRIA DEL VESTIDO Y AFINES y el SINDICATO OBRERO DE LA INDUSTRIA DEL VESTIDO, por la parte sindical, obrantes en las páginas 1/3 del documento Nº RE-2026-48369494-APN-DTD#JGM, en la página 1 del documento Nº RE-2026-71532496-APN-DTD#JGM y en las paginas 1/3 del documento Nº IF-2026-87203367-APN-DNC#MCH de los autos de referencia, con los alcances y limitaciones del considerando séptimo de la presente."
+  },
+  {
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1263/2026",
+   "detalle": "DI-2026-1263-APN-DNRYRT#MCH",
+   "fecha": "2026-12-31",
+   "tema": "Convenciones colectivas de trabajo",
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/2de1e51af13a6fe8a7013ce8f9321187c21095e68c65d9230f981a59d9632f5b/0/",
+   "articulo": "ARTICULO 1º.- Procédase al registro del acuerdo obrante en la página 3 del documento Nº RE-2026-20217768-APN-DGDTEYSS#MCH del Expediente Nº EX-2026-20217787- -APN-DGDTEYSS#MCH, celebrado entre el SINDICATO DE TRABAJADORES DE LA INDUSTRIA DEL GAS CAPITAL Y GRAN BUENOS AIRES, por la parte sindical, y la empresa EMA SERVICIOS SOCIEDAD ANÓNIMA, por la parte empresaria, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004)."
+  },
+  {
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1262/2026",
+   "detalle": "DI-2026-1262-APN-DNRYRT#MCH",
+   "fecha": "2026-12-31",
+   "tema": "Convenciones colectivas de trabajo",
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/2de1e51af13a6fe8a7013ce8f9321187c21095e68c65d9230f981a59d9632f5b/0/",
+   "articulo": "ARTICULO 1º.- Procédase al registro del acuerdo y anexo I celebrados entre el SINDICATO DE MECANICOS Y AFINES DEL TRANSPORTE AUTOMOTOR DE LA REPUBLICA ARGENTINA, por la parte sindical, y la firma AGCO ARGENTINA SOCIEDAD ANONIMA, por la parte empleadora, obrantes en el documento N° RE-2026-73596531-APN-CGDTEYS#MCH del Expediente N° EX-2026-73596581- -APN-CGDTEYS#MCH, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004)."
+  },
+  {
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1261/2026",
+   "detalle": "DI-2026-1261-APN-DNRYRT#MCH",
+   "fecha": "2026-12-31",
+   "tema": "Convenciones colectivas de trabajo",
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/2de1e51af13a6fe8a7013ce8f9321187c21095e68c65d9230f981a59d9632f5b/0/",
+   "articulo": "ARTICULO 1º.- Procédase al registro del acuerdo y sus escalas salariales obrantes en las páginas 1/7 del documento Nº RE-2026-08534021-APN-DGDTEYSS#MCH del Expediente Nº EX-2026-08534113- -APN-DGDTEYSS#MCH celebrados entre el SINDICATO DE TRABAJADORES DE JUEGOS DE AZAR, ENTRETENIMIENTO, ESPARCIMIENTO, RECREACION Y AFINES DE LA REPUBLICA ARGENTINA (ALEARA), por la parte sindical, y la empresa SIGAR SOCIEDAD ANÓNIMA, por la parte empleadora, conforme a lo establecido en la Ley N° 14.250 (t.o. 2004)."
+  },
+  {
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1259/2026",
+   "detalle": "DI-2026-1259-APN-DNRYRT#MCH",
+   "fecha": "2026-12-31",
+   "tema": "Convenciones colectivas de trabajo",
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/2de1e51af13a6fe8a7013ce8f9321187c21095e68c65d9230f981a59d9632f5b/0/",
+   "articulo": "ARTICULO 1º.- Declárese homologado el acuerdo obrante en el documento Nº RE-2026-91075694-APN-CGDTEYS#MCH del Expediente Nº EX-2026-91078110- -APN-CGDTEYS#MCH, con los alcances y limitaciones que surgen del considerando cuarto de la presente, celebrado entre la ASOCIACIÓN DE SUPERVISORES DE LA INDUSTRIA METALMECÁNICA DE LA REPÚBLICA ARGENTINA, por la parte sindical, y la empresa ACERBRAG SOCIEDAD ANONIMA, por la parte empleadora, conforme a lo establecido en la Ley N° 14.250 (t.o. 2004)."
+  },
+  {
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1258/2026",
+   "detalle": "DI-2026-1258-APN-DNRYRT#MCH",
+   "fecha": "2026-12-31",
+   "tema": "Convenciones colectivas de trabajo",
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/2de1e51af13a6fe8a7013ce8f9321187c21095e68c65d9230f981a59d9632f5b/0/",
+   "articulo": "ARTICULO 1º.- Declárense homologados el acuerdo y sus anexos celebrados entre la UNION PERSONAL DE FABRICAS DE PINTURAS Y AFINES DE LA REPUBLICA ARGENTINA, por el sector sindical, y la CAMARA DE LA INDUSTRIA DE LA PINTURA, por la parte empresaria, obrantes en los documentos N° INLEG-2026-32716375-APN-DGDTEYSS#MCH, INLEG-2026-32716618-APN-DGDTEYSS#MCH y RE-2026-32940588-APN-DTD#JGM del Expediente Nº EX-2026-32717561- -APN-DGDTEYSS#MCH, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004)."
+  },
+  {
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1257/2026",
+   "detalle": "DI-2026-1257-APN-DNRYRT#MCH",
+   "fecha": "2026-12-31",
+   "tema": "Convenciones colectivas de trabajo",
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/2de1e51af13a6fe8a7013ce8f9321187c21095e68c65d9230f981a59d9632f5b/0/",
+   "articulo": "ARTICULO 1º.- Declárese homologado el acuerdo obrante en el documento Nº RE-2026-08480999-APN-DGDTEYSS#MCH del Expediente Nº EX-2026-08482224- -APN-DGDTEYSS#MCH celebrado entre la ASOCIACIÓN ARGENTINA DE ACTORES (CULTURAL - GREMIAL - MUTUAL), por la parte sindical, y la CÁMARA ARGENTINA DE LA INDUSTRIA DEL CINE Y VIDEO PUBLICITARIO y la CÁMARA ARGENTINA DE ANUNCIANTES, por la parte empleadora, conforme a lo establecido en la Ley N° 14.250 (t.o. 2004)."
+  },
+  {
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1256/2026",
+   "detalle": "DI-2026-1256-APN-DNRYRT#MCH",
+   "fecha": "2026-12-31",
+   "tema": "Convenciones colectivas de trabajo",
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/2de1e51af13a6fe8a7013ce8f9321187c21095e68c65d9230f981a59d9632f5b/0/",
+   "articulo": "ARTICULO 1º.- Declárese homologado el acuerdo celebrado entre la UNION OBRERA METALURGICA DE LA REPUBLICA ARGENTINA, por la parte sindical, y la CAMARA ARGENTINA DEL ACERO, por la parte empresaria, obrante en las páginas 2/5 del documento Nº RE-2026-82448731-APN-CGDTEYS#MCH del Expediente Nº EX-2026-82449651- -APN-CGDTEYS#MCH, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004)."
+  },
+  {
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1255/2026",
+   "detalle": "DI-2026-1255-APN-DNRYRT#MCH",
+   "fecha": "2026-12-31",
+   "tema": "Convenciones colectivas de trabajo",
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/2de1e51af13a6fe8a7013ce8f9321187c21095e68c65d9230f981a59d9632f5b/0/",
+   "articulo": "ARTICULO 1º.- Declárense homologados el acuerdo y anexos celebrados entre la UNIÓN ARGENTINA DE TRABAJADORES RURALES Y ESTIBADORES (UATRE), por la parte sindical, y la SOCIEDAD RURAL ARGENTINA (SRA), la CONFEDERACIONES RURALES ARGENTINAS (CRA), la CONFEDERACIÓN ARGENTINA DE LA MEDIANA EMPRESA (CAME), por la parte empresaria, obrantes en el documento N° RE-2026-73141224-APN-DGDYD#JGM del Expediente N° EX-2026-73141315- -APN-DGDYD#JGM conjuntamente con las actas complementarias de adhesión y ratificación de la FEDERACION AGRARIA ARGENTINA (FAA) y la CONFEDERACIÓN INTERCOOPERATIVA AGROPECUARIA (CONINAGRO), obrantes en los documentos N° RE-2026-87099515-APN-CGDTEYS#MCH y Nº RE-2026-90441317-APN-DGDYD#JGM del Expediente Nº EX-2026-73141315- -APN-DGDYD#JGM conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004)."
+  },
+  {
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1254/2026",
+   "detalle": "DI-2026-1254-APN-DNRYRT#MCH",
+   "fecha": "2026-12-31",
+   "tema": "Convenciones colectivas de trabajo",
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/2de1e51af13a6fe8a7013ce8f9321187c21095e68c65d9230f981a59d9632f5b/0/",
+   "articulo": "ARTÍCULO 1º.- Declárase homologado el acuerdo celebrado entre la empresa SWISSPORT ARGENTINA SOCIEDAD ANÓNIMA, por la parte empleadora, y la UNIÓN DEL PERSONAL DE AERONAVEGACIÓN DE ENTES PRIVADOS (UPADEP), obrante en el documento Nº RE-2025-144259278-APN-DGDTEYSS#MCH de autos, en el marco del artículo 223 bis de la Ley N° 20.744 (T.O.1976), con los alcances y limitaciones del considerando séptimo de la presente."
+  },
+  {
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1253/2026",
+   "detalle": "DI-2026-1253-APN-DNRYRT#MCH",
+   "fecha": "2026-12-31",
+   "tema": "Convenciones colectivas de trabajo",
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/2de1e51af13a6fe8a7013ce8f9321187c21095e68c65d9230f981a59d9632f5b/0/",
+   "articulo": "ARTÍCULO 1°.- Declárese homologado el acuerdo celebrado entre la FEDERACIÓN DE INDUSTRIAS TEXTILES ARGENTINAS (F.I.T.A.), por la parte empleadora, y la ASOCIACIÓN OBRERA TEXTIL DE LA REPÚBLICA ARGENTINA, por la parte sindical, obrante en el documento Nº RE-2026-82127881-APN-CGDTEYS#MCH de autos, en el marco del artículo 4° del Decreto N° 633/2018, con los alcances y limitaciones del considerando sexto de la presente."
+  },
+  {
+   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
+   "norma": "Disposición 1243/2026",
+   "detalle": "DI-2026-1243-APN-DNRYRT#MCH",
+   "fecha": "2026-12-31",
+   "tema": "Convenciones colectivas de trabajo",
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/2de1e51af13a6fe8a7013ce8f9321187c21095e68c65d9230f981a59d9632f5b/0/",
+   "articulo": "ARTICULO 1º.- Procédase al registro del acuerdo obrante en el documento Nº RE-2023-15740976-APN-DGD#MT del Expediente Nº EX-2023-15741172- -APN-DGD#MT celebrados entre ASOCIACIÓN OBRERA MINERA, por la parte sindical, y la empresa MINERA PIRQUITAS LLC (SUCURSAL ARGENTINA), por la parte empleadora, conforme a lo dispuesto en la Ley de Negociación Colectiva Nº 14.250 (t.o 2004)."
+  },
+  {
+   "organismo": "ADMINISTRACIÓN NACIONAL DE LA SEGURIDAD SOCIAL",
+   "norma": "Resolución 349/2026",
+   "detalle": "RESOL-2026-349-ANSES-ANSES",
+   "fecha": "2026-12-30",
+   "tema": "Seguridad social",
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/059a03df39bae5cebf664eb68750efd0be59be47ba3a4337633c5af41c33c3f7/0/",
+   "resumen": "EL INCREMENTO DE LOS LIMITES Y RANGOS DE INGRESOS DEL GRUPO FAMILIAR Y DE LOS MONTOS DE LAS ASIGNACIONES FAMILIARES PREVISTAS EN LA LEY N° 24.714, SUS NORMAS COMPLEMENTARIAS Y MODIFICATORIAS, CON EXCEPCION DE LAS ESTABLECIDAS EN LOS INCISOS D) Y E) DEL ARTICULO 6° DE LA MISMA, SERA EQUIVALENTE A UNO CON CINCUENTA Y DOS CENTECIMOS POR CIENTO (1,52%), QUE SE APLICARA SOBRE LOS LIMITES, RANGOS Y MONTOS ESTABLECIDOS EN LOS ANEXOS MENCIONADOS EN EL ARTICULO 2° DE LA RESOLUCION N° RESOL-2026-328-ANSES-ANSES.",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433896"
+  },
+  {
+   "organismo": "ADMINISTRACIÓN NACIONAL DE LA SEGURIDAD SOCIAL",
+   "norma": "Resolución 348/2026",
+   "detalle": "RESOL-2026-348-ANSES-ANSES",
+   "fecha": "2026-12-30",
+   "tema": "Seguridad social",
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/059a03df39bae5cebf664eb68750efd0be59be47ba3a4337633c5af41c33c3f7/0/",
+   "resumen": "PRORROGASE HASTA EL 31 DE MARZO DE 2027, INCLUSIVE, EL PLAZO DE PRESENTACION DE LA LIBRETA NACIONAL DE SEGURIDAD SOCIAL, SALUD Y EDUCACION, CORRESPONDIENTE AL CICLO LECTIVO 2026, PARA EL PAGO DEL VEINTE POR CIENTO (20%) RETENIDO DURANTE EL AÑO 2025, CUYO VENCIMIENTO OPERA EL 30 DE DICIEMBRE DE 2026.",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433895"
+  },
+  {
+   "organismo": "ADMINISTRACIÓN NACIONAL DE LA SEGURIDAD SOCIAL",
+   "norma": "Resolución 347/2026",
+   "detalle": "RESOL-2026-347-ANSES-ANSES",
+   "fecha": "2026-12-30",
+   "tema": "Seguridad social",
+   "url": "https://otslist.boletinoficial.gob.ar/ots/download/059a03df39bae5cebf664eb68750efd0be59be47ba3a4337633c5af41c33c3f7/0/",
+   "resumen": "ESTABLECESE QUE EL HABER MINIMO GARANTIZADO VIGENTE A PARTIR DEL MES DE ENERO DE 2027, DISPUESTO DE CONFORMIDAD CON LAS PREVISIONES DE LOS ARTICULOS 8° DE LA LEY N° 26.417 Y 2° DEL DECRETO N° 274/24, SERA DE PESOS CUATROCIENTOS SESENTA MIL SEISCIENTOS NOVENTA Y CUATRO CON CUARENTA Y UN CENTAVOS ($ 460.694,41). ESTABLECESE QUE EL HABER MAXIMO VIGENTE A PARTIR DEL MES DE ENERO DE 2027, DISPUESTO DE CONFORMIDAD CON LAS PREVISIONES DE LOS ARTICULOS 9° DE LA LEY N° 26.417 Y 2° DEL DECRETO N° 274/24, SERA DE PESOS TRES MILLONES CIEN MIL TREINTA Y SIETE CON DIEZ CENTAVOS ($ 3.100.037,10).",
+   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433894"
+  },
   {
    "organismo": "AGENCIA DE RECAUDACIÓN Y CONTROL ADUANERO",
    "norma": "Resolución General 5942/2026",
@@ -217,86 +435,6 @@
    "url": "https://otslist.boletinoficial.gob.ar/ots/download/8c377964592c16c6b19ac1ad33981c63d346f93e8876431c140ec91c3a7621a6/0/",
    "resumen": "DECLARASE HOMOLOGADO EL ACUERDO CELEBRADO ENTRE LA FIRMA ABRINCO SOCIEDAD ANONIMA, POR LA PARTE EMPLEADORA, Y EL SINDICATO OBRERO DE LA INDUSTRIA DEL VESTIDO Y AFINES (SOIVA) POR LA PARTE SINDICAL, OBRANTE EN LAS PAGINAS 01/02 DEL DOCUMENTO Nº RE-2026-35035011-APN-DGDTEYSS#MCH DE AUTOS, EN EL MARCO DEL ARTICULO 223 BIS DE LA LEY N° 20.744 (T.O.1976), CON LOS ALCANCES Y LIMITACIONES DEL CONSIDERANDO SEPTIMO DE LA PRESENTE.",
    "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433818"
-  },
-  {
-   "organismo": "PODER EJECUTIVO",
-   "norma": "Decreto 1524/2026",
-   "detalle": "DECTO-2026-1524-APN-PTE - Bono Extraordinario Previsional.",
-   "fecha": "2026-12-23",
-   "tema": "Seguridad social",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352241/20261223",
-   "resumen": "OTORGASE UN BONO EXTRAORDINARIO PREVISIONAL POR UN MONTO MAXIMO DE PESOS SETENTA MIL ($70.000) A LOS BENEFICIARIOS ENUNCIADOS EN EL ARTICULO 2° DEL PRESENTE DECRETO Y CUYOS HABERES PREVISIONALES SE ENCUENTREN COMPRENDIDOS DENTRO DE LOS PARAMETROS ESTABLECIDOS EN LOS ARTICULOS 3° Y 4° DE LA PRESENTE MEDIDA, QUE SE ABONARA EN EL MES DE ENERO DE 2027.",
-   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433683"
-  },
-  {
-   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
-   "norma": "Disposición 1241/2026",
-   "detalle": "DI-2026-1241-APN-DNRYRT#MCH",
-   "fecha": "2026-12-23",
-   "tema": "Convenciones colectivas de trabajo",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352322/20261223",
-   "resumen": "DECLARENSE HOMOLOGADOS EL ACUERDO Y ANEXOS OBRANTES EN EL DOCUMENTO Nº RE-2026-82905080- APN-CGDTEYS#MCH DEL EXPEDIENTE N° EX-2026-82905318- -APN-CGDTEYS#MCH CON LOS ALCANCES Y LIMITACIONES QUE SURGEN DE LOS CONSIDERANDOS CUARTO, QUINTO, SEXTO, SEPTIMO, OCTAVO, NOVENO, DECIMO, DECIMO PRIMERO Y DECIMO SEGUNDO DE LA PRESENTE, CELEBRADOS ENTRE EL SINDICATO DE OBREROS DE MAESTRANZA, POR LA PARTE SINDICAL, Y LA ASOCIACION DE EMPRESAS DE LIMPIEZA Y AFINES (ADEL), POR LA PARTE EMPLEADORA, CONFORME A LO ESTABLECIDO POR LA LEY N° 14.250 (T.O.2004).",
-   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433752"
-  },
-  {
-   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
-   "norma": "Disposición 1240/2026",
-   "detalle": "DI-2026-1240-APN-DNRYRT#MCH",
-   "fecha": "2026-12-23",
-   "tema": "Convenciones colectivas de trabajo",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352309/20261223",
-   "resumen": "ECLARENSE HOMOLOGADOS EL ACUERDO Y SUS ESCALAS SALARIALES OBRANTES EN EL DOCUMENTO Nº RE-2026-84297225-APN-CGDTEYS#MCH DEL EXPEDIENTE Nº EX-2026-84297705- -APN-CGDTEYS#MCH CON LOS ALCANCES Y LIMITACIONES QUE SURGEN DE LOS CONSIDERANDOS CUARTO, QUINTO, SEXTO, SEPTIMO, OCTAVO, NOVENO Y DECIMO DE LA PRESENTE, CELEBRADOS ENTRE EL SINDICATO OBREROS DE RECOLECCION Y BARRIDO, POR LA PARTE SINDICAL, Y LA ASOCIACION DE EMPRESAS DE LIMPIEZA Y AFINES (ADEL), POR LA PARTE EMPLEADORA, CONFORME A LO ESTABLECIDO EN LA LEY N° 14.250 (T.O. 2004).",
-   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433739"
-  },
-  {
-   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
-   "norma": "Disposición 1239/2026",
-   "detalle": "DI-2026-1239-APN-DNRYRT#MCH",
-   "fecha": "2026-12-23",
-   "tema": "Convenciones colectivas de trabajo",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352316/20261223",
-   "resumen": "DECLARENSE HOMOLOGADOS EL ACUERDO Y ESCALAS SALARIALES OBRANTES EN EL DOCUMENTO Nº RE-2026-82490136-APN-CGDTEYS#MCH DEL EXPEDIENTE Nº EX-2026-82490996- -APN-CGDTEYS#MCH CELEBRADOS ENTRE LA UNION OBRERA METALURGICA DE LA REPUBLICA ARGENTINA, POR LA PARTE SINDICAL Y LA EMPRESA SIDERCA SOCIEDAD ANONIMA INDUSTRIAL Y COMERCIAL, POR LA PARTE EMPLEADORA, CONFORME A LO DISPUESTO EN LA LEY DE NEGOCIACION COLECTIVA Nº 14.250 (T.O 2004).",
-   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433746"
-  },
-  {
-   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
-   "norma": "Disposición 1238/2026",
-   "detalle": "DI-2026-1238-APN-DNRYRT#MCH",
-   "fecha": "2026-12-23",
-   "tema": "Convenciones colectivas de trabajo",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352318/20261223",
-   "resumen": "PROCEDASE AL REGISTRO DEL ACUERDO Y SUS ANEXOS OBRANTES EN LOS DOCUMENTOS Nº IF-2026-72990098- APN-DGDYD#JGM Y N° IF-2026-72990196-APN-DGDYD#JGM DEL EXPEDIENTE Nº EX-2026-73006041- -APNDGDYD#JGM CELEBRADOS ENTRE EL SINDICATO DE LUZ Y FUERZA DE MENDOZA, POR LA PARTE SINDICAL, Y LA EMPRESA DISTRIBUIDORA DE ELECTRICIDAD DEL ESTE SOCIEDAD ANONIMA (EDESTESA), POR LA PARTE EMPLEADORA, RATIFICADOS POR LA FEDERACION ARGENTINA DE TRABAJADORES DE LUZ Y FUERZA EN EL DOCUMENTO Nº RE-2026-92193486-APN-DGDYD#JGM DEL EXPEDIENTE Nº EX-2026-73006041- -APN-DGDYD#JGM, CONFORME A LO ESTABLECIDO EN LA LEY N° 14.250 (T.O. 2004).",
-   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433748"
-  },
-  {
-   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
-   "norma": "Disposición 1237/2026",
-   "detalle": "DI-2026-1237-APN-DNRYRT#MCH",
-   "fecha": "2026-12-23",
-   "tema": "Convenciones colectivas de trabajo",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352319/20261223",
-   "resumen": "PROCEDASE AL REGISTRO DEL ACUERDO Y ESCALAS SALARIALES OBRANTES EN EL DOCUMENTO Nº RE-2025-115346824-APN-DGDTEYSS#MCH DEL EXPEDIENTE Nº EX-2025-115346873- -APN-DGDTEYSS#MCH, CELEBRADOS ENTRE EL SINDICATO DE TRABAJADORES DE JUEGOS DE AZAR, ENTRETENIMIENTO, ESPARCIMIENTO, RECREACION Y AFINES DE LA REPUBLICA ARGENTINA (ALEARA), POR LA PARTE SINDICAL, Y LA EMPRESA NEW GAMING SOCIEDAD DE RESPONSABILIDAD LIMITADA, POR LA PARTE EMPRESARIA, CONFORME A LO DISPUESTO EN LA LEY DE NEGOCIACION COLECTIVA Nº 14.250 (T.O 2004).",
-   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433749"
-  },
-  {
-   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
-   "norma": "Disposición 1236/2026",
-   "detalle": "DI-2026-1236-APN-DNRYRT#MCH",
-   "fecha": "2026-12-23",
-   "tema": "Convenciones colectivas de trabajo",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352320/20261223",
-   "resumen": "DECLARENSE HOMOLOGADOS EL ACUERDO Y ESCALAS SALARIALES OBRANTES EN LAS PAGINAS 4/5 DEL DOCUMENTO Nº IF-2026-01029543-APN-ATR#MCH DEL EXPEDIENTE Nº EX-2026-01006281- -APN-ATR#MCH CELEBRADOS ENTRE EL SINDICATO OBREROS PASTELEROS, CONFITEROS, SANDWICHEROS, HELADEROS, PIZZEROS Y ALFAJOREROS DE ROSARIO Y LA SEGUNDA CIRCUNSCRIPCION FEDERAL DE LA PROVINCIA DE SANTA FE, POR LA PARTE SINDICAL, Y LA CAMARA INDUSTRIAL Y COMERCIAL DEL HELADO Y AFINES, POR LA PARTE EMPLEADORA, CONFORME A LO DISPUESTO EN LA LEY DE NEGOCIACION COLECTIVA Nº 14.250 (T.O 2004).",
-   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433750"
-  },
-  {
-   "organismo": "MINISTERIO DE CAPITAL HUMANO - DIRECCIÓN NACIONAL DE RELACIONES Y REGULACIONES DEL TRABAJO",
-   "norma": "Disposición 1235/2026",
-   "detalle": "DI-2026-1235-APN-DNRYRT#MCH",
-   "fecha": "2026-12-23",
-   "tema": "Convenciones colectivas de trabajo",
-   "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/352315/20261223",
-   "resumen": "PROCEDASE AL REGISTRO DEL ACUERDO OBRANTE EN EL DOCUMENTO Nº RE-2026-01972559-APNDGDTEYSS#MCH DEL EXPEDIENTE Nº EX-2026-01972759- -APN-DGDTEYSS#MCH CELEBRADO ENTRE EL SINDICATO DE TRABAJADORES DE JUEGOS DE AZAR, ENTRETENIMIENTO, ESPARCIMIENTO, RECREACION Y AFINES DE LA REPUBLICA ARGENTINA, POR LA PARTE SINDICAL, Y LA EMPRESA CASINO DE ROSARIO SOCIEDAD ANONIMA, POR LA PARTE EMPLEADORA, CONFORME A LO DISPUESTO EN LA LEY DE NEGOCIACION COLECTIVA Nº 14.250 (T.O 2004).",
-   "fuenteResumen": "https://www.argentina.gob.ar/normativa/nacional/norma-433745"
   }
  ]
 }
