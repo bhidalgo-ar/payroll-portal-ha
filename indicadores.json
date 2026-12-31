@@ -1,6 +1,6 @@
 {
  "meta": {
-  "consultado": "2026-12-24"
+  "consultado": "2026-12-31"
  },
  "periodos": [
   {
@@ -184,6 +184,36 @@
      "norma": "Resolución 4/2026 CNEPYSMVYM (laudo), BO 02-09-2026",
      "fuente": "https://otslist.boletinoficial.gob.ar/ots/download/80d92b6eae759f3d9051a3632663ccd3cf00e5e8424c15c12c711c060d7cc152/0/",
      "cita": "e.- A partir del 1° de enero de 2027, en PESOS CUATROCIENTOS CATORCE MIL DOSCIENTOS ($ 414.200), para todos los trabajadores mensualizados que cumplen la jornada legal completa de trabajo (BO Nº 35.983, primera sección, p. 28, art. 1°, inc. e)"
+    },
+    {
+     "id": "sipa-base-min",
+     "nombre": "Base imponible mínima SIPA",
+     "valor": 155161.76,
+     "unidad": "ARS/mes",
+     "vigencia": "período devengado enero 2027",
+     "norma": "Resolución 347/2026 ANSES (BO 30-12-2026)",
+     "fuente": "https://otslist.boletinoficial.gob.ar/ots/download/059a03df39bae5cebf664eb68750efd0be59be47ba3a4337633c5af41c33c3f7/0/",
+     "cita": "Establécense las bases imponibles mínima y máxima previstas en el primer párrafo del artículo 9° de la Ley N° 24.241 -texto según Ley N° 26.222- en la suma de PESOS CIENTO CINCUENTA Y CINCO MIL CIENTO SESENTA Y UNO CON SETENTA Y SEIS CENTAVOS ($ 155.161,76) (BO Nº 36.061, primera sección, p. 11, art. 3°)"
+    },
+    {
+     "id": "sipa-base-max",
+     "nombre": "Base imponible máxima SIPA",
+     "valor": 5042685.15,
+     "unidad": "ARS/mes",
+     "vigencia": "período devengado enero 2027",
+     "norma": "Resolución 347/2026 ANSES (BO 30-12-2026)",
+     "fuente": "https://otslist.boletinoficial.gob.ar/ots/download/059a03df39bae5cebf664eb68750efd0be59be47ba3a4337633c5af41c33c3f7/0/",
+     "cita": "y PESOS CINCO MILLONES CUARENTA Y DOS MIL SEISCIENTOS OCHENTA Y CINCO CON QUINCE CENTAVOS ($ 5.042.685,15), respectivamente, a partir del período devengado enero de 2027 (BO Nº 36.061, primera sección, p. 11, art. 3°)"
+    },
+    {
+     "id": "movilidad",
+     "nombre": "Movilidad ANSES",
+     "valor": 1.52,
+     "unidad": "%",
+     "vigencia": "mes de enero 2027 (IPC noviembre 2026)",
+     "norma": "Resolución 347/2026 ANSES (BO 30-12-2026)",
+     "fuente": "https://otslist.boletinoficial.gob.ar/ots/download/059a03df39bae5cebf664eb68750efd0be59be47ba3a4337633c5af41c33c3f7/0/",
+     "cita": "se efectuó el cálculo de la movilidad a considerar para el mes de enero de 2027, en función de los datos publicados por el INSTITUTO NACIONAL DE ESTADÍSTICA Y CENSOS (INDEC), resultando éste del UNO CON CINCUENTA Y DOS CENTÉSIMOS POR CIENTO (1,52%) (BO Nº 36.061, primera sección, p. 10)"
     }
    ]
   }
