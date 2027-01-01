@@ -1,6 +1,6 @@
 {
  "meta": {
-  "consultado": "2026-12-31"
+  "consultado": "2027-01-01"
  },
  "periodos": [
   {
@@ -214,6 +214,22 @@
      "norma": "Resolución 347/2026 ANSES (BO 30-12-2026)",
      "fuente": "https://otslist.boletinoficial.gob.ar/ots/download/059a03df39bae5cebf664eb68750efd0be59be47ba3a4337633c5af41c33c3f7/0/",
      "cita": "se efectuó el cálculo de la movilidad a considerar para el mes de enero de 2027, en función de los datos publicados por el INSTITUTO NACIONAL DE ESTADÍSTICA Y CENSOS (INDEC), resultando éste del UNO CON CINCUENTA Y DOS CENTÉSIMOS POR CIENTO (1,52%) (BO Nº 36.061, primera sección, p. 10)"
+    }
+   ]
+  },
+  {
+   "periodo": "2027-02",
+   "etiqueta": "Febrero 2027",
+   "items": [
+    {
+     "id": "smvm",
+     "nombre": "Salario mínimo, vital y móvil",
+     "valor": 422000,
+     "unidad": "ARS/mes",
+     "vigencia": "desde 2027-02-01 hasta 2027-02-28",
+     "norma": "Resolución 4/2026 CNEPYSMVYM (laudo), BO 02-09-2026",
+     "fuente": "https://otslist.boletinoficial.gob.ar/ots/download/80d92b6eae759f3d9051a3632663ccd3cf00e5e8424c15c12c711c060d7cc152/0/",
+     "cita": "f.- A partir del 1° de febrero de 2027, en PESOS CUATROCIENTOS VEINTIDÓS MIL ($ 422.000), para todos los trabajadores mensualizados que cumplen la jornada legal completa de trabajo (BO Nº 35.983, primera sección, p. 28, art. 1°, inc. f)"
     }
    ]
   }
