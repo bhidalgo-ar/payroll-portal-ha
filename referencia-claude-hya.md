@@ -1,6 +1,6 @@
 # Claude en Hidalgo & Asociados — referencia del equipo
 
-**Verificado al 22 de diciembre de 2026.** Reemplaza al documento de investigación de abril de 2026
+**Verificado al 1 de enero de 2027.** Reemplaza al documento de investigación de abril de 2026
 (`compass_artifact_wf-162df681...md`), que quedó completamente desactualizado: hablaba de Opus 4.6,
 Sonnet 4.6 y "adaptive thinking", ninguno de los cuales es el estado actual.
 
@@ -62,7 +62,9 @@ consejos de su tarjeta.
 **Fable 5.2** — último recurso (reemplazó a Fable 5.1 como vigente el 9 de noviembre de 2026; Fable 5.1 pasó a modelo anterior, todavía disponible). Tareas de máxima complejidad y largo aliento: migrar un sistema
 completo, auditar todo el repositorio, trabajar en modo autónomo varios minutos. Consume mucho
 cupo. **Solo se llega después de dos fallas de Opus 5.6 en Extra high**, y avisando antes. Para el equipo solo
-está disponible con Créditos de Uso (hoy no habilitados) y solo lo tienen los asientos premium.
+está disponible con Créditos de Uso (hoy no habilitados). Según el artículo de soporte (§9), eso vale para los asientos
+estándar de Team; en los premium viene incluido, hasta el 50 % del límite semanal. [FALTA: qué asientos tiene H&A].
+La tabla oficial de modelos le da la misma velocidad que a Opus 5.6 (verificado el 1/1/2027).
 Cómo pedirle (guía oficial de prompting de Fable 5.2): en tareas largas a veces corta antes de terminar,
 sobre todo en Low o Medium; pedirle que responda directo no evita que piense en Medium o más, lo que lo
 regula es el esfuerzo; las reglas de aprobación las aplica al pie de la letra, así que al darle el OK hay que
@@ -180,6 +182,8 @@ respuesta involucra pegar información ("¿estás en el plan de la empresa? ver 
 El esfuerzo regula cuánto trabajo hace Claude por pedido: cuántos archivos abre, cuánto verifica y
 hasta dónde avanza antes de volver a preguntar. Ya no hay un interruptor de thinking aparte: la
 perilla es el nivel de esfuerzo, y se elige al lado del selector de modelo (en Code, con `/effort`).
+Claude Code guarda el nivel por modelo: el que se había dejado en Opus 5.5 o Sonnet 5.5 no pasa a los 5.6, que
+arrancan en Medium. Si un trabajo necesita High, hay que volver a elegirlo (verificado el 1/1/2027).
 
 **Escalera:** primero subir el esfuerzo, después cambiar de modelo. Fable 5.2 solo tras dos fallas
 de Opus 5.6 en Extra high. Regla de bolsillo: Sonnet para escribir y armar, Opus para pensar y
@@ -260,9 +264,12 @@ casos propios, o se dejan con la nota de procedencia que ya tienen.
 - Esfuerzo en Claude Code (claude.dev): <https://claude.dev/blog/spending-your-effort/>
 - Opus 5.5 en Claude y Claude Code (claude.dev): <https://claude.dev/blog/getting-the-most-out-of-opus-5-5/>
 - Qué cuesta una tarea en Opus 5.5 (claude.dev): <https://claude.dev/blog/what-a-task-costs-on-opus-5-5/>
+- Modelos y esfuerzo en Claude Code: <https://code.claude.com/docs/en/model-config> y novedades de la versión 2.1.354: <https://code.claude.com/docs/en/changelog>
 - Manejo de datos en Claude Code: <https://docs.anthropic.com/en/docs/claude-code/data-usage>
 - Centro de privacidad: <https://privacy.claude.com>
 - Claude Duet, novedad del 10/12/2026: <https://claude.com/changelog/claude-duet-out-of-research-preview>
+- Claude Duet, elegir modelo y esfuerzo (21/12/2026): <https://claude.com/changelog/choose-claude-duet-model-on-more-plans>
+- Memoria de Claude y de Duet (soporte): <https://support.claude.com/en/articles/11817273>
 - Claude Duet, página del producto: <https://claude.com/product/claude-duet>
 - Claude Duet, artículo de ayuda: <https://support.claude.com/en/articles/17631495-get-started-with-claude-duet>
 - Claude Duet, seguridad y privacidad: <https://claude.com/resources/articles/claude-duet-safety-privacy-and-security>
@@ -283,6 +290,9 @@ Haiku 5.5 y Fable 5.2 y las fuentes de Claude Duet y de Proyectos.
 El 25 de diciembre de 2026 se volvió a contrastar la tabla de modelos vigentes (sin cambios) y se abrió la página de
 configuración de modelos de Claude Code (<https://code.claude.com/docs/en/model-config>) para el §7: no lista modelos
 para Ultracode, solo dice que no está disponible en los que no tienen esfuerzo Extra high.
+El 1 de enero de 2027 se volvió a contrastar la tabla de modelos vigentes (sin cambios), se reabrieron los tres anuncios
+y las cuatro guías de prompting, la página de niveles de esfuerzo, la de modelos de Claude Code y las fuentes de Claude
+Duet y de Proyectos, y se abrió la novedad de modelo y esfuerzo en Duet.
 
 ---
 
@@ -310,8 +320,11 @@ en la lista de 153 países (cuenta el país de facturación del plan).
   pregunta aunque haya una regla.
 - **Cupo:** comparte los límites del plan con Claude y Claude Code (5 horas y semanal). El trabajo de fondo descuenta
   del semanal, no del de 5 horas. Al llegar al límite, el resumen y las revisiones se pausan.
+- **Modelo y esfuerzo:** desde el 21/12/2026 se eligen en Settings, en Team solo si la configuración de la organización
+  lo permite. Vale para el chat y las tareas que arranca la persona; el resumen, las revisiones y las tareas
+  programadas usan los valores de Duet. Más esfuerzo gasta el cupo más rápido (verificado el 1/1/2027).
 - **Datos:** las apps conectadas en Claude pasan a Duet; lo leído puede quedar aunque se desconecte la app; se saca
-  reiniciando la memoria o borrando los datos de Duet. Riesgo de instrucciones engañosas en mails y páginas de terceros. Nunca comparte credenciales, números
+  borrando los datos de Duet, que no borra la memoria de la cuenta de Claude (ahí se borra el tema a mano); algunos archivos pueden quedar. Riesgo de instrucciones engañosas en mails y páginas de terceros. Nunca comparte credenciales, números
   completos de tarjeta o cuenta bancaria ni números de documento. En Enterprise sus chats ya están en la
   Compliance API, en beta (verificado el 22/12/2026); el plan Team no la tiene.
   Las reglas de `datos-y-planes-claude-hya.md` valen igual.
